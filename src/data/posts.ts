@@ -4121,6 +4121,237 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "does-your-business-need-an-app",
+    title: "Does Your Business Need a Mobile App in 2026?",
+    description: "85% of shoppers prefer apps over mobile websites \u2014 but most small businesses don't need one yet. Learn when an app pays off and what it really costs.",
+    date: "November 29, 2026",
+    published: "2026-11-29",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "85% of mobile shoppers say they prefer an app over a mobile website. That number is real \u2014 and it is also why many small businesses pay for an app they did not need yet.",
+      },
+      {
+        kind: "p",
+        text: "Your customers live on their phones \u2014 about 3.6 hours a day inside apps \u2014 and mobile drives 60% of all online shopping. The question is not whether apps matter. It is whether your business needs one now, or whether a great website does the job better for far less money.",
+      },
+      {
+        kind: "p",
+        text: "Here is the honest answer \u2014 2026 numbers, real costs, and a 5-question test.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/does-your-business-need-an-app.jpg",
+        alt: "A smartphone showing a mobile app home screen with app icons, next to a laptop showing a business website with a booking button",
+      },
+      {
+        kind: "callout",
+        text: "A website finds new customers. An app keeps the ones you already have. Most small businesses need the first job done before they pay for the second.",
+      },
+      { kind: "h2", text: "What Does an App Do That a Website Can't?" },
+      {
+        kind: "p",
+        text: "A website can do almost everything an app can \u2014 but an app does a few things better, and for some businesses those few things matter.",
+      },
+      {
+        kind: "p",
+        text: "It lives on the home screen. Your icon sits next to WhatsApp. One tap and the customer is inside your business \u2014 no search, no typing.",
+      },
+      {
+        kind: "p",
+        text: "It sends push notifications. A reminder about an empty slot or a Friday offer lands straight on the phone. Push opens about 90% of the time; email about 20%.",
+      },
+      {
+        kind: "p",
+        text: "It uses the phone itself. Saved logins, one-tap checkout, camera scanning, GPS, and Face ID all feel instant inside an app.",
+      },
+      {
+        kind: "p",
+        text: "It remembers everything. Last order, favourite service, loyalty points, card \u2014 all saved. Reordering takes seconds.",
+      },
+      {
+        kind: "p",
+        text: "For a business with weekly regulars, that speed is real money.",
+      },
+      { kind: "h2", text: "Mobile App vs Mobile Website: What the 2026 Numbers Say" },
+      {
+        kind: "p",
+        text: "Here is the comparison owners actually need \u2014 including the part app sellers leave out.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Conversion rate: mobile app \u2014 about 3.5% (up to 6% for loyal users); mobile website \u2014 about 2%.",
+          "Cart abandonment: mobile app \u2014 about 20%; mobile website \u2014 about 80%.",
+          "How new customers find you: mobile app \u2014 app store only, they must know your name; mobile website \u2014 Google, they find you by what they need.",
+          "Cost to build: mobile app \u2014 $20,000\u2013$80,000+; mobile website \u2014 $500\u2013$3,000.",
+          "Yearly running cost: mobile app \u2014 15\u201320% of build cost + store fees; mobile website \u2014 domain + hosting, under $200 a year.",
+          "Customer retention: mobile app \u2014 only 4% still active after 30 days; mobile website \u2014 no install, every visit is one tap away.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Sources: Sensor Tower 2026, Criteo, MobiLoud, UXCam, Clutch.",
+      },
+      {
+        kind: "p",
+        text: "The headline numbers hide one big truth: app users are already your best customers. They were loyal before they downloaded it, so of course they buy more. That is selection bias, not magic.",
+      },
+      {
+        kind: "p",
+        text: "And a second number nobody quotes in a sales pitch: about 70\u201390% of first purchases still start on the mobile web. A stranger will not install your app \u2014 they will Google you, open your website, and decide in seconds.",
+      },
+      {
+        kind: "callout",
+        text: "Apps win on loyalty. Websites win on discovery. A business with no website has no way for strangers to find it \u2014 and strangers are where growth comes from.",
+      },
+      { kind: "h2", text: "Does Your Business Need an App? Ask These 5 Questions" },
+      {
+        kind: "p",
+        text: "Three or more \"yes\" answers mean an app is worth a serious look. Two or fewer mean a website comes first.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Do your customers come back every week? A coffee shop, gym, or salon sees the same faces weekly. A wedding planner or law firm does not.",
+          "Do they book or order the same thing again and again? Repeat orders are what apps are built for.",
+          "Would a reminder bring them back? If a nudge about an empty slot would fill your calendar, push notifications pay for themselves.",
+          "Would loyalty points or rewards change their behaviour? App loyalty programmes complete 2\u20133x more often than paper stamp cards \u2014 progress is always visible.",
+          "Does the job need the phone itself \u2014 camera, GPS, or offline use? Delivery tracking, scanning, and offline menus are app strengths.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "A restaurant with daily regulars can answer yes to four of these. A contractor who visits a home twice a year answers yes to none.",
+      },
+      {
+        kind: "callout",
+        text: "If you answered yes fewer than 3 times, do not build an app yet. Fix your website first \u2014 it is where every new customer meets you.",
+      },
+      { kind: "h2", text: "How Much Does a Mobile App Cost in 2026?" },
+      {
+        kind: "p",
+        text: "This is where most owners get a surprise. A custom app is not a website with a different shape \u2014 it is a second product with its own price tag.",
+      },
+      {
+        kind: "p",
+        text: "The build. Clutch puts the average mobile app project at $90,780 across an 11-month build. A simpler app for a small business usually lands between $20,000 and $80,000, depending on features like booking and payments.",
+      },
+      {
+        kind: "p",
+        text: "The stores. Apple charges $99 a year for a developer account, and both stores take a cut of digital sales inside the app.",
+      },
+      {
+        kind: "p",
+        text: "The maintenance. Budget 15\u201320% of the build cost every year for updates and bug fixes. An app that is never updated breaks \u2014 and almost half of all installs are uninstalled within 30 days.",
+      },
+      {
+        kind: "p",
+        text: "The marketing. Nobody browses an app store looking for a local salon. You must send your own customers to the store page yourself.",
+      },
+      {
+        kind: "p",
+        text: "Compare that with a professional website: $500\u2013$3,000 once, plus a small yearly cost for domain and hosting. It works on every phone, needs no install, and Google sends you new customers free.",
+      },
+      {
+        kind: "callout",
+        text: "The build price is never the full price. Stores, maintenance, and updates cost real money every year \u2014 ask for the full number before you agree to anything.",
+      },
+      { kind: "h2", text: "Which Businesses Benefit Most From an App?" },
+      {
+        kind: "p",
+        text: "An app pays off fastest where customers return often:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Restaurants and cafes: app orders carry 20\u201330% higher values, and 30\u201350% of orders come via the app within six months.",
+          "Salons and med spas: push reminders cut no-shows by 40\u201360%.",
+          "Retail and online shops: app users show about 2x higher lifetime value.",
+          "Gyms and fitness studios: class bookings and memberships live naturally inside an app.",
+          "Delivery businesses: saved addresses and one-tap reordering remove the friction that loses orders.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "If your business is on this list, an app may be your next step.",
+      },
+      { kind: "h2", text: "The Smart Order: Website First, App Second" },
+      {
+        kind: "p",
+        text: "Businesses that win with apps almost always follow the same order.",
+      },
+      {
+        kind: "p",
+        text: "Step 1: Build the website. It is how strangers find you on Google, check prices, see your real work, and contact you \u2014 no install, no friction. AI tools like ChatGPT read it too when they recommend a business.",
+      },
+      {
+        kind: "p",
+        text: "Step 2: Grow repeat customers. Once people keep coming back, you have an audience worth an app.",
+      },
+      {
+        kind: "p",
+        text: "Step 3: Add the app for your regulars. Now the app has a job: faster reordering, loyalty rewards, and reminders.",
+      },
+      {
+        kind: "p",
+        text: "There is also a middle step many owners miss: an installable website. A modern website can offer an \"add to home screen\" button, just like an app. Only about 9% of websites offer this today, so even this small step puts you ahead.",
+      },
+      {
+        kind: "p",
+        text: "CRAFTLOGIC builds both sides of this order \u2014 fast, professional websites first, and mobile apps when the business is ready. See our work at craftlogic.live/work (https://craftlogic.live/work) and our services at craftlogic.live/#services (https://craftlogic.live/#services).",
+      },
+      {
+        kind: "callout",
+        text: "Win discovery on the web first. Then give the customers who keep coming back an app. That order saves money \u2014 and it works.",
+      },
+      { kind: "h2", text: "The Bottom Line" },
+      {
+        kind: "p",
+        text: "An app is a powerful tool for the right business at the right time \u2014 not a starting point. Start with the website that brings strangers to your door, grow the regulars, and build the app when they are ready.",
+      },
+      {
+        kind: "p",
+        text: "Want to see what your website could look like first? Claim a Free Homepage Preview at craftlogic.live (https://craftlogic.live) or reach out at info@craftlogic.live. See your real design before you pay anything \u2014 with an exact, all-inclusive quote and no hidden costs.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "Does my small business need an app in 2026?",
+      },
+      {
+        kind: "p",
+        text: "Most small businesses do not \u2014 not yet. If your customers visit weekly, book or order repeatedly, and would return for reminders and rewards, an app can pay off. If customers find you once and rarely return, a fast professional website brings far more value for far less money.",
+      },
+      {
+        kind: "p",
+        text: "How much does a mobile app cost for a small business?",
+      },
+      {
+        kind: "p",
+        text: "A simpler custom app usually costs $20,000\u2013$80,000 to build, with 15\u201320% of that amount every year for maintenance, plus store fees. The average app project across all sizes is about $90,780 (Clutch). A professional website, by comparison, typically costs $500\u2013$3,000 once.",
+      },
+      {
+        kind: "p",
+        text: "Is a mobile app better than a website?",
+      },
+      {
+        kind: "p",
+        text: "It depends on the job. Apps convert better and keep loyal customers longer, with about 3.5% conversion versus 2% on mobile web. But websites win on discovery \u2014 strangers find you on Google with no install \u2014 and 70\u201390% of first purchases still start on the web.",
+      },
+      {
+        kind: "p",
+        text: "What is the cheapest way to get an app-like experience?",
+      },
+      {
+        kind: "p",
+        text: "Build an installable website first. A modern website can offer an \"add to home screen\" button with an icon and fast loading, just like an app, with no app store and no install wall. Only about 9% of websites offer this today, so it already sets you apart.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
