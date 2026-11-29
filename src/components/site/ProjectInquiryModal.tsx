@@ -90,68 +90,69 @@ export function ProjectInquiryModal({ isOpen, onClose }: ProjectInquiryModalProp
     }, 2500);
   };
 
-  // Direct Email Dispatch to info@craftlogic.live
+  // Instant send: success shows at once, the email goes in the background.
+  // The user never waits on the network (FormSubmit can take seconds).
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (submitting) return;
     setSubmitting(true);
     setErrorMessage("");
 
+    const payload = {
+      name: formData.name,
+      email: formData.email,
+      phone: formData.phone || "Not provided",
+      projectType: formData.projectType || "Not specified",
+      budget: formData.budget || "Not specified",
+      timeline: formData.timeline || "Not specified",
+      requirements: formData.details || "Not specified",
+      _subject: `CRAFTLOGIC Project Lead: ${formData.name}`,
+    };
+
+    // Success screen right away — no waiting for the email round-trip.
+    setSubmitted(true);
+    setSubmitting(false);
+    let closed = false;
+    const closeTimer = setTimeout(() => {
+      closed = true;
+      setFormData(initialFormState);
+      setSubmitted(false);
+      onClose();
+    }, 2500);
+
     try {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 15000);
       const response = await fetch(`https://formsubmit.co/ajax/${OFFICIAL_EMAIL}`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
           Accept: "application/json",
         },
-        body: JSON.stringify({
-          name: formData.name,
-          email: formData.email,
-          phone: formData.phone || "Not provided",
-          projectType: formData.projectType || "Not specified",
-          budget: formData.budget || "Not specified",
-          timeline: formData.timeline || "Not specified",
-          requirements: formData.details || "Not specified",
-          _subject: `CRAFTLOGIC Project Lead: ${formData.name}`,
-        }),
+        body: JSON.stringify(payload),
+        keepalive: true,
+        signal: controller.signal,
       });
-
-      if (response.ok) {
-        setSubmitted(true);
-        setTimeout(() => {
-          setFormData(initialFormState);
-          setSubmitted(false);
-          onClose();
-        }, 3000);
-      } else {
-        // Automatic WhatsApp fallback if FormSubmit needs initial activation
-        const text = encodeURIComponent(generateLeadMessage());
-        window.open(
-          `https://wa.me/${OFFICIAL_WHATSAPP}?text=${text}`,
-          "_blank",
-          "noopener,noreferrer"
-        );
-        setSubmitted(true);
-        setTimeout(() => {
-          setFormData(initialFormState);
-          setSubmitted(false);
-          onClose();
-        }, 3000);
+      clearTimeout(timeout);
+      const data = await response.json().catch(() => null);
+      if (!response.ok || (data && data.success === "false")) {
+        throw new Error("FormSubmit rejected the inquiry");
       }
     } catch {
+      // Background send failed — bring the form back with a WhatsApp fallback
+      // instead of pretending the email went through.
+      if (closed) return;
+      clearTimeout(closeTimer);
+      setSubmitted(false);
+      setErrorMessage(
+        "Email foran send nahi ho saka — WhatsApp par bhej dein, wo foran pahunch jayega."
+      );
       const text = encodeURIComponent(generateLeadMessage());
       window.open(
         `https://wa.me/${OFFICIAL_WHATSAPP}?text=${text}`,
         "_blank",
         "noopener,noreferrer"
       );
-      setSubmitted(true);
-      setTimeout(() => {
-        setFormData(initialFormState);
-        setSubmitted(false);
-        onClose();
-      }, 3000);
-    } finally {
-      setSubmitting(false);
     }
   };
 
