@@ -189,7 +189,7 @@ const BUSINESS_SHOWCASE_LIST: BusinessShowcaseItem[] = [
     brand: "NEXTGEN",
     heroHeadline: "Master Digital Skills",
     ctaLabel: "Enroll",
-    imageUrl: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=400&q=80",
+    imageUrl: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=80",
     accentColor: "#2563EB",
   },
   {
