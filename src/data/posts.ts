@@ -4352,6 +4352,190 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "website-traffic-but-no-leads",
+    title: "Why Your Website Gets Traffic but No Leads in 2026",
+    description: "Your website gets visitors but no enquiries? Find out if the problem is traffic, conversion or slow follow-up \u2014 then fix it with 7 quick checks today.",
+    date: "December 1, 2026",
+    published: "2026-12-01",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "53% of mobile visitors leave a page that takes longer than 3 seconds to load. Yet the visits still show up in your analytics \u2014 so the website looks busy while the phone stays silent.",
+      },
+      {
+        kind: "p",
+        text: "That gap is the most common complaint we hear from business owners: \"People visit my website, but nobody calls.\" The good news is that the cause is almost always one of three things \u2014 and each one has a different fix.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/website-traffic-but-no-leads.jpg",
+        alt: "A laptop on a desk showing a website traffic analytics dashboard with charts and a world map",
+      },
+      { kind: "h2", text: "How Do I Know Why My Website Isn't Getting Leads?" },
+      {
+        kind: "p",
+        text: "Before you change anything \u2014 or pay for a redesign or more ads \u2014 pull three numbers for the last 90 days. Rough counts are fine.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Visitors: how many people came to the site? Google Analytics, your website builder's dashboard, or your hosting provider can tell you.",
+          "Enquiries: how many calls, forms, and emails came from the website?",
+          "Customers: how many of those enquiries became paying work?",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Now match what you see to the table below. Most owners guess they have a traffic problem \u2014 but the trouble is often further down, in conversion or follow-up.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Very few visitors: Traffic \u2014 Search visibility, Google Business Profile.",
+          "Plenty of visitors, few enquiries: Conversion \u2014 The offer, the next step, speed, the form.",
+          "Decent enquiries, few customers: Follow-up \u2014 Reply speed, who owns the reply.",
+          "You cannot answer one of the three: Tracking \u2014 Basic tracking, before anything else.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "Pull the 3 numbers first \u2014 visitors, enquiries, customers. Fix the stage that is actually broken, not the one you guess is broken.",
+      },
+      { kind: "h2", text: "Problem 1: The Wrong People Are Finding You" },
+      {
+        kind: "p",
+        text: "A website can double its visits and still bring zero customers \u2014 if the visitors were never going to buy. Blog posts that rank for DIY questions, searches from far outside your area, and visitors looking for free help all count as traffic, but none of them will ever call you.",
+      },
+      {
+        kind: "p",
+        text: "Check it in Google Search Console, which is free. Look at the searches, pages, countries, and devices behind your visits. If most visits land on blog posts, come from another city, or ask \"how to do it yourself\", you have a traffic-quality problem, not a website problem.",
+      },
+      {
+        kind: "p",
+        text: "Fix it with three moves. Give each main service its own page, named in the words customers actually type \u2014 \"emergency plumber in Manchester\" gets found; \"Our Solutions\" does not. Keep your Google Business Profile active and complete, because for many local businesses it brings more calls than the website itself. And write service pages for buyers, not browsers.",
+      },
+      {
+        kind: "callout",
+        text: "Traffic is only good traffic if the visitor could become your customer. A hundred local buyers beat ten thousand distant readers.",
+      },
+      { kind: "h2", text: "Problem 2: Visitors Leave Without Getting in Touch" },
+      {
+        kind: "p",
+        text: "This is where most small business websites fall down \u2014 and it is usually fixable without starting over. People decide in seconds. Research by the Nielsen Norman Group found users often leave web pages in 10 to 20 seconds, so your value must be clear within about 10 seconds.",
+      },
+      { kind: "h2", text: "Does your first screen say what you do \u2014 and where?" },
+      {
+        kind: "p",
+        text: "Picture a visitor on a phone, giving your site a few seconds. The first screen must say what you do, who it is for, and where you work \u2014 then put one button directly underneath. A clever slogan is not a substitute.",
+      },
+      { kind: "h2", text: "Is the next step obvious \u2014 and easy on a phone?" },
+      {
+        kind: "p",
+        text: "Pick one primary action: book a call, request an appointment, or get a quote. Put it in the header, repeat it after every major section, and use the same words everywhere. If a customer has to scroll to find how to contact you, you have already lost some of them.",
+      },
+      { kind: "h2", text: "Is the page fast \u2014 and is there proof?" },
+      {
+        kind: "p",
+        text: "Google's research found 53% of mobile visitors leave a page that takes longer than 3 seconds to load. Oversized images and too many plugins are the usual culprits. And visitors want evidence before they act: in a Stanford study, the design and look of a website was the most common factor in how people judged its credibility (46.1% of comments), while BrightLocal's 2026 survey found 97% of consumers read reviews before choosing a local business. Put real reviews, real photos of real work, and prices near every call to action.",
+      },
+      { kind: "h2", text: "Does your form actually work?" },
+      {
+        kind: "p",
+        text: "Submit your own contact form today. Forms break after plugin updates, send to inboxes nobody checks, or ask for so much information that visitors give up. A form that lands in spam is a lost customer you never knew about.",
+      },
+      {
+        kind: "callout",
+        text: "Open your homepage on your phone. If you cannot tell what the business does \u2014 and tap to contact it \u2014 in 5 seconds, fix that before anything else.",
+      },
+      {
+        kind: "callout",
+        text: "One clear next step, repeated everywhere, beats five clever buttons that pull visitors in different directions.",
+      },
+      { kind: "h2", text: "Problem 3: The Enquiries Arrive \u2014 but the Reply Is Too Slow" },
+      {
+        kind: "p",
+        text: "Sometimes the website is doing its job and the business is not. The enquiry comes in, sits in an inbox overnight, and by the time someone replies the customer has already called the next business on Google.",
+      },
+      {
+        kind: "p",
+        text: "Research published in the Harvard Business Review found firms that responded within an hour were nearly seven times as likely to qualify the lead as those that responded an hour later. Speed of reply is a sales skill, not a website feature \u2014 but your website can help: instant confirmation, a booking link instead of a form, and a chatbot that answers outside working hours.",
+      },
+      {
+        kind: "p",
+        text: "Give one person ownership of every enquiry, with a named backup. Check the inbox twice a day at fixed times. And count it: if enquiries arrive but customers do not follow, the fix is in your process, not your pages.",
+      },
+      {
+        kind: "callout",
+        text: "Reply within the hour. Firms that respond within an hour are nearly 7x as likely to qualify the lead (Harvard Business Review).",
+      },
+      { kind: "h2", text: "The 15-Minute Check You Can Run on Your Website Today" },
+      {
+        kind: "list",
+        items: [
+          "Open your homepage on your phone. Can you tell what you do and who it is for in 5 seconds?",
+          "Count the taps it takes to reach your contact form or booking page. More than 2 is too many.",
+          "Submit your own form \u2014 and confirm the message arrives.",
+          "Check your analytics for the pages with the most visits. Are they service pages, or blog posts from far away?",
+          "Find your best review. Is it visible near a call to action?",
+          "Run your homepage through PageSpeed Insights. Does it load in under 3 seconds on mobile?",
+          "Check who replies to enquiries \u2014 and how fast.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "If you find three or more problems, fixing them one by one still costs less than a full redesign \u2014 but if the site is slow, hard to update, and no longer reflects your business, a rebuild is usually cheaper than patching it again and again.",
+      },
+      { kind: "h2", text: "What Should I Fix First on My Website?" },
+      {
+        kind: "p",
+        text: "Work in this order: tracking, traffic, conversion, follow-up. Without tracking you are guessing. Without the right traffic, a better page cannot help. Without a clear next step, visitors leave. And without a fast reply, even good enquiries go cold.",
+      },
+      {
+        kind: "p",
+        text: "That is also how we build at CRAFTLOGIC: every website we ship starts from the same question \u2014 what must a visitor do in the first 10 seconds? You can see the approach in our portfolio at craftlogic.live/work (https://craftlogic.live/work) and the full list of services at craftlogic.live/#services (https://craftlogic.live/#services).",
+      },
+      {
+        kind: "p",
+        text: "If your website gets visitors but no enquiries, do not guess at the fix. Claim a Free Homepage Preview at craftlogic.live (https://craftlogic.live) \u2014 we will show you exactly what your homepage should say and where the leads are leaking, before you pay anything. Or write to info@craftlogic.live. The preview is free, and the diagnosis takes 15 minutes of your time.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How many leads should a small business website bring?",
+      },
+      {
+        kind: "p",
+        text: "Across more than 41,000 pages, Unbounce's 2024 benchmark puts the median landing page conversion rate at 6.6%. That means roughly 6\u20137 enquiries per 100 visitors is normal. If yours is under 1\u20132%, something in the chain is broken \u2014 usually the first screen, the form, or the speed.",
+      },
+      {
+        kind: "p",
+        text: "Why does my website get traffic but no calls?",
+      },
+      {
+        kind: "p",
+        text: "Usually one of three reasons: the visitors were never going to buy (wrong traffic), the page never tells them what to do next (weak conversion), or the enquiries arrive but the reply is slow. Check the three numbers \u2014 visitors, enquiries, customers \u2014 to see which stage is leaking.",
+      },
+      {
+        kind: "p",
+        text: "How fast should I reply to a website enquiry?",
+      },
+      {
+        kind: "p",
+        text: "Within the hour. Research published in the Harvard Business Review found firms that responded within an hour were nearly seven times as likely to qualify the lead as those that waited longer. Set a named owner for every enquiry and check the inbox twice a day.",
+      },
+      {
+        kind: "p",
+        text: "Is a website redesign the fix for no leads?",
+      },
+      {
+        kind: "p",
+        text: "Only if three or more problems show up at once \u2014 slow pages, a weak headline, a buried call to action, and a broken form. Fix the headline, the button, the form, and the speed first; those four fixes cost little and recover most lost leads. A redesign makes sense when the site is hard to update and no longer reflects the business.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
