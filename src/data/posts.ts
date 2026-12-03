@@ -4536,6 +4536,196 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-long-build-a-website-2026",
+    title: "How Long Does It Take to Build a Website in 2026?",
+    description: "How long does a website take to build in 2026? A simple business site takes 1\u20132 weeks; a custom site 4\u20138 weeks. See the timeline and what slows it down.",
+    date: "December 3, 2026",
+    published: "2026-12-03",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "Ask ten web designers how long a website takes to build and you will get ten different answers \u2014 from 3 days to 6 months. Every one of them can be right, because \"a website\" is not one thing. A one-page site for a salon and an online store with 200 products are both websites, but they are not the same job.",
+      },
+      {
+        kind: "p",
+        text: "In 2026, a simple business website usually takes 1\u20132 weeks with a professional. A full custom business site takes 4\u20138 weeks. A store or a web app can take 3\u20136 months. The real question is not how long websites take \u2014 it is how long your website will take, and what you can do to make it faster.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-long-build-a-website-2026.jpg",
+        alt: "A modern laptop on a clean desk showing a website design in progress on screen, navy blue and teal accents, no people",
+      },
+      {
+        kind: "callout",
+        text: "A website with 5 pages and ready content can go live in 1\u20132 weeks. A website with no content can take months \u2014 same designer, same price.",
+      },
+      { kind: "h2", text: "How Long Does It Take to Build a Website in 2026? The Short Answer" },
+      {
+        kind: "p",
+        text: "The fastest honest answer is a range, not a single number. Published 2026 guides from Elementor, Bluehost and We.inc all agree on the same rough picture: a template or AI builder can put a simple site live in hours, a freelance designer usually needs 4\u201312 weeks, and custom development commonly runs 3\u20136 months or more.",
+      },
+      {
+        kind: "p",
+        text: "Here is the timeline by type of website:",
+      },
+      {
+        kind: "list",
+        items: [
+          "One-page site or landing page \u2014 DIY: a few hours to 2 days; with a professional: 1\u20132 weeks.",
+          "Small business site (5\u20138 pages) \u2014 DIY: 1\u20132 weeks; with a professional: 3\u20138 weeks.",
+          "Online store (under 50 products) \u2014 DIY: 2\u20135 days; with a professional: 4\u201310 weeks.",
+          "Site with bookings or memberships \u2014 DIY: 2\u20137 days; with a professional: 6\u201312 weeks.",
+          "Custom web app \u2014 DIY: not usually DIY; with a professional: 3\u20136+ months.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "These are planning ranges, not promises. Your project depends on three things: how many pages and features you need, whether your content is ready, and how fast decisions get made.",
+      },
+      { kind: "h2", text: "Where the Weeks Actually Go: The 6 Stages of Building a Website" },
+      {
+        kind: "p",
+        text: "A website project is a chain of stages, and each one depends on the last. This is what a typical 10-page site for a local service business looks like, stage by stage.",
+      },
+      { kind: "h2", text: "1. Planning and discovery (2\u20135 days)" },
+      {
+        kind: "p",
+        text: "This is where the job of the website is decided: who it is for, which pages it needs, and what a visitor should do on it. You answer questions, share examples you like, and agree on the page list.",
+      },
+      { kind: "h2", text: "2. Content (1\u20133 weeks)" },
+      {
+        kind: "p",
+        text: "Content means your text, photos, prices, reviews and logo \u2014 and this stage usually takes the longest. Most owners underestimate it. Writing honest, clear text about your own business is harder than it looks, and good photos take time to gather. Content is the number one reason website projects stall.",
+      },
+      {
+        kind: "callout",
+        text: "Content is the #1 delay \u2014 gather your text, photos and prices BEFORE the build starts, not during it.",
+      },
+      { kind: "h2", text: "3. Design (1\u20132 weeks)" },
+      {
+        kind: "p",
+        text: "The designer turns the plan into how the site actually looks: the homepage first, then the inner pages. You review it and give feedback. One combined round of feedback per stage keeps this fast; five small rounds of \"one more change\" slow it down.",
+      },
+      { kind: "h2", text: "4. Development and build (1\u20134 weeks)" },
+      {
+        kind: "p",
+        text: "The approved design is built into a working website: pages, forms, mobile layouts, booking or payment tools, and basic search setup (SEO \u2014 the work that helps Google find and rank your site). This is the stage most people picture, but it is usually less than half of the total time.",
+      },
+      { kind: "h2", text: "5. Testing (3\u20137 days)" },
+      {
+        kind: "p",
+        text: "Every page is checked on phones and computers, every form is tested, and speed is measured. Google's own data shows 53% of visitors leave a mobile page that takes more than 3 seconds to load \u2014 so this stage protects your money, not just your design.",
+      },
+      { kind: "h2", text: "6. Launch (1 day)" },
+      {
+        kind: "p",
+        text: "The site goes live: the domain is connected, the security certificate is switched on, and analytics are checked. One day of work, but only if everything before it is finished.",
+      },
+      { kind: "h2", text: "What Slows a Website Down Most? 3 Common Delays" },
+      {
+        kind: "p",
+        text: "Most websites are not late because the designer is slow. They are late because of three things owners control.",
+      },
+      { kind: "h2", text: "1. Content is not ready" },
+      {
+        kind: "p",
+        text: "This is the biggest delay of all. If the text and photos arrive two weeks late, the launch moves two weeks late. No designer can build pages from empty files.",
+      },
+      { kind: "h2", text: "2. Slow feedback and too many decision-makers" },
+      {
+        kind: "p",
+        text: "A design sent on Monday and answered on Friday costs a week. When four people must approve every page, each round takes days. One decision-maker, one answer per round, is the fastest way to launch.",
+      },
+      { kind: "h2", text: "3. Scope creep \u2014 adding things mid-build" },
+      {
+        kind: "p",
+        text: "Halfway through the build, someone says \"can we add a shop too?\" or \"let's add six more pages\". Every addition restarts design and testing for that part. Write new ideas down for version 2 instead.",
+      },
+      {
+        kind: "callout",
+        text: "One decision-maker + one feedback round per stage = the fastest launch. Never add new pages in the middle of a build \u2014 save them for version 2.",
+      },
+      { kind: "h2", text: "How to Get Your Website Live Faster: A 7-Step Checklist" },
+      {
+        kind: "p",
+        text: "You can cut weeks off your timeline before the build even starts. Do these seven things first:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Write your text now. One short paragraph per service, your prices, your location and opening hours.",
+          "Collect your photos. Real photos of your work, your shop and your team beat stock photos every time.",
+          "Gather your reviews. Copy your best Google reviews \u2014 they go on the site and build trust.",
+          "Pick one decision-maker. One person gives feedback, so nothing waits for a committee.",
+          "Agree the page list in writing. Home, services, about, proof, contact \u2014 and nothing extra until version 2.",
+          "Have your domain and logins ready. The designer needs access to your domain and hosting to launch.",
+          "Book one feedback slot per week. A fixed 30-minute slot keeps every stage moving.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "The launch date is set by your content, not by your designer. Prepare first, build second.",
+      },
+      { kind: "h2", text: "DIY or Hire a Professional? What the Extra Weeks Buy You" },
+      {
+        kind: "p",
+        text: "A website builder can put a simple site live in a weekend \u2014 and for a very small, simple business, that can be enough. But the time you save is time you spend yourself: writing, designing and fixing mobile layouts. And a template site still needs your content, your photos and your decisions.",
+      },
+      {
+        kind: "p",
+        text: "A professional takes longer because the work is bigger: strategy, custom design around your brand, clear copy, search setup, speed testing and a site that works properly on phones. The extra weeks buy you a website that brings customers, not just a website that exists. That is the difference between a site that is live and a site that works.",
+      },
+      {
+        kind: "p",
+        text: "At CRAFTLOGIC, we start with a Free Homepage Preview \u2014 you see the design of your homepage before you commit to anything. That removes the biggest delay of all: waiting to decide. See our work at craftlogic.live/work (https://craftlogic.live/work) and our services at craftlogic.live/#services (https://craftlogic.live/#services).",
+      },
+      { kind: "h2", text: "The Bottom Line" },
+      {
+        kind: "p",
+        text: "A small business website takes 3\u20138 weeks with a professional, a one-page site takes 1\u20132 weeks, and a store or custom app takes 3\u20136 months. The number that matters most is not the designer's speed \u2014 it is how ready your content is and how fast decisions get made. Prepare your text, photos and page list first, and your website can be live in weeks instead of months.",
+      },
+      {
+        kind: "p",
+        text: "Want to see how fast your website could be? Claim your Free Homepage Preview at craftlogic.live (https://craftlogic.live) or email info@craftlogic.live \u2014 see the design before you pay anything.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How long does it take to build a small business website in 2026?",
+      },
+      {
+        kind: "p",
+        text: "A typical small business website with 5\u20138 pages takes 3\u20138 weeks with a professional designer. A one-page site can be live in 1\u20132 weeks, while a store with bookings or payments usually takes 6\u201312 weeks.",
+      },
+      {
+        kind: "p",
+        text: "Can a website be built in one day?",
+      },
+      {
+        kind: "p",
+        text: "A simple one-page website can go live in a day if all the text, photos and prices are ready in advance. A full business website cannot be done well in a day, because design, testing and search setup all take real time.",
+      },
+      {
+        kind: "p",
+        text: "Why do some websites take 6 months to build?",
+      },
+      {
+        kind: "p",
+        text: "Custom websites with online stores, memberships, booking systems or special integrations take 3\u20136 months or more. The extra time goes to planning business rules, building custom features, testing and fixing edge cases before launch.",
+      },
+      {
+        kind: "p",
+        text: "What should I prepare before hiring a web designer?",
+      },
+      {
+        kind: "p",
+        text: "Prepare your service descriptions, prices, real photos, best customer reviews, logo and domain login. Having this ready before the build starts is the single fastest way to get your website live on time.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
