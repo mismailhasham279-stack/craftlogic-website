@@ -4726,6 +4726,171 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "qr-ordering-website-for-restaurants",
+    title: "How a QR Ordering Website Works for Restaurants",
+    description: "How does a QR ordering website work? Customers scan, order and pay from their phone \u2014 no app download. See what a restaurant QR system needs in 2026.",
+    date: "December 5, 2026",
+    published: "2026-12-05",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "A customer sits down at a table, points their phone at a small QR code, and orders dinner in under a minute. No app to download. No waiting for a waiter to bring a paper menu. No waving for the bill. That is what a QR ordering website does \u2014 and it is exactly what we built with ZAIQA, a full restaurant ordering system that runs entirely in the browser.",
+      },
+      {
+        kind: "p",
+        text: "ZAIQA is not a concept sketch. It is a working demo: a customer menu, a cart, live order tracking, a kitchen display, a counter screen, payment, tips, split bills, feedback, and even games to play while the food is cooking. This post walks through every part of it \u2014 what it does, how it works, and why each piece matters for a real restaurant.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/qr-ordering-website-for-restaurants.jpg",
+        alt: "A smartphone on a restaurant table showing a food menu, next to a QR code stand, no people",
+      },
+      {
+        kind: "callout",
+        text: "A QR ordering website is not an app. The customer scans, orders and pays from their phone's browser \u2014 nothing to install, nothing to update.",
+      },
+      { kind: "h2", text: "How Does QR Ordering Actually Work?" },
+      {
+        kind: "p",
+        text: "It starts with a small stand on the table. Each table has its own QR code, so the system always knows where the order belongs. The customer scans it with their normal phone camera \u2014 no special app \u2014 and the menu opens straight away, with photos and prices for every dish.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Scan the QR code on the table \u2014 the menu opens in the phone's browser.",
+          "Browse the menu \u2014 real dish photos, prices, and spice levels (Halki, Normal, Tez).",
+          "Add dishes to the cart and tap \"Order Karo\" \u2014 no payment yet for dine-in.",
+          "The order appears on the kitchen display instantly, with the table number.",
+          "Track the order live: received, preparing, ready, served.",
+          "Eat first, then pay the bill from the same phone.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Takeaway and delivery work the other way round: the customer pays first, then the kitchen starts cooking. Dine-in is eat first, pay later \u2014 because nobody wants to pay before they have tasted the food.",
+      },
+      { kind: "h2", text: "What Happens in the Kitchen?" },
+      {
+        kind: "p",
+        text: "Every order lands on a live kitchen display the moment the customer taps \"Order Karo\". The kitchen sees the table number, the dishes, and any special instructions \u2014 and the system even announces each new order out loud, naming its table, so nobody has to keep staring at a screen. Each cooking station has a timer, and if a dish takes longer than about five minutes, the timer turns red and the kitchen gets an error notification.",
+      },
+      {
+        kind: "p",
+        text: "The kitchen controls the whole flow with two buttons: \"Ready Karo\" when the dish is cooked, and \"Serve Karo\" when it reaches the table. Those two taps drive the tracking screen on the customer's phone. And if a customer cancels while the order is still being prepared, the kitchen display shows a big red \"ORDER CANCELLED \u2014 do not make this order\" warning, so no food is wasted.",
+      },
+      {
+        kind: "callout",
+        text: "The kitchen display is the heart of the system. If the kitchen cannot see the order clearly, the whole system fails \u2014 so it shows table, dishes, instructions and timers in one glance.",
+      },
+      { kind: "h2", text: "Eat First, Pay Later \u2014 Why the Order of Steps Matters" },
+      {
+        kind: "p",
+        text: "Most ordering apps ask for payment first. For a restaurant table, that feels wrong \u2014 the customer has not eaten anything yet. So ZAIQA flips it: dine-in customers order, eat, and only then see the \"Pay Bill\" button. The bill appears only on the payment page, never before, so the customer enjoys the meal without a price tag sitting on the screen.",
+      },
+      {
+        kind: "p",
+        text: "Payment itself is simple and honest. The payment page shows the restaurant's number and QR code together, and the customer pays from their own JazzCash, Easypaisa or banking app. Then they tap \"Payment Done\" and show the payment screenshot at the counter. There is no upload and no transaction ID to type \u2014 the counter verifies it in person.",
+      },
+      { kind: "h2", text: "What Does the Customer Do While Waiting?" },
+      {
+        kind: "p",
+        text: "Waiting is the most boring part of eating out \u2014 and the easiest part to fix. While the food is cooking, the tracking page shows a live timeline of the order, a \"Call Waiter\" button right at the top, and three games to play: Perfect Stop, a hard timing challenge; Racing 3D, a fast driving game; and Chess, against the computer or another table. Winning a game earns 10% or 20% off the bill.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/qr-ordering-tracking-screen.jpg",
+        alt: "A smartphone showing a live order tracking timeline with a racing game, next to a plate of food, no people",
+      },
+      {
+        kind: "p",
+        text: "The customer can also change tables from the tracking page \u2014 pick a new table number and the kitchen sees it within two seconds. And if something is wrong with the order, they can cancel it from the same page while it is still being prepared. Everything the customer might need is on one screen, not hidden in menus.",
+      },
+      { kind: "h2", text: "Payment, Tip, Split Bill and Feedback" },
+      {
+        kind: "p",
+        text: "The payment page is where the money details live \u2014 and only there. The customer can add a tip (Rs 0, 50, 100, 200, or a custom amount), split the bill between up to four people, and use reward points earned from earlier visits for a discount. The final bill, with everything included, appears on this one page.",
+      },
+      {
+        kind: "p",
+        text: "After the meal, the customer can leave feedback \u2014 stars, a name and a short comment \u2014 and it appears on the restaurant's homepage for future customers to see. Real reviews from real meals are the strongest advertising a restaurant has, and this system collects them at exactly the right moment: right after a good meal.",
+      },
+      { kind: "h2", text: "Paper Menu vs QR Ordering" },
+      {
+        kind: "list",
+        items: [
+          "Ordering \u2014 Paper menu: wait for a waiter, then wait again. QR ordering: scan and order in under a minute.",
+          "Menu changes \u2014 Paper menu: reprint the whole menu. QR ordering: no printing at all.",
+          "Kitchen \u2014 Paper menu: shouted orders, paper slips. QR ordering: live display with table and timers.",
+          "Waiting \u2014 Paper menu: boredom. QR ordering: live tracking and games.",
+          "Payment \u2014 Paper menu: wave for the bill. QR ordering: Pay Bill button, tip and split bill.",
+          "Feedback \u2014 Paper menu: never collected. QR ordering: stars and comment on the homepage.",
+        ],
+      },
+      { kind: "h2", text: "Everything Inside ZAIQA \u2014 the Full List" },
+      {
+        kind: "p",
+        text: "Homepage, menu, cart, live tracking, payment, feedback, kitchen display, table QR codes, order history, and a counter screen with live orders, 8 tables and billing. Tip, split bill, reward points, three waiting games, table change, order cancel, and customer reviews on the homepage.",
+      },
+      {
+        kind: "p",
+        text: "For customers without a phone, the counter takes the order directly \u2014 the kitchen, tracking and billing work exactly the same. A location check is built in for dine-in orders, so nobody can order a table's food from home, and the WiFi password stays on the table card, not on the website.",
+      },
+      { kind: "h2", text: "What Is Still Coming Next?" },
+      {
+        kind: "p",
+        text: "ZAIQA is a working demo, not a finished product. The next steps are connecting a real database so orders work live across many phones at once, adding staff logins and roles, an automatic payment gateway for card payments, and a live chat between customers and staff. The foundation \u2014 menu, cart, kitchen, tracking, payment \u2014 is already built and working.",
+      },
+      {
+        kind: "callout",
+        text: "Build the core first, then add the extras. A QR system that takes orders, shows them in the kitchen and takes payment is useful on day one \u2014 chat and logins can wait for day two.",
+      },
+      { kind: "h2", text: "The Bottom Line" },
+      {
+        kind: "p",
+        text: "A QR ordering website removes the slowest parts of eating out: waiting for a menu, waiting to order, waiting for the bill. The customer orders in a minute, watches the food being made, plays a game while waiting, and pays after eating. The kitchen sees every order clearly, with timers and voice alerts. And the restaurant gets feedback, tips and repeat visits \u2014 without printing a single paper menu.",
+      },
+      {
+        kind: "p",
+        text: "Want a QR ordering system like this for your restaurant \u2014 or a website that brings customers to your business? Claim a Free Homepage Preview at craftlogic.live (https://craftlogic.live) or email info@craftlogic.live \u2014 see the design before you pay anything.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "Does the customer need to download an app to order?",
+      },
+      {
+        kind: "p",
+        text: "No. The customer scans the QR code with their normal phone camera and the menu opens in the browser. Nothing to install, nothing to update \u2014 it works on any phone.",
+      },
+      {
+        kind: "p",
+        text: "How does payment work in a QR ordering system?",
+      },
+      {
+        kind: "p",
+        text: "For dine-in, the customer eats first and pays later. The payment page shows the restaurant's number and QR code; the customer pays from their own payment app, taps \"Payment Done\", and shows the screenshot at the counter.",
+      },
+      {
+        kind: "p",
+        text: "What if a customer does not have a smartphone?",
+      },
+      {
+        kind: "p",
+        text: "The counter takes the order for them. The kitchen display, tracking and billing work exactly the same, so no customer is ever turned away.",
+      },
+      {
+        kind: "p",
+        text: "Can my restaurant get a QR ordering website like ZAIQA?",
+      },
+      {
+        kind: "p",
+        text: "Yes. CRAFTLOGIC builds custom QR ordering websites for restaurants \u2014 menu, kitchen display, live tracking, payment, tips and feedback included. Start with a Free Homepage Preview at craftlogic.live (https://craftlogic.live).",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
