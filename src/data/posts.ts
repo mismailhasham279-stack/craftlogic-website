@@ -4891,6 +4891,239 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-to-choose-a-web-designer",
+    title: "How to Choose a Web Designer in 2026: 7 Checks",
+    description: "Hiring a web designer? Ask these 7 questions first: live sites, a fixed price in writing, who owns your domain \u2014 and the red flags that mean walk away.",
+    date: "December 5, 2026",
+    published: "2026-12-05",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "46.1% of people judge a business's credibility by its website design (Stanford). Most small businesses hire a web designer only once \u2014 and then live with the result for years.",
+      },
+      {
+        kind: "p",
+        text: "So this is not a design decision. It is a hiring decision. Pick the wrong designer and you do not just lose the fee \u2014 you lose months of customers who visited a slow, confusing website and never came back.",
+      },
+      {
+        kind: "p",
+        text: "The good news: you can judge a web designer before you pay anything. Ask the right questions, test what they have actually built, and read the answers in writing. Here is how.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-to-choose-a-web-designer.jpg",
+        alt: "A laptop showing website design mockups, a smartphone, a checklist notebook and a coffee cup on a bright desk, navy blue and teal tones, no people",
+      },
+      {
+        kind: "callout",
+        text: "Judge the work, not the sales call. A good designer proves it with live websites you can open on your phone \u2014 not with promises.",
+      },
+      { kind: "h2", text: "How Do You Choose a Web Designer? Start With the Job, Not the Look" },
+      {
+        kind: "p",
+        text: "Before you call anyone, write down three things in plain words:",
+      },
+      {
+        kind: "list",
+        items: [
+          "What the site must do \u2014 Get more calls? Take bookings? Sell products? \"Look professional\" is a start, but \"get 5 more appointment requests a month\" is a goal a designer can build around.",
+          "Roughly how many pages \u2014 A home, services and contact page is a very different job from a page for every service and every town you serve.",
+          "Your budget range \u2014 Prices vary a lot. A clear range gets you honest quotes instead of guesswork.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "This short brief does two things. It turns vague quotes into comparable ones \u2014 because every designer is now pricing the same job. And it shows you immediately who listens: a good designer asks about your customers first, and about colours last.",
+      },
+      {
+        kind: "callout",
+        text: "Write the brief first \u2014 what the site must do, how many pages, your budget range. Two pages of brief beats ten sales calls.",
+      },
+      { kind: "h2", text: "7 Questions to Ask a Web Designer Before You Hire" },
+      { kind: "h2", text: "1. Can I see live websites you have built?" },
+      {
+        kind: "p",
+        text: "Screenshots are easy to polish. Ask for links to live websites, then open them on your phone. Check how fast they load, how easy they are to use, and whether the call or booking button is visible without scrolling.",
+      },
+      {
+        kind: "p",
+        text: "Run at least three of them through PageSpeed Insights \u2014 Google's free speed tool \u2014 and read the mobile result. A portfolio is a claim; a live website is evidence. If a designer has no live sites to show, that is your answer.",
+      },
+      { kind: "h2", text: "2. Is the price fixed \u2014 and what exactly does it include?" },
+      {
+        kind: "p",
+        text: "Get the price in writing, with a list next to it: how many pages, who writes the words, whether photos are included, how many rounds of changes you get, and whether SEO setup is part of the price.",
+      },
+      {
+        kind: "p",
+        text: "A fixed, itemised price protects both sides. The cheapest quote and the most expensive quote are usually describing completely different amounts of work \u2014 and you only find out which one you bought when the extra bills arrive.",
+      },
+      { kind: "h2", text: "3. Who owns the website, the domain, and the accounts?" },
+      {
+        kind: "p",
+        text: "This is the question most owners forget \u2014 and the one that hurts most later. Your domain, your hosting account, and your website must be in your name, with your email, from day one.",
+      },
+      {
+        kind: "p",
+        text: "If the designer registers the domain in their own name, you do not own your own website. Leaving them later can mean losing the address your customers know. Get ownership in writing before any money moves.",
+      },
+      {
+        kind: "callout",
+        text: "Your domain, your hosting, your accounts \u2014 in your name. If a designer will not put that in writing, walk away.",
+      },
+      { kind: "h2", text: "4. Who writes the words?" },
+      {
+        kind: "p",
+        text: "A beautiful website with empty or copied words does not sell. Ask who writes the text on each page: you, or the designer? If the designer writes it, is that included in the price, or charged extra?",
+      },
+      {
+        kind: "p",
+        text: "Good website words answer the customer's question in seconds \u2014 what you do, where, for how much, and how to reach you. If nobody is responsible for the words, the website will look finished and say nothing.",
+      },
+      { kind: "h2", text: "5. How will the site work on phones?" },
+      {
+        kind: "p",
+        text: "Most of your customers will visit on a phone. Google judges your site mostly by what it sees on a phone, too \u2014 it finished moving to mobile-first indexing in 2023.",
+      },
+      {
+        kind: "p",
+        text: "So ask how the designer tests on phones, not just on a laptop screen. The call button, the booking form and the prices must be easy to reach with one thumb. Open their live sites on your own phone and try to call the business yourself \u2014 if you have to pinch, zoom or squint, the designer has failed this test.",
+      },
+      { kind: "h2", text: "6. How will customers find it on Google?" },
+      {
+        kind: "p",
+        text: "A website nobody finds is a shop with no street. Ask what search setup is included: page titles, a Google Business Profile connection, fast loading, and pages written around what your customers actually search for.",
+      },
+      {
+        kind: "p",
+        text: "And listen carefully to the promise. No one can guarantee a #1 spot on Google \u2014 not a freelancer, not an agency, not anyone. A designer who promises it is either guessing or lying. An honest designer tells you what they will do to help you rank, and what they cannot control.",
+      },
+      { kind: "h2", text: "7. What will it cost after launch?" },
+      {
+        kind: "p",
+        text: "The launch price is only half the story. Ask what you pay every month after the site goes live \u2014 hosting, updates, small changes \u2014 and what happens if you stop paying.",
+      },
+      {
+        kind: "p",
+        text: "Some designers charge a low build price and a high monthly fee that never ends. Others hand you the site and disappear. Neither is wrong on its own, but you should know which one you are buying before you sign.",
+      },
+      {
+        kind: "callout",
+        text: "Ask the after-launch price before you sign \u2014 hosting, updates, changes. The cheapest build can become the most expensive website.",
+      },
+      { kind: "h2", text: "Freelancer, Studio, or Website Builder: Which Fits Your Business?" },
+      {
+        kind: "p",
+        text: "There is no single right answer \u2014 only the right fit for your size and budget.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Freelance designer \u2014 Best when: small site, tight budget, you want one person who knows your business. Watch out for: one person only \u2014 if they are busy or move on, support stops.",
+          "Small studio / agency \u2014 Best when: bigger site, bookings or a shop, you want process and backup. Watch out for: costs more, and you may not work with the person you met at the pitch.",
+          "Website builder (DIY) \u2014 Best when: very small budget, simple site, and you enjoy writing your own words. Watch out for: you are the designer, the writer and the support team \u2014 it takes weekends.",
+          "Productised service \u2014 Best when: fixed package, fixed monthly price, proven setup. Watch out for: less custom \u2014 check it fits your business before you commit.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "The deciding question is not price. It is who answers when something breaks. A cheap site with no support costs more in lost customers than a proper site ever will.",
+      },
+      { kind: "h2", text: "Red Flags: When to Walk Away From a Web Designer" },
+      {
+        kind: "p",
+        text: "Some signs mean \"ask more questions\". These mean \"walk away\":",
+      },
+      {
+        kind: "list",
+        items: [
+          "A guaranteed #1 ranking on Google \u2014 Impossible to promise, and Google says so itself.",
+          "No live websites to show you \u2014 only screenshots, mockups or templates.",
+          "The domain or hosting registered in their name, not yours.",
+          "No written proposal or contract \u2014 just a price on a phone call.",
+          "Pressure to pay everything upfront before any work is shown.",
+          "A very low price with no detail on what is included \u2014 the detail is where the extra bills hide.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "One red flag is a warning. Two red flags is a decision \u2014 find another designer.",
+      },
+      { kind: "h2", text: "The 10-Minute Test Before You Pay Anything" },
+      {
+        kind: "p",
+        text: "Do this for every designer on your shortlist. It takes ten minutes and saves months of regret:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Open three of their live sites on your phone \u2014 Do they load fast? Is the call button visible?",
+          "Run one through PageSpeed Insights (free, from Google) and read the mobile score.",
+          "Fill in a contact form on one of their sites \u2014 Does it work? Does anyone reply?",
+          "Ask who owns the domain and hosting \u2014 and ask for it in writing.",
+          "Ask for the price in writing \u2014 fixed, itemised, with the monthly cost after launch.",
+          "Ask who writes the words and how many changes are included.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "Ten minutes, six checks, before you pay anything. A good designer welcomes the test \u2014 only a bad one fears it.",
+      },
+      { kind: "h2", text: "What This Means for Your Business" },
+      {
+        kind: "p",
+        text: "Choosing a web designer is choosing who builds the first thing most customers ever see of your business. Get it right and the website quietly brings calls, bookings and sales for years. Get it wrong and you pay twice \u2014 once for the website, and once to fix it.",
+      },
+      {
+        kind: "p",
+        text: "So do not hire the cheapest quote, or the loudest promise. Hire the designer whose live sites work on your phone, whose price is fixed and in writing, and who puts your domain in your name.",
+      },
+      {
+        kind: "p",
+        text: "And that is exactly how CRAFTLOGIC (https://craftlogic.live/) works. You see the real design for your business first \u2014 a free homepage preview, built for your service and your town, before you pay anything. Only when you like the design do we agree on an exact, all-inclusive quote. No hidden costs, no surprises. CRAFTLOGIC projects start at $500.",
+      },
+      {
+        kind: "p",
+        text: "Ready to see what your website could look like? Visit CRAFTLOGIC (https://craftlogic.live/) or write to info@craftlogic.live and claim your free homepage preview today \u2014 then decide with your eyes, not with a sales call.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How much does a web designer cost for a small business in 2026?",
+      },
+      {
+        kind: "p",
+        text: "It depends on scope: a simple business site usually costs far less than a shop or a booking system, and the cheapest and most expensive quotes often describe different amounts of work. Always ask for a fixed, itemised price in writing \u2014 and compare what is included, not just the number.",
+      },
+      {
+        kind: "p",
+        text: "Should I hire a freelancer or an agency to build my website?",
+      },
+      {
+        kind: "p",
+        text: "A freelancer is usually cheaper and more personal, which suits a small site; a small studio costs more but brings process and backup if one person is away. Choose by the size of your site and who answers when something breaks \u2014 not by the lowest price.",
+      },
+      {
+        kind: "p",
+        text: "Who should own my domain name?",
+      },
+      {
+        kind: "p",
+        text: "You should \u2014 always, in your own name, with your own email on the account. If a designer registers your domain in their name, you do not own your own website address, and leaving them later can mean losing it.",
+      },
+      {
+        kind: "p",
+        text: "Can a web designer guarantee my site will rank #1 on Google?",
+      },
+      {
+        kind: "p",
+        text: "No \u2014 nobody can guarantee a #1 ranking, and Google says so itself. A good designer will explain what they do to help you rank (fast pages, clear titles, local setup) and will never sell you a guaranteed position.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
