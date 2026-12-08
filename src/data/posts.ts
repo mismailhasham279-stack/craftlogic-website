@@ -5312,6 +5312,211 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "when-to-redesign-your-website",
+    title: "When to Redesign Your Website: 7 Signs It's Time in 2026",
+    description: "Is your website quietly costing you customers? Learn the 7 signs your site needs a redesign in 2026 \u2014 and when a simple refresh is enough instead.",
+    date: "December 8, 2026",
+    published: "2026-12-08",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "75% of people judge a business's credibility by its website design. That is the finding of Stanford's well-known web credibility research \u2014 and it means your website is often the first impression, the first salesperson, and the first reason a customer either calls you or clicks away.",
+      },
+      {
+        kind: "p",
+        text: "Most business websites have a practical life of 3 to 5 years. After that, the design looks dated, the technology falls behind, and Google's expectations move on. The question is not whether your site will need a redesign one day. The question is whether it needs one now \u2014 or whether a few small fixes will do the job for far less money.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/when-to-redesign-your-website.jpg",
+        alt: "A laptop on a bright desk showing a fresh, modern business website in navy blue and teal, beside it a tablet showing a dated, cluttered old website, a notebook with a checklist and a cup of coffee, soft natural daylight, no people",
+      },
+      { kind: "h2", text: "How Often Should You Redesign Your Website?" },
+      {
+        kind: "p",
+        text: "The honest answer: most small business websites need a meaningful rebuild every 3 to 5 years, with small improvements running continuously in between. A well-built, well-maintained site can last longer. A rushed one can feel old within a year.",
+      },
+      {
+        kind: "p",
+        text: "The calendar is a poor guide on its own. What matters is whether the site still does its job: it loads fast on a phone, it looks trustworthy next to your competitors, and it turns visitors into calls, bookings, or orders.",
+      },
+      {
+        kind: "p",
+        text: "In 3 to 5 years, a lot changes. Phones get bigger screens and faster connections, Google updates what it rewards, design trends move on, and your own business grows into new services. A site built for 2021 was built for a different internet \u2014 and your customers can feel the difference, even if they cannot name it.",
+      },
+      {
+        kind: "p",
+        text: "The habit that saves money: review your website once a year. Open it on your phone, try to call yourself, find your prices, and fill in your own contact form. If that 5-minute test feels awkward, your customers feel it too.",
+      },
+      { kind: "h2", text: "7 Signs Your Website Needs a Redesign in 2026" },
+      { kind: "h2", text: "1. It Is Painful to Use on a Phone" },
+      {
+        kind: "p",
+        text: "Google finished moving to mobile-first indexing in October 2023. In plain words, Google now judges your site mostly by what it sees on a phone \u2014 and most of your customers visit on one.",
+      },
+      {
+        kind: "p",
+        text: "Open your homepage on your phone and try to tap your phone number, read your services, and send a message. If you have to pinch, zoom, or squint, the site is failing its biggest test. In one test of 1,020 small business websites, only 12% scored \"good\" on mobile speed \u2014 and 1 in 3 homepages had no tap-to-call link at all.",
+      },
+      { kind: "h2", text: "2. It Is Slow \u2014 and the Fixes Have Hit Their Ceiling" },
+      {
+        kind: "p",
+        text: "Google's Core Web Vitals give you three clear targets: the main content should appear within 2.5 seconds, the page should respond to taps within 200 milliseconds, and nothing should jump around as it loads.",
+      },
+      {
+        kind: "p",
+        text: "If your site is slow on a normal phone connection and every speed fix only helps a little, the problem is usually the foundation \u2014 a heavy theme, an old builder, or outdated hosting. That is a redesign problem, not a settings problem.",
+      },
+      { kind: "h2", text: "3. Visitors Come but Do Not Get in Touch" },
+      {
+        kind: "p",
+        text: "Traffic without enquiries is the clearest business signal of all. People find you, they look around, and then they leave without calling, booking, or messaging.",
+      },
+      {
+        kind: "p",
+        text: "When that happens, the design is usually the cause: the call button is hidden, the form is too long, the prices are missing, or the page never tells the visitor what to do next. A redesign rebuilds that journey so the next step is obvious.",
+      },
+      { kind: "h2", text: "4. You Cannot Update It Yourself" },
+      {
+        kind: "p",
+        text: "Changing a price, a photo, or your opening hours should take five minutes. If every small change needs a developer \u2014 or you are afraid to touch the site because something might break \u2014 the site owns you instead of the other way around.",
+      },
+      {
+        kind: "p",
+        text: "A modern website is built so the owner can edit it safely. If yours is not, the platform underneath it is probably past its best.",
+      },
+      { kind: "h2", text: "5. It No Longer Matches Your Business" },
+      {
+        kind: "p",
+        text: "Your services changed. Your prices changed. Maybe your brand changed. But your website still tells the old story.",
+      },
+      {
+        kind: "p",
+        text: "Customers notice the gap fast. A salon that now offers bridal packages but shows a 2021 price list, or a contractor who now works across the whole city but whose site names one small area, is losing the exact customers it wants most.",
+      },
+      { kind: "h2", text: "6. It Is Built on Something Outdated" },
+      {
+        kind: "p",
+        text: "An old theme or page builder that is no longer supported, plugins that have not been updated in years, or warnings from your host about the software version \u2014 these are not cosmetic problems. They are security problems.",
+      },
+      {
+        kind: "p",
+        text: "Outdated software is the most common way small business websites get hacked. WordPress now recommends PHP 8.3 or newer, and PHP 8.2 stops receiving security fixes on December 31, 2026. If your site cannot be updated safely, it is time to rebuild it on something current.",
+      },
+      { kind: "h2", text: "7. You Hesitate Before Sending the Link" },
+      {
+        kind: "p",
+        text: "This is the simplest test of all. When a serious prospect asks for your website, do you send the link proudly \u2014 or do you apologise for it first?",
+      },
+      {
+        kind: "p",
+        text: "If your sales team avoids sending the link, or you send your Instagram page instead, your website is working against you. A website you are proud to share is not a luxury. It is the whole point.",
+      },
+      {
+        kind: "callout",
+        text: "One sign on its own is a symptom. Three or more signs at the same time is a diagnosis \u2014 your website is past due for a redesign.",
+      },
+      { kind: "h2", text: "Refresh vs Redesign vs Rebuild: Which One Do You Actually Need?" },
+      {
+        kind: "p",
+        text: "Not every tired website needs to be rebuilt from scratch. The right project depends on which layer is broken: the content, the design, or the platform underneath.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Refresh \u2014 New photos, copy, prices, reviews, same design. Time: Days. Typical cost: A few hundred dollars. Right when the site works well but the content is stale.",
+          "Redesign \u2014 New design and structure on the same platform. Time: 2\u20134 weeks. Typical cost: $1,000\u2013$5,000. Right when it looks dated, struggles on phones, or does not convert.",
+          "Rebuild \u2014 New design on a new, modern platform. Time: 8\u201312 weeks. Typical cost: $3,000+. Right when the technology is outdated or cannot be updated safely.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Most small businesses need a redesign, not a rebuild. A refresh fixes the words. A rebuild replaces the engine. A redesign \u2014 new layout, new mobile experience, faster pages, clearer journey to contact you \u2014 is the sweet spot for a site that is 3 to 5 years old.",
+      },
+      { kind: "h2", text: "How to Redesign Without Losing Your Google Rankings" },
+      {
+        kind: "p",
+        text: "A redesign done carelessly can destroy years of Google rankings in a single weekend. A redesign done properly keeps every ranking you earned and usually improves them. The difference is a short checklist:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Keep your page addresses the same wherever possible \u2014 especially the pages that already rank on Google.",
+          "Add redirects for every page that moves, so old links and bookmarks still land on the right page.",
+          "Keep your best content and your page titles \u2014 do not throw away the words Google already trusts.",
+          "Back up the whole site before anything changes, and test the new site on a private link first.",
+          "Check speed and mobile layout on real phones before launch, not after.",
+          "Ask Google to re-check the site in Search Console once the new design is live.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "Never launch a redesign on a Friday evening or during your busiest season. Launch midweek, watch the traffic for a week, and keep the old backup ready.",
+      },
+      { kind: "h2", text: "What Does a Website Redesign Cost in 2026?" },
+      {
+        kind: "p",
+        text: "For a small business, a professional redesign usually falls between $1,000 and $5,000, depending on the number of pages, the features you need, and how much content must be rewritten. A simple visual refresh costs a few hundred dollars. A full rebuild on a new platform starts higher and takes 8 to 12 weeks.",
+      },
+      {
+        kind: "p",
+        text: "Three things move the price most: how many pages the site has, whether it needs booking, payments, or a store, and whether the words and photos are ready or must be created.",
+      },
+      {
+        kind: "p",
+        text: "At CRAFTLOGIC, projects start from $500, and every project begins with a free homepage preview \u2014 so you see the new design before you commit to anything. You can view recent work at craftlogic.live/work (https://craftlogic.live/work) and the full service list at craftlogic.live/#services (https://craftlogic.live/#services).",
+      },
+      { kind: "h2", text: "The Bottom Line" },
+      {
+        kind: "p",
+        text: "Your website does not need a redesign because it looks old to you. It needs one when it stops doing its job: when it is slow on phones, when visitors leave without getting in touch, when you cannot update it, or when you hesitate to share the link.",
+      },
+      {
+        kind: "p",
+        text: "Run the 5-minute test today. Open your site on your phone, try to call yourself, and count the signs. One or two small problems can be fixed. Three or more mean it is time.",
+      },
+      {
+        kind: "p",
+        text: "Ready to see what your business could look like online? Claim your free homepage preview at https://craftlogic.live or email info@craftlogic.live \u2014 see the design first, then decide. No payment before you love the preview.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How often should a small business redesign its website?",
+      },
+      {
+        kind: "p",
+        text: "Most small business websites need a meaningful redesign every 3 to 5 years, with small content refreshes every year in between. Review the site yearly, and redesign when three or more warning signs appear at the same time.",
+      },
+      {
+        kind: "p",
+        text: "How much does a website redesign cost in 2026?",
+      },
+      {
+        kind: "p",
+        text: "A professional redesign for a small business usually costs $1,000 to $5,000, while a simple visual refresh costs a few hundred dollars. At CRAFTLOGIC, projects start from $500 and begin with a free homepage preview.",
+      },
+      {
+        kind: "p",
+        text: "Will a redesign hurt my Google rankings?",
+      },
+      {
+        kind: "p",
+        text: "It can \u2014 if URLs change without redirects or good content is deleted. Done properly, with the same page addresses, redirects for moved pages, and the same strong content kept, a redesign protects your rankings and usually improves them.",
+      },
+      {
+        kind: "p",
+        text: "What is the difference between a website refresh and a redesign?",
+      },
+      {
+        kind: "p",
+        text: "A refresh updates the words, photos, and prices while keeping the same design. A redesign changes the layout, the mobile experience, and the journey to contact you \u2014 and is the right choice when the site looks dated, is slow on phones, or does not bring in enquiries.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
