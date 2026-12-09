@@ -5517,6 +5517,177 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-customers-find-cleaning-company-online",
+    title: "How Customers Find a Cleaning Company Online in 2026",
+    description: "Most people Google a cleaning company before they book. Learn what customers search for, and what your website must show to turn clicks into bookings.",
+    date: "December 9, 2026",
+    published: "2026-12-09",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "A homeowner types \"house cleaning near me\" into Google, opens three results, and books one \u2014 usually within minutes. The companies that win that booking are rarely the cheapest. They are the ones whose website answers every question before the customer has to ask.",
+      },
+      {
+        kind: "p",
+        text: "Cleaning is a trust business. You are asking a stranger to come into your home, around your family and your belongings. That is why customers research a cleaning company more carefully than they research a restaurant \u2014 and why your website, not your price list, usually decides who gets the call.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-customers-find-cleaning-company-online.jpg",
+        alt: "A bright modern living room after a professional deep clean: sparkling kitchen counter with neatly arranged eco cleaning supplies and a spray bottle, folded fresh white towels, a vase with green leaves, sunlight through large windows, navy blue and teal accent cushions, spotless glossy wooden floor, no people",
+      },
+      { kind: "h2", text: "How Customers Actually Find a Cleaning Company in 2026" },
+      {
+        kind: "p",
+        text: "Most customers follow the same short journey. First, they search Google for phrases like \"cleaning services near me\", \"house cleaning [city]\", or \"deep cleaning cost\". Then they scan the map results and open two or three websites. The one that answers fastest usually gets the booking.",
+      },
+      {
+        kind: "p",
+        text: "Almost all of this happens on a phone, often late at night. The customer is on the sofa after work, not sitting at a desk during office hours. If your booking form only works during business hours, or your phone number is the only way to book, you are invisible at the exact moment customers are ready to say yes.",
+      },
+      { kind: "h2", text: "What customers do in the first 60 seconds" },
+      {
+        kind: "p",
+        text: "They check three things, in this order: do you clean what they need, do you serve their area, and can they see a price. If any of those answers is missing or buried, they tap the back button and open your competitor. You do not lose these customers to a better cleaner \u2014 you lose them to a clearer website.",
+      },
+      { kind: "h2", text: "What Customers Check Before They Book" },
+      {
+        kind: "p",
+        text: "Once your website passes the 60-second test, customers look for proof. Reviews come first. People trust recent, detailed reviews far more than a big total from years ago, and they notice whether the owner replies. A cleaning company with 40 fresh reviews mentioning deep cleans and reliable arrivals beats one with 200 old, vague ones.",
+      },
+      {
+        kind: "p",
+        text: "Photos of real work come second. Before-and-after photos of kitchens, bathrooms, and floors prove your team actually does the work. Stock photos of spotless homes prove nothing about you. Customers can tell the difference, and it shapes who they trust with their keys.",
+      },
+      {
+        kind: "p",
+        text: "Then comes the practical proof: are you insured and bonded, is your team background-checked, and do you bring your own supplies? For a business that enters people's homes, these are not nice extras. They are the reason a nervous first-time customer picks you over a cheaper stranger.",
+      },
+      { kind: "h2", text: "5 Questions Your Website Must Answer in Seconds" },
+      {
+        kind: "p",
+        text: "Every cleaning company website should answer these five questions on the first screen, without making the visitor scroll or call:",
+      },
+      {
+        kind: "list",
+        items: [
+          "What do you clean? Regular home cleaning, deep cleaning, move-in and move-out, office cleaning, Airbnb turnovers \u2014 name each service plainly.",
+          "How much does it cost? A starting price, or a price by home size, beats \"call for a quote\" every time.",
+          "Do you come to my area? List the neighbourhoods and towns you serve, so nobody has to guess.",
+          "When can you come? Show real availability, or at least your next open slots.",
+          "How do I book? One clear button \u2014 \"Book a Clean\" or \"Get My Price\" \u2014 visible on every page, especially on a phone.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "Put your price \u2014 or at least a starting price \u2014 on the page. \"Call for a quote\" is the exact spot where most visitors leave.",
+      },
+      { kind: "h2", text: "Your Own Website vs. a Marketplace Listing" },
+      {
+        kind: "p",
+        text: "Many cleaning companies start on marketplaces like Thumbtack or Angi, and those platforms can fill a schedule fast. But they rent you customers instead of giving you your own. Here is how the options compare:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Who owns the customer \u2014 Your own website: You. Marketplace (Thumbtack, Angi): The platform. Google Business Profile only: Google.",
+          "Commission per booking \u2014 Your own website: None. Marketplace: Yes, per lead or job. Google Business Profile only: None.",
+          "Prices shown your way \u2014 Your own website: Yes. Marketplace: Only partly. Google Business Profile only: No.",
+          "Online booking on your terms \u2014 Your own website: Yes. Marketplace: Platform's rules. Google Business Profile only: No booking.",
+          "Works while you sleep \u2014 Your own website: Yes. Marketplace: Yes. Google Business Profile only: Shows info only.",
+          "Builds your brand \u2014 Your own website: Yes. Marketplace: No. Google Business Profile only: Only partly.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "The smart move is not to choose one and ignore the rest. Use marketplaces to fill empty slots while you are new, keep your Google Business Profile complete and active, and build your own website as the place where repeat customers book directly \u2014 with no commission on every clean.",
+      },
+      { kind: "h2", text: "Online Booking Is What Fills Empty Slots" },
+      {
+        kind: "p",
+        text: "The cleaning websites that convert best in 2026 share one pattern: booking comes first. The customer picks a service, enters bedrooms and bathrooms, chooses a frequency \u2014 one time, weekly, every two weeks \u2014 sees a price, and books. No phone tag, no waiting for a reply while they are at work.",
+      },
+      {
+        kind: "p",
+        text: "Recurring bookings are where the real money is. A customer who books a fortnightly clean is worth twelve jobs a year, not one. A website that makes repeat booking effortless \u2014 saved details, reminders, easy rescheduling \u2014 turns one clean into a year of steady income.",
+      },
+      { kind: "h2", text: "Start simple if full booking feels too big" },
+      {
+        kind: "p",
+        text: "You do not need a complex system on day one. A quote form that asks for home size, service type, and preferred day \u2014 and replies with a price within the hour \u2014 already beats most competitors. Add a deposit or card-on-file step later, once bookings are flowing. The goal is to let customers say yes the moment they decide, not the next morning when they have changed their mind.",
+      },
+      {
+        kind: "callout",
+        text: "Ask for the review on the day the job is finished, while the clean home is still fresh in the customer's mind.",
+      },
+      { kind: "h2", text: "What Every Cleaning Service Page Must Show" },
+      {
+        kind: "p",
+        text: "Each service needs its own page, because customers search for exact services: \"deep cleaning\", \"move-out cleaning\", \"Airbnb cleaning\". A page that ranks is a page that helps. Every service page should show what is included, how long it takes, real before-and-after photos, a starting price, and the add-ons customers actually ask for \u2014 inside oven, inside fridge, windows, laundry.",
+      },
+      {
+        kind: "callout",
+        text: "Show real before-and-after photos of your own work. Stock photos of spotless homes prove nothing about your team.",
+      },
+      {
+        kind: "p",
+        text: "Service pages also do quiet work for your local ranking. A page that names your town, your neighbourhoods, and the exact service helps Google match you to \"deep cleaning in [your city]\" \u2014 the search made by someone ready to book today.",
+      },
+      { kind: "h2", text: "The Bottom Line" },
+      {
+        kind: "p",
+        text: "Customers find a cleaning company online the same way they find every local service: a Google search, a quick scan of reviews and photos, and a website that answers in seconds. The cleaner with the clearest website wins the booking \u2014 not the one with the lowest price or the biggest ad budget.",
+      },
+      {
+        kind: "p",
+        text: "If your website is still a phone number and a list of services, you are losing bookings every week to competitors who let customers see a price and book in two minutes. The fix is not a bigger website. It is a clearer one: your services, your prices, your area, your reviews, and one booking button that works at midnight.",
+      },
+      {
+        kind: "p",
+        text: "At CRAFTLOGIC, we build fast, modern websites for cleaning companies and local service businesses \u2014 with online booking, real photos of your work, and local SEO that puts you in front of customers searching in your town. See our work at craftlogic.live/work (https://craftlogic.live/work) and our services at craftlogic.live/#services (https://craftlogic.live/#services).",
+      },
+      {
+        kind: "p",
+        text: "Want to see what your cleaning company website could look like? Claim a Free Homepage Preview at https://craftlogic.live or reach out via info@craftlogic.live \u2014 before you pay anything.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How do customers find a cleaning company online?",
+      },
+      {
+        kind: "p",
+        text: "Most customers start with a Google search like \"cleaning services near me\", check the map results and reviews, then open two or three websites. The company whose website shows services, prices, and a booking button fastest usually wins the booking.",
+      },
+      {
+        kind: "p",
+        text: "How much does a cleaning company website cost in 2026?",
+      },
+      {
+        kind: "p",
+        text: "A professional small-business website typically costs between $500 and $3,000 in 2026, depending on pages and features like online booking. CRAFTLOGIC projects start at $500, and you see a free homepage preview before committing to anything.",
+      },
+      {
+        kind: "p",
+        text: "Do cleaning companies need online booking?",
+      },
+      {
+        kind: "p",
+        text: "Yes \u2014 most customers search and decide outside working hours, often late at night. A website with an instant quote or booking form captures those customers, while a phone-only business misses them until the next morning.",
+      },
+      {
+        kind: "p",
+        text: "What should a cleaning company put on its homepage?",
+      },
+      {
+        kind: "p",
+        text: "Your services, a starting price, the areas you serve, recent reviews, real before-and-after photos, and one clear booking button. A visitor should understand what you do and how to book within seconds of landing on the page.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
