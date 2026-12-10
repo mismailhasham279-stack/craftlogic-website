@@ -5688,6 +5688,187 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-hotel-websites-get-direct-bookings",
+    title: "How a Hotel Website Gets More Direct Bookings in 2026",
+    description: "Booking.com takes 15\u201325% of every room you sell. A hotel website with live rates and easy booking keeps that money \u2014 here's what it needs in 2026.",
+    date: "December 10, 2026",
+    published: "2026-12-10",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "Every time a guest books your hotel through Booking.com, 15 to 25 cents of every dollar leaves your business before you ever see it. For an independent hotel, that is not a small fee \u2014 it is often the entire profit on the room.",
+      },
+      {
+        kind: "p",
+        text: "Online travel agencies \u2014 Booking.com, Expedia, Agoda \u2014 now deliver about 63% of bookings for independent hotels (Cloudbeds 2026, based on 90 million bookings). They are useful for discovery. But every booking that comes through them costs you commission, gives you no guest data, and cancels at roughly twice the rate of a direct booking. The hotels that keep the most money are not the ones that leave the OTAs. They are the ones that quietly move 10 to 20% of their bookings to their own website.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-hotel-websites-get-direct-bookings.jpg",
+        alt: "A bright modern boutique hotel room at dusk \u2014 neatly made bed with navy blue and teal cushions, a laptop on the desk showing a clean hotel booking page, warm lamps glowing, large window with soft evening city lights, no people, no readable text, calm premium hospitality mood",
+      },
+      { kind: "h2", text: "How Much Commission Does Booking.com Really Take?" },
+      {
+        kind: "p",
+        text: "Booking.com does not publish one fixed rate. The rate depends on your country, property type, and the agreement you signed. But the published ranges for 2026 are clear enough to do the maths on.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Booking.com \u2014 15\u201318% commission; Genius discounts add 10\u201315% off your rate on top.",
+          "Expedia Group \u2014 18\u201325% commission.",
+          "Agoda \u2014 17\u201322% commission.",
+          "Airbnb \u2014 About 15.5% host-only fee (since late 2025).",
+          "Your own website \u2014 2\u20133% card processing only.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Take a 20-room hotel with a $95 average rate and 70% occupancy. That is about $485,000 of room revenue a year. If 60% of it arrives through OTAs at an all-in 18%, the commission is roughly $52,000. Move just 10 percentage points of that revenue to direct bookings and you save about $7,200 a year \u2014 every year (Colchislab, 2026).",
+      },
+      {
+        kind: "p",
+        text: "A 30-room hotel that shifts 25 points of its revenue to direct saves $19,942 a year, even after spending $18,000 on marketing to win those bookings (Frontdesko, 2026). The saving funds the website many times over \u2014 before you count the lower cancellations and the guest data you keep.",
+      },
+      {
+        kind: "callout",
+        text: "Add up your real commission rate: total commission paid last year \u00f7 total OTA room revenue. Most hotels find it is higher than the rate in their contract \u2014 cancellations, payment fees and programme discounts all add up.",
+      },
+      { kind: "h2", text: "Why Do Guests Book on Booking.com Instead of Your Website?" },
+      {
+        kind: "p",
+        text: "Guests do not choose Booking.com because they love it. They choose it because it is fast, familiar, and feels safe. One search shows every hotel in the city. One checkout works the same everywhere. Free cancellation is one tap away.",
+      },
+      {
+        kind: "p",
+        text: "And Genius members get a discount they cannot get from you \u2014 unless you give them a reason. Your website loses that guest in seconds when there are no live prices on the page, the booking button sends them to a different-looking site, the page is slow on a phone, or there is no reason at all to book direct. The guest does not think \"this hotel has a bad website\". They simply go back to the app that already works.",
+      },
+      { kind: "h2", text: "What Does a Hotel Website Need to Win Direct Bookings?" },
+      {
+        kind: "p",
+        text: "A direct-booking website is not a brochure with a phone number. It is a booking machine. These are the seven things that matter most:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Live availability and rates, synced with your booking system \u2014 the site must never sell a room that is already gone.",
+          "A booking button on every page \u2014 with a two-tap date picker that works one-handed on a phone.",
+          "The booking engine inside your own design \u2014 same domain, same colours, same fonts. If the page suddenly looks different, trust drops and the guest leaves.",
+          "Real photos of your real rooms \u2014 guests can tell stock photos from real ones, and they trust real ones.",
+          "A clear reason to book direct \u2014 a best-rate promise, free breakfast, late checkout, or a room upgrade. Something Booking.com cannot offer.",
+          "Reviews on the page \u2014 guests trust other guests more than they trust your own words.",
+          "Free booking links on Google Hotels \u2014 your rates can appear on Google Search and Google Maps at no cost. Most small hotels never turn this on.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "Your best direct-booking offer is not a discount. It is a perk Booking.com cannot give: a room upgrade, late checkout, or free breakfast.",
+      },
+      { kind: "h2", text: "Direct Booking vs OTA Booking: What Do You Actually Keep?" },
+      {
+        kind: "list",
+        items: [
+          "Cost on a $150 room \u2014 Booking on Booking.com: $22\u2013$38 in commission. Booking on your website: About $4 in card fees.",
+          "Guest's email and phone \u2014 Booking on Booking.com: No \u2014 Booking.com keeps it. Booking on your website: Yes \u2014 yours to keep.",
+          "Cancellation rate \u2014 Booking on Booking.com: About 21.8% (roughly double). Booking on your website: About 10.6%.",
+          "Repeat guest relationship \u2014 Booking on Booking.com: No \u2014 the guest is Booking.com's. Booking on your website: Yes \u2014 you can email them next time.",
+          "Control over price and offers \u2014 Booking on Booking.com: Limited \u2014 parity rules and programmes. Booking on your website: Full \u2014 your rates, your perks.",
+          "Who the guest remembers \u2014 Booking on Booking.com: Booking.com. Booking on your website: Your hotel.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "The gap is not only money. Direct bookings deliver around 9\u201310% more profit per booking than OTA reservations at the same room rate (Lighthouse, 2026). And the guests who book direct spend more on the property and come back more often, because the relationship is with you, not with a platform.",
+      },
+      {
+        kind: "callout",
+        text: "OTA guests cancel at about twice the rate of direct guests \u2014 21.8% vs 10.6% (Cloudbeds 2026). Direct bookings are steadier income, not just cheaper income.",
+      },
+      { kind: "h2", text: "How Do Guests Find Your Website in the First Place?" },
+      {
+        kind: "p",
+        text: "A booking engine alone brings nobody. Guests have to reach your site first \u2014 and the cheapest ways are the ones you already own.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Your Google Business Profile \u2014 complete photos, real reviews, and a booking link. This is where \"hotel in [city]\" searches are decided.",
+          "Google Hotels free booking links \u2014 turn them on and your direct rate appears next to the OTA rates on Google.",
+          "Email your past direct guests \u2014 a simple \"book direct and save 10% on your next stay\" beats any ad, and the list costs nothing.",
+          "A QR card in every room \u2014 \"Book your next stay direct.\" The guest is already happy with the room.",
+          "Social media that links to your website, not to your Booking.com page.",
+          "Local search pages \u2014 one page per room type and one for \"[hotel type] in [city]\", so Google can match real searches.",
+        ],
+      },
+      { kind: "h2", text: "Your 30-Day Plan to Move 10% of Bookings Direct" },
+      {
+        kind: "list",
+        items: [
+          "Week 1 \u2014 Work out your real commission rate and fix phone booking. If the \"Book now\" button is hard to find on a phone, fix that first.",
+          "Week 2 \u2014 Add one direct-booking perk and a best-rate promise on the homepage.",
+          "Week 3 \u2014 Turn on Google Hotels free links and refresh your Google Business Profile.",
+          "Week 4 \u2014 Email past direct guests with a return-stay offer and put QR cards in the rooms.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "That is the realistic goal: move 10 to 20% of bookings direct. For a 20-room hotel that is often worth $5,000\u2013$10,000 a year after costs (Colchislab, 2026). The website pays for itself many times over \u2014 and that is before counting the lower cancellations and the guest data you keep.",
+      },
+      {
+        kind: "callout",
+        text: "Start with the money, not the design. If you do not know your real commission rate, you cannot know what a direct booking is worth \u2014 and you will keep paying for bookings you could have kept.",
+      },
+      { kind: "h2", text: "The Bottom Line" },
+      {
+        kind: "p",
+        text: "Booking.com and Expedia will always be part of the mix \u2014 they bring guests who would never have found you. But every booking you move to your own website keeps 15\u201325% more of the room rate in your business, cancels half as often, and gives you a guest you can welcome back.",
+      },
+      {
+        kind: "p",
+        text: "A hotel website that takes direct bookings is not a cost. It is the cheapest distribution channel you will ever own.",
+      },
+      {
+        kind: "p",
+        text: "Want to see what direct bookings could look like for your hotel? CRAFTLOGIC builds hotel websites with live availability, easy booking, and a reason for guests to book direct \u2014 see our work at craftlogic.live/work (https://craftlogic.live/work) and our services at craftlogic.live/#services (https://craftlogic.live/#services). Claim a Free Homepage Preview at https://craftlogic.live or write to info@craftlogic.live before you pay anything. Every project starts with a clear, fixed price \u2014 our minimum project size is $500.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How much commission does Booking.com charge hotels in 2026?",
+      },
+      {
+        kind: "p",
+        text: "Booking.com's base commission is 15\u201318%, and joining the Genius programme adds a 10\u201315% discount on your rate on top. Many small hotels pay 18\u201322% all-in once programme fees and payment handling are included.",
+      },
+      {
+        kind: "p",
+        text: "Is it worth having a hotel website if Booking.com brings most guests?",
+      },
+      {
+        kind: "p",
+        text: "Yes. OTAs are good for discovery, but your website is where comparison shoppers decide. A direct-booking website turns the guests OTAs found into guests you keep \u2014 with no commission, lower cancellations, and their contact details for next time.",
+      },
+      {
+        kind: "p",
+        text: "What are Google Hotels free booking links?",
+      },
+      {
+        kind: "p",
+        text: "Google lets hotels show their direct rates and a booking link on Google Search and Google Maps at no cost. You connect your rates once, and guests can compare your direct price with OTA prices without paying Google anything.",
+      },
+      {
+        kind: "p",
+        text: "How long does it take to build a hotel booking website?",
+      },
+      {
+        kind: "p",
+        text: "A simple hotel site with a booking engine takes 1\u20132 weeks; a full custom site with live availability, room pages and direct-booking perks takes 4\u20138 weeks. The biggest delay is usually content: real room photos, rates, and policies ready before the build starts.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
