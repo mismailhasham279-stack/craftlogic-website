@@ -6080,6 +6080,248 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-vet-clinic-website-gets-bookings",
+    title: "How a Vet Clinic Website Gets More Bookings in 2026",
+    description: "Pet owners search 'vet near me' about 1 million times a month in the US. Learn what your vet clinic website must show to win those bookings in 2026.",
+    date: "December 12, 2026",
+    published: "2026-12-12",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "Pet owners search \"vet near me\" about 1 million times a month in the US, and \"emergency vet near me\" adds roughly 450,000 more (Google Ads keyword data, October 2026). If your clinic website does not answer those searches in seconds, the booking goes to the clinic that does.",
+      },
+      {
+        kind: "p",
+        text: "A 2026 veterinary marketing statistics compilation reports that 68% of pet owners search online before choosing a clinic and 41% prefer clinics with online booking. Your website is no longer a brochure \u2014 it is your front desk, open when your phones are not.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-vet-clinic-website-gets-bookings.jpg",
+        alt: "Modern navy and teal veterinary clinic reception with an online appointment booking screen on the counter",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "Every \"vet near me\" search is a pet owner ready to book. Your website decides whether they book with you.",
+      },
+      { kind: "h2", text: "What Do Pet Owners Search for Before Choosing a Vet?" },
+      {
+        kind: "p",
+        text: "Most owners search in two moments. The first is planned care \u2014 vaccines, a wellness exam, a new puppy or kitten check \u2014 usually in the evening after work.",
+      },
+      {
+        kind: "p",
+        text: "The second is urgent: a sick pet at night, a weekend injury, a sudden change in behaviour. That owner is stressed, on a phone, and will tap the first clinic that looks open, close, and trustworthy.",
+      },
+      { kind: "h2", text: "What does a pet owner check in the first 30 seconds?" },
+      {
+        kind: "p",
+        text: "Four things: are you near me, are you open, can I book, and do other owners trust you. Put your town, opening hours, a booking button, and your review rating on the first screen and you have answered all four.",
+      },
+      {
+        kind: "p",
+        text: "About 72% of veterinary website traffic comes from mobile devices (CUFinder data, 2026). If the booking button is hard to tap or the page loads slowly on a phone, the owner simply taps the next clinic.",
+      },
+      { kind: "h2", text: "How Does Online Booking Turn Searches Into Appointments?" },
+      {
+        kind: "p",
+        text: "Many owners look for a clinic after your front desk has closed. If they can see real appointment times and book on the spot, you get the visit \u2014 if they must call back tomorrow, many book wherever they can tonight.",
+      },
+      {
+        kind: "p",
+        text: "Online booking works best for visit types that suit self-booking: wellness exams, vaccines, nail trims, and new-client visits. Sick visits, surgery, and dental work usually still need a call so your team can triage and prepare an estimate.",
+      },
+      {
+        kind: "callout",
+        text: "Put the booking button on the homepage, every service page, and your Google Business Profile \u2014 not buried in a menu.",
+      },
+      { kind: "h2", text: "What should the booking form ask?" },
+      {
+        kind: "p",
+        text: "Owner name, pet name and species, visit type, and a chosen time. That is enough to confirm the appointment and send a reminder.",
+      },
+      {
+        kind: "p",
+        text: "Every extra field costs bookings. Ask for medical history after the appointment is confirmed, not before.",
+      },
+      {
+        kind: "p",
+        text: "Our guide to how a booking system saves hours every week (https://craftlogic.live/blog/how-a-booking-system-saves-hours-every-week) shows how the same setup also cuts phone tag for your team.",
+      },
+      { kind: "h2", text: "What Should a Vet Clinic Website Show on the Homepage?" },
+      {
+        kind: "p",
+        text: "Think of the homepage as your receptionist at her best. She greets, answers the common questions, and books the visit without making anyone wait.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Book Appointment button, visible without scrolling on a phone.",
+          "Opening hours, including Saturday and holiday hours.",
+          "Services with clear starting prices where you can \u2014 58% of owners prefer transparent pricing online.",
+          "Meet the vets \u2014 real names, photos, and qualifications.",
+          "Real reviews from pet owners, recent and with names.",
+          "Address, parking, and directions for first-time visitors.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "Owners are trusting you with a family member. Real vet names, photos, and qualifications build that trust faster than any slogan.",
+      },
+      { kind: "h2", text: "Why does each service need its own page?" },
+      {
+        kind: "p",
+        text: "Owners search for the exact problem: \"cat dental cleaning,\" \"puppy vaccinations,\" \"rabbit vet near me.\" A page for each service gives Google a clear match for that search.",
+      },
+      {
+        kind: "p",
+        text: "Each page should say what the visit includes, what it roughly costs, and how to book it. That is helpful content for the owner and a ranking signal for Google at the same time.",
+      },
+      { kind: "h2", text: "Generic Template vs. a Website Built to Book Appointments" },
+      {
+        kind: "list",
+        items: [
+          "Booking \u2014 Generic template site: Phone number only. Website built to convert: Real appointment times, booked in seconds.",
+          "Hours \u2014 Generic template site: Buried in the footer. Website built to convert: On the first screen, with holiday hours.",
+          "Prices \u2014 Generic template site: \"Call for pricing\". Website built to convert: Clear starting prices per service.",
+          "Emergency info \u2014 Generic template site: Missing or vague. Website built to convert: After-hours instructions and referral hospital.",
+          "Reviews \u2014 Generic template site: None or outdated. Website built to convert: Fresh owner reviews shown.",
+          "Mobile speed \u2014 Generic template site: Slow, heavy images. Website built to convert: Fast on any phone.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "The difference is not decoration. Every row on the right removes one reason for a worried owner to choose another clinic.",
+      },
+      { kind: "h2", text: "How Should Your Website Handle Emergency Searches?" },
+      {
+        kind: "p",
+        text: "\"Emergency vet near me\" is one of the highest-intent searches in your industry. The owner does not need a long article \u2014 they need to know, right now, whether you can help.",
+      },
+      {
+        kind: "p",
+        text: "If you offer emergency care, say so clearly with the hours and a tap-to-call button. If you close at night, name the emergency hospital you refer to, with its address and phone number.",
+      },
+      { kind: "h2", text: "What belongs on an after-hours page?" },
+      {
+        kind: "list",
+        items: [
+          "Your closing time and when you reopen.",
+          "The emergency hospital you recommend, with phone and address.",
+          "Warning signs that cannot wait until morning, written by your vets.",
+          "A booking link for the next available routine appointment.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "An honest after-hours page earns trust even when you are closed \u2014 and brings the owner back to you for follow-up care.",
+      },
+      { kind: "h2", text: "How Do Reviews and Local SEO Fill Your Appointment Book?" },
+      {
+        kind: "p",
+        text: "In BrightLocal's 2026 survey, 97% of consumers read reviews for local businesses. For a vet clinic, your Google rating is part of your clinical reputation.",
+      },
+      {
+        kind: "p",
+        text: "Ask for the review at the right moment \u2014 after a healthy check-up or a pet going home well. A steady flow of fresh reviews beats a burst from two years ago, and replying to every review shows owners you care.",
+      },
+      { kind: "h2", text: "How does Google decide which clinic to show first?" },
+      {
+        kind: "p",
+        text: "Google looks at your Business Profile, your reviews, and whether your website clearly matches the search. Keep your name, address, phone, and hours identical everywhere \u2014 mismatches confuse Google and cost visibility.",
+      },
+      {
+        kind: "p",
+        text: "Our guide on getting more calls from your Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls) covers the profile side step by step, and how online reviews bring you more customers (https://craftlogic.live/blog/how-online-reviews-bring-you-more-customers) covers asking for reviews the right way.",
+      },
+      { kind: "h2", text: "What Is the 7-Day Vet Clinic Website Checklist?" },
+      {
+        kind: "p",
+        text: "You do not need a rebuild to start. Work through this list and your site will already out-book most local competitors.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Put a Book Appointment button and today's hours on the first screen.",
+          "Add online booking for wellness, vaccine, and new-client visits.",
+          "Publish clear starting prices for your most common services.",
+          "Add an after-hours page with your emergency referral hospital.",
+          "Show your vets' names, photos, and qualifications.",
+          "Display recent reviews and ask happy owners for new ones.",
+          "Check the site loads fast and every button is tappable on a phone.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Each step removes one exit. Together, they turn \"vet near me\" searches into booked appointments instead of missed calls.",
+      },
+      { kind: "h2", text: "How Much Does a Vet Clinic Website Cost to Build Properly?" },
+      {
+        kind: "p",
+        text: "A focused clinic website with online booking, service pages, and review display is a one-time investment, not a monthly template subscription. At CRAFTLOGIC, projects start from $500, priced per project with no hidden costs.",
+      },
+      {
+        kind: "p",
+        text: "Compare that with the value of one new client who stays for the life of their pet \u2014 years of exams, vaccines, dental care, and food. A website that wins even a few extra clients a month pays for itself quickly.",
+      },
+      {
+        kind: "p",
+        text: "You can see examples of our work on the portfolio page (https://craftlogic.live/work) and what is included on the services section (https://craftlogic.live/#services). Every build is designed around your clinic, your team, and your patients.",
+      },
+      { kind: "h2", text: "Start With a Free Homepage Preview" },
+      {
+        kind: "p",
+        text: "Before you pay anything, see what your clinic's homepage could look like. Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live.",
+      },
+      {
+        kind: "p",
+        text: "You approve the design first, then get one exact price. No hidden costs, and no pressure if you decide not to go ahead.",
+      },
+      {
+        kind: "callout",
+        text: "See your new homepage first. Pay only if you love it.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How do pet owners find a vet clinic online?",
+      },
+      {
+        kind: "p",
+        text: "Most search \"vet near me\" on Google, compare the top few clinics on their phone, and check reviews, hours, and booking options. The clinic that answers fastest and clearest usually gets the appointment.",
+      },
+      {
+        kind: "p",
+        text: "Should a vet clinic offer online booking?",
+      },
+      {
+        kind: "p",
+        text: "Yes, at least for wellness exams, vaccines, and new-client visits. Owners often search in the evening, and a clinic they can book immediately wins over one they must call tomorrow.",
+      },
+      {
+        kind: "p",
+        text: "Should a vet clinic show prices on its website?",
+      },
+      {
+        kind: "p",
+        text: "Clear starting prices help. Owners prefer transparent pricing, and hidden prices make many assume you are expensive and choose a clinic that answers openly.",
+      },
+      {
+        kind: "p",
+        text: "What should a vet website show for emergencies?",
+      },
+      {
+        kind: "p",
+        text: "Whether you are open, a tap-to-call button, and \u2014 if you close at night \u2014 the emergency hospital you refer to with its phone and address. Warning signs that cannot wait also belong on that page.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
