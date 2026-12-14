@@ -6322,6 +6322,218 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-plumber-website-gets-calls",
+    title: "How a Plumber Website Gets More Calls in 2026",
+    description: "See how a plumber website with clear services, service areas, real reviews and tap-to-call turns urgent Google searches into booked jobs in 2026.",
+    date: "December 14, 2026",
+    published: "2026-12-14",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "Homeowners search \"plumbers near me\" about 823,000 times a month in the US (Google Ads keyword data, November 2026). Most of those searches happen with water on the floor \u2014 and the plumber who answers first usually gets the job.",
+      },
+      {
+        kind: "p",
+        text: "That is why a plumber website in 2026 is not a brochure. It is a call machine: it must show, in seconds, that you fix this problem, cover this area, and can be reached right now.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-plumber-website-gets-calls.jpg",
+        alt: "Navy and teal kitchen with chrome plumbing pipes, professional plumber tools and a smartphone showing an incoming call",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "Every \"plumbers near me\" search is a homeowner ready to call. Your website decides whether they call you or the next plumber.",
+      },
+      { kind: "h2", text: "What Do Homeowners Search for When They Need a Plumber?" },
+      {
+        kind: "p",
+        text: "Plumbing searches come in two moments. The first is an emergency: a burst pipe, a blocked drain, no hot water, a leaking toilet at midnight.",
+      },
+      {
+        kind: "p",
+        text: "The second is planned work: a bathroom renovation, a new water heater, a kitchen refit. That homeowner compares quotes calmly \u2014 but still starts on Google.",
+      },
+      { kind: "h2", text: "What does a homeowner check in the first 30 seconds?" },
+      {
+        kind: "p",
+        text: "Four things: do you fix my problem, do you cover my area, are you open now, and do other homeowners trust you. Answer all four on the first screen and the call button does the rest.",
+      },
+      {
+        kind: "p",
+        text: "BrightLocal's 2026 research found 97% of consumers read reviews for local businesses, and 68% will only use a business rated 4 stars or higher. A plumber with no visible rating starts every search at a disadvantage.",
+      },
+      { kind: "h2", text: "How Does a Tap-to-Call Button Turn Searches Into Jobs?" },
+      {
+        kind: "p",
+        text: "An emergency searcher is on a phone, often standing in water. If your number is buried in a footer or only on a contact page, they tap the next result instead.",
+      },
+      {
+        kind: "p",
+        text: "Put a large tap-to-call button at the top of every page, fixed on mobile so it stays visible while scrolling. One tap should start the call \u2014 no copying numbers, no forms first.",
+      },
+      {
+        kind: "callout",
+        text: "On mobile, your phone number is your most important button. Make it big, fixed, and tappable on every page.",
+      },
+      { kind: "h2", text: "What about homeowners who cannot call right now?" },
+      {
+        kind: "p",
+        text: "Some searchers are at work, in a meeting, or comparing quotes for planned work. Give them a short quote form: name, phone, suburb, and the problem in one line.",
+      },
+      {
+        kind: "p",
+        text: "A form that asks for ten fields gets abandoned. A form that asks for four gets filled \u2014 and every filled form is a job your competitor never heard about.",
+      },
+      { kind: "h2", text: "What Services and Areas Should a Plumber Website Show?" },
+      {
+        kind: "p",
+        text: "Google matches searches to pages. A single page that says \"we do all plumbing\" matches almost nothing well.",
+      },
+      {
+        kind: "p",
+        text: "Give each main service its own page: emergency plumbing, blocked drains, hot water systems, leak detection, bathroom renovations, and gas fitting where licensed. Each page answers one search properly.",
+      },
+      { kind: "h2", text: "How do service-area pages win local searches?" },
+      {
+        kind: "p",
+        text: "Homeowners search with their suburb or town attached. A page for each main area you cover \u2014 with real jobs, real reviews, and local details \u2014 tells Google exactly where you work.",
+      },
+      {
+        kind: "p",
+        text: "Do not copy the same text onto twenty suburb pages and change only the name. Google treats that as thin content, and homeowners can smell it too.",
+      },
+      {
+        kind: "callout",
+        text: "One page per service, one honest page per main area. That is how a small plumbing company outranks a big directory.",
+      },
+      { kind: "h2", text: "How Do Reviews and Photos Build Trust Before the Call?" },
+      {
+        kind: "p",
+        text: "Plumbing is a trust purchase: a stranger comes into the home and names a price for work the homeowner cannot judge. Reviews remove that fear before the call.",
+      },
+      {
+        kind: "p",
+        text: "Show your Google rating and review count on the homepage, and quote recent reviews that mention the exact things homeowners worry about: honest pricing, arriving on time, leaving the place clean.",
+      },
+      {
+        kind: "p",
+        text: "BrightLocal also found 74% of consumers only consider reviews from the last three months. Ask for a review on the day the job is finished, while the relief is fresh \u2014 not weeks later.",
+      },
+      {
+        kind: "p",
+        text: "Real photos help just as much: your van, your team, finished bathrooms, a new hot water unit installed neatly. Stock photos of smiling models convince nobody.",
+      },
+      { kind: "h2", text: "What Should an Emergency Plumber Website Say After Hours?" },
+      {
+        kind: "p",
+        text: "A burst pipe at 2 a.m. does not wait for office hours. If you offer 24/7 emergency callouts, say so in the header, on the homepage, and on your Google Business Profile \u2014 with the same phone number everywhere.",
+      },
+      {
+        kind: "p",
+        text: "If you do not work nights, say when you do start and what the homeowner should do meanwhile, like turning off the main water valve. Honest, helpful answers still win the morning call.",
+      },
+      {
+        kind: "callout",
+        text: "After hours, clarity beats promises. State your real hours and your real emergency offer \u2014 then answer fast.",
+      },
+      { kind: "h2", text: "Generic Template vs. a Website Built to Get Plumbing Calls" },
+      {
+        kind: "list",
+        items: [
+          "Emergency help now \u2014 Generic template site: Phone number in the footer. Website built for calls: Fixed tap-to-call button on every page.",
+          "\"Do you fix this?\" \u2014 Generic template site: One vague services list. Website built for calls: A page for each main service.",
+          "\"Do you cover my suburb?\" \u2014 Generic template site: \"Serving the wider area\". Website built for calls: Honest pages for each main area.",
+          "Trust \u2014 Generic template site: Stock photos, no rating. Website built for calls: Google rating, recent reviews, real job photos.",
+          "After hours \u2014 Generic template site: No hours shown. Website built for calls: Clear emergency offer and real hours.",
+          "Quote requests \u2014 Generic template site: Long contact form. Website built for calls: Four-field quote form.",
+        ],
+      },
+      { kind: "h2", text: "How Fast Must a Plumber Website Load on a Phone?" },
+      {
+        kind: "p",
+        text: "Speed is part of the sale. A homeowner with a flooding kitchen will not wait for a heavy homepage full of giant images and sliders.",
+      },
+      {
+        kind: "p",
+        text: "Keep pages light, compress photos, and test on a real phone with mobile data. Our guide on why your website must load in under 2 seconds (https://craftlogic.live/blog/why-your-website-must-load-in-under-2-seconds) explains what slow pages cost you.",
+      },
+      {
+        kind: "p",
+        text: "The same applies to your Google Business Profile: correct hours, service areas, photos, and fresh reviews. Our post on getting more calls from your Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls) covers that side step by step.",
+      },
+      { kind: "h2", text: "A 7-Step Checklist to Get More Plumbing Calls" },
+      {
+        kind: "list",
+        items: [
+          "Put a fixed tap-to-call button on every mobile page.",
+          "Build one page for each main service you offer.",
+          "Add honest pages for the main areas you cover.",
+          "Show your Google rating and recent reviews on the homepage.",
+          "Ask every customer for a review the day the job finishes.",
+          "State your emergency offer and real hours clearly.",
+          "Add a four-field quote form for planned work.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "Do these seven things and your website stops being a brochure \u2014 it becomes the hardest-working member of your team.",
+      },
+      { kind: "h2", text: "See Your New Plumber Website Before You Pay Anything" },
+      {
+        kind: "p",
+        text: "You can see real examples of our work on the CRAFTLOGIC portfolio (https://craftlogic.live/work) and the full list of website services (https://craftlogic.live/#services) we build for local businesses.",
+      },
+      {
+        kind: "p",
+        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live \u2014 see your new homepage first, then decide. Projects start from $500, with the exact price agreed before work begins.",
+      },
+      {
+        kind: "callout",
+        text: "Free Homepage Preview first, exact price after approval, no hidden costs. That is how CRAFTLOGIC works.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How much does a plumber website cost in 2026?",
+      },
+      {
+        kind: "p",
+        text: "A professional plumber website with service pages, area pages, reviews, and tap-to-call typically starts from $500 with CRAFTLOGIC. The exact price depends on pages and features, and it is agreed before work begins.",
+      },
+      {
+        kind: "p",
+        text: "Do plumbers really need a website if they have Google reviews?",
+      },
+      {
+        kind: "p",
+        text: "Yes. Reviews help homeowners choose, but the website answers the next questions: services, areas, hours, and how to book. Without it, the call often goes to a competitor whose site answers first.",
+      },
+      {
+        kind: "p",
+        text: "What is the most important page on a plumber website?",
+      },
+      {
+        kind: "p",
+        text: "The homepage, because most emergency searches land there first. It must show your main services, areas, rating, hours, and a tap-to-call button without scrolling.",
+      },
+      {
+        kind: "p",
+        text: "How do I get more Google reviews for my plumbing company?",
+      },
+      {
+        kind: "p",
+        text: "Ask on the day the job is finished and send a direct review link by text message. Recent reviews matter most, so a steady flow beats a one-time push.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
