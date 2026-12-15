@@ -6534,6 +6534,219 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-electrician-website-gets-calls",
+    title: "How an Electrician Website Gets More Calls in 2026",
+    description: "See how an electrician website with clear services, licence proof, real reviews and tap-to-call turns urgent Google searches into booked jobs in 2026.",
+    date: "December 15, 2026",
+    published: "2026-12-15",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "Homeowners search \"electrician near me\" about 368,000 times a month in the US (Google Ads keyword data, November 2026). Many of those searches happen in the dark, with a tripped breaker, a burning smell, or a house with no power at all.",
+      },
+      {
+        kind: "p",
+        text: "That is why an electrician website in 2026 is not a brochure. It is a safety check and a call button in one: it must prove, in seconds, that you are licensed, you cover this area, and you can be reached right now.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-electrician-website-gets-calls.jpg",
+        alt: "Navy and teal electrical panel with circuit breakers, EV home charger, electrician tools and a smartphone showing an incoming call",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "Every \"electrician near me\" search is a homeowner ready to call. Your website decides whether they trust you with their home \u2014 or call the next electrician.",
+      },
+      { kind: "h2", text: "What Do Homeowners Search for When They Need an Electrician?" },
+      {
+        kind: "p",
+        text: "Electrical searches split into two very different moments. The first is urgent: no power, sparking outlets, a breaker that keeps tripping, an emergency at night \u2014 \"emergency electrician near me\" alone is searched about 22,200 times a month in the US.",
+      },
+      {
+        kind: "p",
+        text: "The second is planned, higher-value work: an EV charger installation, a panel upgrade, a generator, rewiring a renovation. That homeowner compares quotes calmly, reads reviews carefully, and still starts on Google.",
+      },
+      { kind: "h2", text: "What does a homeowner check in the first 30 seconds?" },
+      {
+        kind: "p",
+        text: "Four things: are you licensed, do you fix my problem, do you cover my area, and do other homeowners trust you. Answer all four on the first screen and the call button does the rest.",
+      },
+      {
+        kind: "p",
+        text: "BrightLocal's 2026 research found 97% of consumers read reviews for local businesses, and 68% will only use a business rated 4 stars or higher. An electrician with no visible rating starts every search at a disadvantage.",
+      },
+      { kind: "h2", text: "Why Does Licence Proof Matter More for Electricians?" },
+      {
+        kind: "p",
+        text: "Electricity is the one trade where a bad job can burn a house down. Homeowners know this, so they look for proof before they look for price.",
+      },
+      {
+        kind: "p",
+        text: "Show your licence number, insurance, and any certifications on the homepage and in the footer of every page \u2014 not buried on an About page nobody opens. If your state or country has a public licence register, link to your listing so anyone can verify it in one tap.",
+      },
+      {
+        kind: "callout",
+        text: "For electricians, trust is not a slogan. A visible licence number and insurance proof, above the fold, is what turns a nervous homeowner into a caller.",
+      },
+      { kind: "h2", text: "How Does a Tap-to-Call Button Turn Searches Into Jobs?" },
+      {
+        kind: "p",
+        text: "An emergency searcher is on a phone, often in a dark house. If your number sits in a footer or only on a contact page, they tap the next result instead.",
+      },
+      {
+        kind: "p",
+        text: "Put a large tap-to-call button at the top of every page, fixed on mobile so it stays visible while scrolling. One tap should start the call \u2014 no copying numbers, no forms first.",
+      },
+      {
+        kind: "callout",
+        text: "On mobile, your phone number is your most important button. Make it big, fixed, and tappable on every page.",
+      },
+      { kind: "h2", text: "What about homeowners planning bigger work?" },
+      {
+        kind: "p",
+        text: "EV charger and panel-upgrade customers rarely call first \u2014 they ask for a quote. Give them a short form: name, phone, suburb, and the job in one line, with an optional photo upload of their panel.",
+      },
+      { kind: "h2", text: "What Services and Areas Should an Electrician Website Show?" },
+      {
+        kind: "p",
+        text: "Google matches searches to pages. A single page that says \"we do all electrical work\" matches almost nothing well.",
+      },
+      {
+        kind: "p",
+        text: "Give each main service its own page: emergency electrician, EV charger installation, panel upgrades, fault finding, lighting, and safety inspections where you offer them. Each page answers one search properly, with real prices or price ranges where you can.",
+      },
+      { kind: "h2", text: "How do service-area pages win local searches?" },
+      {
+        kind: "p",
+        text: "Homeowners search with their suburb or town attached. A page for each main area you cover \u2014 with real jobs, real reviews, and local details \u2014 tells Google exactly where you work.",
+      },
+      {
+        kind: "callout",
+        text: "One page per service, one honest page per main area. That is how a small electrical company outranks a big directory.",
+      },
+      { kind: "h2", text: "How Do Reviews and Photos Build Trust Before the Call?" },
+      {
+        kind: "p",
+        text: "Letting a stranger open your switchboard is a trust purchase. Reviews remove that fear before the call is made.",
+      },
+      {
+        kind: "p",
+        text: "Show your Google rating and review count on the homepage, and quote recent reviews that mention what homeowners worry about: honest pricing, arriving on time, explaining the fault clearly, leaving the place clean.",
+      },
+      {
+        kind: "p",
+        text: "BrightLocal also found 74% of consumers only consider reviews from the last three months, and 47% will not use a business with fewer than 20 reviews. Ask for a review on the day the job is finished, while the relief is fresh.",
+      },
+      { kind: "h2", text: "What Should an Emergency Electrician Website Say After Hours?" },
+      {
+        kind: "p",
+        text: "A house with no power at 2 a.m. does not wait for office hours. If you offer 24/7 emergency callouts, say so in the header, on the homepage, and on your Google Business Profile \u2014 with the same phone number everywhere.",
+      },
+      {
+        kind: "p",
+        text: "If you do not work nights, say when you do start and what the homeowner should do meanwhile, like switching off the faulty circuit at the breaker. Honest, helpful answers still win the morning call.",
+      },
+      {
+        kind: "callout",
+        text: "After hours, clarity beats promises. State your real hours and your real emergency offer \u2014 then answer fast.",
+      },
+      { kind: "h2", text: "Generic Template vs. a Website Built to Get Electrical Calls" },
+      {
+        kind: "list",
+        items: [
+          "Emergency help now \u2014 Generic template site: Phone number in the footer. Website built for calls: Fixed tap-to-call button on every page.",
+          "\"Are you licensed?\" \u2014 Generic template site: No licence shown. Website built for calls: Licence number and insurance on every page.",
+          "\"Do you install EV chargers?\" \u2014 Generic template site: One vague services list. Website built for calls: A page for each main service.",
+          "\"Do you cover my suburb?\" \u2014 Generic template site: \"Serving the wider area\". Website built for calls: Honest pages for each main area.",
+          "Trust \u2014 Generic template site: Stock photos, no rating. Website built for calls: Google rating, recent reviews, real job photos.",
+          "Quote requests \u2014 Generic template site: Long contact form. Website built for calls: Four-field quote form with photo upload.",
+        ],
+      },
+      { kind: "h2", text: "How Fast Must an Electrician Website Load on a Phone?" },
+      {
+        kind: "p",
+        text: "Speed is part of the sale. A homeowner standing in a dark hallway will not wait for a heavy homepage full of giant images and sliders.",
+      },
+      {
+        kind: "p",
+        text: "Keep pages light, compress photos, and test on a real phone with mobile data. Our guide on why your website must load in under 2 seconds (https://craftlogic.live/blog/why-your-website-must-load-in-under-2-seconds) explains what slow pages cost you.",
+      },
+      {
+        kind: "p",
+        text: "The same applies to your Google Business Profile: correct hours, service areas, photos, and fresh reviews. Our post on getting more calls from your Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls) covers that side step by step.",
+      },
+      { kind: "h2", text: "A 7-Step Checklist to Get More Electrical Calls" },
+      {
+        kind: "list",
+        items: [
+          "Put a fixed tap-to-call button on every mobile page.",
+          "Show your licence number and insurance proof above the fold.",
+          "Build one page for each main service you offer.",
+          "Add honest pages for the main areas you cover.",
+          "Show your Google rating and recent reviews on the homepage.",
+          "Ask every customer for a review the day the job finishes.",
+          "Add a four-field quote form for planned work like EV chargers.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "Do these seven things and your website stops being a brochure \u2014 it becomes the hardest-working member of your team.",
+      },
+      { kind: "h2", text: "See Your New Electrician Website Before You Pay Anything" },
+      {
+        kind: "p",
+        text: "You can see real examples of our work on the CRAFTLOGIC portfolio (https://craftlogic.live/work) and the full list of website services (https://craftlogic.live/#services) we build for local businesses.",
+      },
+      {
+        kind: "p",
+        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live \u2014 see your new homepage first, then decide. Projects start from $500, with the exact price agreed before work begins.",
+      },
+      {
+        kind: "callout",
+        text: "Free Homepage Preview first, exact price after approval, no hidden costs. That is how CRAFTLOGIC works.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How much does an electrician website cost in 2026?",
+      },
+      {
+        kind: "p",
+        text: "A professional electrician website with service pages, area pages, reviews, and tap-to-call typically starts from $500 with CRAFTLOGIC. The exact price depends on pages and features, and it is agreed before work begins.",
+      },
+      {
+        kind: "p",
+        text: "Do electricians really need a website if they have Google reviews?",
+      },
+      {
+        kind: "p",
+        text: "Yes. Reviews help homeowners choose, but the website answers the next questions: licence, services, areas, hours, and how to book. Without it, the call often goes to a competitor whose site answers first.",
+      },
+      {
+        kind: "p",
+        text: "What is the most important page on an electrician website?",
+      },
+      {
+        kind: "p",
+        text: "The homepage, because most emergency searches land there first. It must show your licence, main services, areas, rating, hours, and a tap-to-call button without scrolling.",
+      },
+      {
+        kind: "p",
+        text: "How do I get more Google reviews for my electrical company?",
+      },
+      {
+        kind: "p",
+        text: "Ask on the day the job is finished and send a direct review link by text message. Recent reviews matter most, so a steady flow beats a one-time push.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
