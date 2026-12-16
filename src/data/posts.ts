@@ -6747,6 +6747,196 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-roofing-website-gets-calls",
+    title: "How a Roofing Website Gets More Inspection Calls in 2026",
+    description: "A roofing website that shows pricing guidance, licence proof and recent reviews turns 'roofing companies near me' searches into inspection calls.",
+    date: "December 16, 2026",
+    published: "2026-12-16",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "\"Roofing companies near me\" drew about 301,000 US searches a month in Google Ads keyword data pulled in November 2026. That is not casual browsing \u2014 it is a homeowner with a leak, missing shingles, or a roof they no longer trust, looking for someone to call today.",
+      },
+      {
+        kind: "p",
+        text: "Your Google profile may win the click, but your roofing website decides whether that click becomes an inspection call. If the site hides your licence, your pricing guidance, and your recent work, the homeowner simply taps back and calls the next roofer.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-roofing-website-gets-calls.jpg",
+        alt: "New navy shingle roof on a house at sunset with roofing tools and a smartphone showing an incoming call \u2014 how a roofing website gets more inspection calls",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "A roofing website has one job: turn a worried homeowner's search into a booked inspection.",
+      },
+      { kind: "h2", text: "What do homeowners search for when they need a roofer?" },
+      {
+        kind: "p",
+        text: "Most searches name the job, not your company. Alongside \"roofing companies near me,\" homeowners search \"roof repair near me\" (about 110,000 US searches a month in the same November 2026 data) and \"roof replacement near me\" (about 49,500 a month).",
+      },
+      {
+        kind: "p",
+        text: "Each search wants a different answer. A repair searcher wants speed and a phone number; a replacement searcher wants proof, materials, and price guidance before anyone climbs a ladder.",
+      },
+      {
+        kind: "callout",
+        text: "Give repair, replacement, and storm damage their own clear sections \u2014 one generic \"services\" paragraph answers none of them.",
+      },
+      { kind: "h2", text: "Why do homeowners check reviews before calling a roofer?" },
+      {
+        kind: "p",
+        text: "In Roofing Contractor magazine's 2026 homeowner survey, 62% of homeowners called online reviews very or extremely important when choosing a roofer. BrightLocal's Local Consumer Review Survey 2026 (1,002 US adults) found 97% read reviews for local businesses, and 68% will only use a business rated four stars or more.",
+      },
+      {
+        kind: "p",
+        text: "Recency matters just as much. BrightLocal found 74% only care about reviews written in the last three months, and 47% will not use a business with fewer than 20 reviews.",
+      },
+      {
+        kind: "p",
+        text: "So your website should show recent reviews with dates, the town, and the job type \u2014 \"roof replacement, finished last month\" beats a wall of undated five-star quotes. Link each review back to your Google profile so the homeowner can verify it in one tap.",
+      },
+      {
+        kind: "callout",
+        text: "Ask for the review on the day the job is finished, while the new roof is still the best thing on the street.",
+      },
+      { kind: "h2", text: "Should a roofing website show prices?" },
+      {
+        kind: "p",
+        text: "Yes \u2014 guidance, not a fake fixed quote. In the same Roofing Contractor 2026 survey, 65% of homeowners said they are more likely to call a roofer whose website shows pricing.",
+      },
+      {
+        kind: "p",
+        text: "A roof cannot be priced honestly without seeing it, and homeowners know that. What they want is a starting point: what a repair visit covers, what drives replacement cost up or down (size, pitch, layers to remove, material), and what the free inspection includes.",
+      },
+      {
+        kind: "p",
+        text: "That honesty filters out pure price-shoppers and reassures serious buyers. It also stops the first call from becoming an awkward \"so\u2026 how much?\" with no context.",
+      },
+      { kind: "h2", text: "What proof makes a homeowner trust a roofing company?" },
+      {
+        kind: "p",
+        text: "When homeowners in the 2026 survey had to choose between two roofers, 46% said proven experience and roofing-specific certifications decided it. Trust is the product; the roof is what gets installed after trust is earned.",
+      },
+      {
+        kind: "p",
+        text: "Your website should therefore show, above the fold or one tap away:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Licence and insurance details \u2014 number, coverage, and where you are allowed to work.",
+          "Manufacturer certifications you actually hold, with the badge and what it means for the warranty.",
+          "Real photos of your own finished roofs, labelled by town and material \u2014 never stock photos passed off as your work.",
+          "Years in business and jobs completed, only if the numbers are real and checkable.",
+          "Written warranty terms in plain words: what is covered, for how long, and what voids it.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "If a homeowner cannot verify you in two minutes, they will not trust you with the most expensive surface of their house.",
+      },
+      { kind: "h2", text: "Generic Template vs. Custom Roofing Website" },
+      {
+        kind: "list",
+        items: [
+          "First screen on a phone \u2014 Generic template site: Logo, slider, \"Welcome\". Custom roofing website: Roofing + town, call button, rating.",
+          "Pricing \u2014 Generic template site: Hidden until a sales visit. Custom roofing website: Honest guidance + what drives cost.",
+          "Reviews \u2014 Generic template site: Old, undated quotes. Custom roofing website: Recent, dated, linked to Google.",
+          "Proof \u2014 Generic template site: Stock roof photos. Custom roofing website: Your roofs, licence, certifications.",
+          "Booking an inspection \u2014 Generic template site: Contact form only. Custom roofing website: Tap-to-call + short inspection form.",
+          "Storm damage \u2014 Generic template site: Not mentioned. Custom roofing website: Clear next steps after a storm.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "A template is not automatically bad \u2014 but it is built for every business, so it answers no roofing question well. A custom site is built around the three searches above and the proof homeowners actually check.",
+      },
+      { kind: "h2", text: "How should a roofing website handle storm damage searches?" },
+      {
+        kind: "p",
+        text: "After hail or high wind, searches spike and homeowners are anxious about leaks, tarps, and insurance paperwork. A dedicated storm section should explain, in order: make the home safe, document the damage with photos, book an inspection, and what you will check on the roof.",
+      },
+      {
+        kind: "p",
+        text: "Be careful with insurance claims. Explain that you can document damage and provide a written report, but never promise that an insurer will pay \u2014 that decision is theirs, and a promise you cannot keep destroys trust.",
+      },
+      {
+        kind: "callout",
+        text: "After a storm, the roofer who explains the next three steps calmly wins the call over the one who only shouts \"free inspection.\"",
+      },
+      { kind: "h2", text: "7-step checklist: is your roofing website ready to get calls?" },
+      {
+        kind: "list",
+        items: [
+          "First screen: roofing, your town or service area, star rating, and a tap-to-call button visible without scrolling.",
+          "Separate sections for repair, replacement, and storm damage, each with its own next step.",
+          "Pricing guidance with the factors that move the final quote.",
+          "Licence, insurance, and certifications shown where a homeowner can verify them.",
+          "Recent reviews (last three months) with dates, towns, and a link to Google.",
+          "Real project photos of your own roofs, labelled by place and material.",
+          "Fast on a phone: compressed images and a short inspection form \u2014 name, phone, address, problem. Nothing more.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "If two or more of these are missing, your website is probably sending ready-to-book homeowners to a competitor. Our guide on how homeowners find a contractor online (https://craftlogic.live/blog/how-homeowners-find-a-contractor-online-in-2026) covers the search side, and getting more calls from your Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls) covers the profile that sends people to your site.",
+      },
+      {
+        kind: "p",
+        text: "You can see how we build service-business websites in our work (https://craftlogic.live/work), and what is included on our services section (https://craftlogic.live/#services).",
+      },
+      { kind: "h2", text: "What is the fastest way to fix a roofing website that gets no calls?" },
+      {
+        kind: "p",
+        text: "Start with the first screen and the proof, not a full redesign. Add the call button, the rating, the licence details, and three recent reviews \u2014 then measure inspection calls for a month before changing anything else.",
+      },
+      {
+        kind: "p",
+        text: "At CRAFTLOGIC, we build custom websites for service businesses that need calls, not just visits. Claim a Free Homepage Preview at https://craftlogic.live or write to info@craftlogic.live \u2014 you see your new homepage design before paying anything. Projects start at $500, charged per project, with the exact all-inclusive quote agreed after you approve the design.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "Do roofing companies really need a website if they have a Google profile?",
+      },
+      {
+        kind: "p",
+        text: "Yes. The profile wins the search click, but homeowners then check your website for pricing guidance, licence proof, and recent work before calling. A weak or missing website sends that ready-to-book homeowner to the next roofer.",
+      },
+      {
+        kind: "p",
+        text: "Should a roofing website show exact prices?",
+      },
+      {
+        kind: "p",
+        text: "Show guidance, not a fixed quote you cannot honour sight-unseen. Explain what a repair visit covers and which factors move a replacement quote \u2014 65% of homeowners in Roofing Contractor's 2026 survey said pricing on the website makes them more likely to call.",
+      },
+      {
+        kind: "p",
+        text: "How many reviews does a roofing company need?",
+      },
+      {
+        kind: "p",
+        text: "BrightLocal's 2026 survey found 47% of consumers will not use a business with fewer than 20 reviews, and 74% only care about reviews from the last three months. Aim for a steady flow of recent, dated reviews rather than one old burst.",
+      },
+      {
+        kind: "p",
+        text: "What should a roofing homepage show first?",
+      },
+      {
+        kind: "p",
+        text: "Roofing, your service area, your star rating, and a tap-to-call button \u2014 all visible on a phone without scrolling. Licence and insurance details, recent reviews, and real photos of your finished roofs should be one tap away.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
