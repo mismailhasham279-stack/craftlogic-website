@@ -6937,6 +6937,237 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-hvac-website-gets-calls",
+    title: "How an HVAC Website Gets More Service Calls in 2026",
+    description: "An HVAC website that answers fast wins the emergency call. See the pages, proof and booking steps that turn local searches into service calls today.",
+    date: "December 17, 2026",
+    published: "2026-12-17",
+    readTime: "5 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "When a furnace stops on a freezing night, the homeowner does not browse \u2014 they search \"furnace repair near me\" on their phone and call one of the first companies that looks trustworthy. If your HVAC website does not answer fast, that emergency call goes to your competitor.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-hvac-website-gets-calls.jpg",
+        alt: "Modern HVAC condenser unit beside a warm suburban home on a frosty winter evening",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "In an emergency, the homeowner is not choosing the best company. They are choosing the first company that looks safe and easy to call.",
+      },
+      { kind: "h2", text: "What do homeowners search before calling an HVAC company?" },
+      {
+        kind: "p",
+        text: "Almost every HVAC job starts with one of three searches. Your website should be built around them, in this order:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Emergency repair: \"AC repair near me,\" \"furnace not working,\" \"emergency HVAC service\" \u2014 urgent, on a phone, ready to call now.",
+          "Replacement and installation: \"new furnace cost,\" \"heat pump installation,\" \"AC replacement quote\" \u2014 comparing prices, warranties, and trust.",
+          "Maintenance: \"HVAC tune-up,\" \"furnace service,\" \"maintenance plan\" \u2014 planned work that fills your quiet seasons.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Each search needs its own clear page. One generic \"Services\" page cannot answer an emergency caller and a careful replacement buyer at the same time.",
+      },
+      { kind: "h2", text: "What should the first screen of an HVAC website show?" },
+      {
+        kind: "p",
+        text: "The first screen on a phone decides the call. Before scrolling, the visitor must see four things:",
+      },
+      {
+        kind: "list",
+        items: [
+          "What you do and where: \"Heating & Cooling Repair in [Your Town]\" \u2014 not a slogan, not just a logo.",
+          "A tap-to-call button that stays visible, with your real phone number.",
+          "Proof you are real: star rating, review count, licence number, and \"insured\" if true.",
+          "How fast you can come: same-day or emergency availability, stated honestly.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "If any of these is missing, the visitor taps the next company instead.",
+      },
+      {
+        kind: "callout",
+        text: "Test your own homepage on your phone. If a stranger cannot call you within five seconds of opening it, the page is costing you jobs.",
+      },
+      { kind: "h2", text: "Why does every HVAC service need its own page?" },
+      {
+        kind: "p",
+        text: "Google ranks pages, not businesses. A dedicated page for furnace repair can match \"furnace repair near me\" in a way a general homepage never will.",
+      },
+      {
+        kind: "p",
+        text: "Each service page should answer the questions a homeowner asks before calling:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Warning signs: \"Furnace blowing cold air? Short-cycling? Strange noises?\"",
+          "What the visit includes: diagnosis first, options explained, price approved before work starts.",
+          "How pricing works: the diagnostic fee, and what drives the final cost.",
+          "Brands you service and the warranty you actually offer, in plain words.",
+          "One clear next step: call button plus a short booking form.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Do the same for AC repair, heat pumps, ductless mini-splits, and maintenance plans. Every service page is another door into your business from Google.",
+      },
+      { kind: "h2", text: "How do reviews and proof turn visitors into calls?" },
+      {
+        kind: "p",
+        text: "Homeowners are letting a stranger into their home and trusting them with expensive equipment. Reviews and proof remove that fear faster than any sales line.",
+      },
+      {
+        kind: "p",
+        text: "Show recent, dated Google reviews on your service pages \u2014 matched to that service where possible. Ask for the review the same day, while the house is warm again and the customer is grateful.",
+      },
+      {
+        kind: "callout",
+        text: "Ask for the review before your technician leaves, with a direct link by text. A happy customer today is a five-star review today; next week, they have forgotten.",
+      },
+      {
+        kind: "p",
+        text: "Alongside reviews, show your licence number, insurance, years in business, and real photos of your own vans, team, and finished installs. Stock photos of smiling models prove nothing \u2014 homeowners can tell.",
+      },
+      { kind: "h2", text: "Generic Template vs. Custom HVAC Website" },
+      {
+        kind: "list",
+        items: [
+          "First screen on a phone \u2014 Generic template site: Logo, slider, \"Welcome\". Custom HVAC website: Heating/cooling + town, call button, rating.",
+          "Emergency repair \u2014 Generic template site: Buried in a services list. Custom HVAC website: Dedicated page, same-day info up top.",
+          "Pricing \u2014 Generic template site: Hidden until a sales visit. Custom HVAC website: Diagnostic fee + what drives cost.",
+          "Reviews \u2014 Generic template site: Old, undated quotes. Custom HVAC website: Recent, dated, linked to Google.",
+          "Proof \u2014 Generic template site: Stock photos. Custom HVAC website: Your vans, licence, real installs.",
+          "Booking \u2014 Generic template site: Long contact form. Custom HVAC website: Tap-to-call + short booking form.",
+          "Maintenance plans \u2014 Generic template site: Not mentioned. Custom HVAC website: Clear plan page that fills slow seasons.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "A template is built for every business, so it answers no HVAC question well. A custom site is built around the three searches above and the proof homeowners actually check.",
+      },
+      { kind: "h2", text: "How should an HVAC website handle maintenance plans?" },
+      {
+        kind: "p",
+        text: "Emergency calls are profitable but unpredictable. Maintenance plans smooth out your year: tune-ups in spring and autumn, priority booking, and customers who call you first when a system finally dies.",
+      },
+      {
+        kind: "p",
+        text: "Give the plan its own page. State exactly what is included, what it costs, how booking works, and how to cancel \u2014 no fine-print surprises.",
+      },
+      {
+        kind: "p",
+        text: "A customer on a maintenance plan is a replacement job you have already half-won. When their furnace fails in five years, they will not search Google. They will call you.",
+      },
+      { kind: "h2", text: "What makes homeowners trust an HVAC quote?" },
+      {
+        kind: "p",
+        text: "Replacement is the biggest purchase most homeowners make after the house itself. Your website should explain, before the visit, what a fair quote from you includes:",
+      },
+      {
+        kind: "list",
+        items: [
+          "A proper sizing check for the home, not a guess from the old unit's label.",
+          "Written, itemised pricing: equipment model, labour, permits, and warranty terms.",
+          "What is excluded, stated plainly, so there are no surprises later.",
+          "Warranty in writing: parts, labour, and what voids each one.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Companies that explain this online win the careful buyers \u2014 the ones who compare three quotes and choose the most professional, not just the cheapest.",
+      },
+      {
+        kind: "callout",
+        text: "Never promise a fixed replacement price online without seeing the home. Honest guidance plus a clear process builds more trust than a low number you cannot honour.",
+      },
+      { kind: "h2", text: "How fast must an HVAC website load on a phone?" },
+      {
+        kind: "p",
+        text: "Emergency searches happen on phones, often on weak connections, with a cold house behind them. If your page takes more than a few seconds to show a phone number, a large share of visitors leave before it appears.",
+      },
+      {
+        kind: "p",
+        text: "Keep pages light: compressed images, no heavy sliders, and the call button visible immediately. Speed is not a technical detail \u2014 for an HVAC company, load speed is literally how many emergency calls you receive. Our guide on why your website must load in under 2 seconds (https://craftlogic.live/blog/why-your-website-must-load-in-under-2-seconds) explains what slow pages cost you, and our post on getting more calls from your Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls) covers the profile that sends people to your site.",
+      },
+      {
+        kind: "p",
+        text: "You can see how we approach fast, call-first pages in our work (https://craftlogic.live/work), and the full range of our services (https://craftlogic.live/#services) for local service companies.",
+      },
+      { kind: "h2", text: "Your 7-step HVAC website checklist" },
+      {
+        kind: "list",
+        items: [
+          "First screen: service + town, tap-to-call, rating, availability \u2014 visible without scrolling.",
+          "One page per service: AC repair, furnace repair, heat pumps, mini-splits, maintenance.",
+          "One page per main town you genuinely serve, with real local detail.",
+          "Pricing guidance: diagnostic fee and what drives replacement cost.",
+          "Proof everywhere: recent reviews, licence, insurance, real photos.",
+          "Short booking form: name, phone, town, and the problem \u2014 nothing more.",
+          "Maintenance plan page with clear inclusions, price, and cancellation terms.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Work through this list and your website stops being an online brochure. It becomes the person who answers the phone at 11 p.m. \u2014 calmly, clearly, and before your competitor does.",
+      },
+      { kind: "h2", text: "Get a free homepage preview before you pay anything" },
+      {
+        kind: "p",
+        text: "If your HVAC website is not bringing in service calls, you do not need to guess what a better one would look like. Claim a Free Homepage Preview at https://craftlogic.live \u2014 see your new homepage design first, and only decide after you have seen it. Projects start at $500, charged per project, with the exact all-inclusive quote agreed after you approve the design.",
+      },
+      {
+        kind: "p",
+        text: "Prefer to talk first? Reach out at info@craftlogic.live and tell us your town and your main services. No pressure, no obligation \u2014 just a clear look at what your website could be doing for your business.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How much does an HVAC website cost?",
+      },
+      {
+        kind: "p",
+        text: "It depends on how many service and town pages you need and whether you want online booking. With CRAFTLOGIC, projects start at $500, and the honest way to price it is design first: see a free homepage preview, approve the direction, then get one exact all-inclusive quote with no hidden costs.",
+      },
+      {
+        kind: "p",
+        text: "Do I need a website if I have a Google Business Profile?",
+      },
+      {
+        kind: "p",
+        text: "Yes. Your Google profile gets you seen in the map results, but homeowners still check your website before trusting you with an emergency call or a replacement quote. The profile brings the click; the website wins the call.",
+      },
+      {
+        kind: "p",
+        text: "How long does it take for an HVAC website to bring in calls?",
+      },
+      {
+        kind: "p",
+        text: "Emergency and repair pages can start helping as soon as Google indexes them, usually within days to a few weeks. Rankings for competitive town searches build over months of reviews, fresh photos, and consistent pages \u2014 no honest company can guarantee position one.",
+      },
+      {
+        kind: "p",
+        text: "What is the most important page on an HVAC website?",
+      },
+      {
+        kind: "p",
+        text: "For most companies, the emergency repair page for your main town. It matches the highest-urgency search, where the homeowner calls immediately \u2014 so it needs the call button, rating, licence, and availability visible in the first screen.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
