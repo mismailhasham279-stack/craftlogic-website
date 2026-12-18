@@ -7168,6 +7168,201 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-accounting-website-gets-clients",
+    title: "How an Accounting Website Gets Tax Clients in 2026",
+    description: "An accounting website that shows services, price guidance and online booking turns tax-season searches into booked clients before the January rush.",
+    date: "December 18, 2026",
+    published: "2026-12-18",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "In the United States alone, \"tax preparation near me\" is searched about 90,500 times a month on average, and it climbs far higher from January to March (Google search volumes via DataForSEO, checked October\u2013November 2026). If your accounting website is not ready before that wave, those clients book with the firm that is.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-accounting-website-gets-clients.jpg",
+        alt: "Modern accounting firm desk with laptop charts, tax folders and calculator in navy and teal light",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "Tax season does not start when the first client walks in. It starts in December, when smart firms fix their website and booking before the January searches arrive.",
+      },
+      { kind: "h2", text: "What do people search before choosing an accountant?" },
+      {
+        kind: "p",
+        text: "Almost every new accounting client starts with one of three searches. Your website should be built around them, in this order:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Urgent tax help: \"tax preparation near me,\" \"tax accountant near me,\" \"CPA near me\" \u2014 a deadline is close, they are on a phone, and they want someone licensed nearby.",
+          "Business support: \"accountant for small business,\" \"bookkeeping services near me,\" \"payroll services\" \u2014 an owner comparing firms for monthly help, usually more carefully.",
+          "Price and trust checks: \"how much does an accountant cost,\" plus your firm name after a referral \u2014 they are checking whether you look real, qualified, and fairly priced.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Each search needs a clear answer on your site. One generic \"Services\" page cannot answer an urgent tax filer and a careful business owner at the same time.",
+      },
+      { kind: "h2", text: "Why do referred clients still check your website first?" },
+      {
+        kind: "p",
+        text: "Referrals still bring most accounting clients \u2014 TaxDome's 2025 survey of 353 US businesses found 58% found their accountant through a referral, with online search second at 17%. But a referred prospect almost always Googles your firm name before calling.",
+      },
+      {
+        kind: "p",
+        text: "That one check decides the outcome. If they find a clear website with real reviews, named services, and an easy booking button, the referral becomes a client. If they find a thin page, no prices, and no way to book, they quietly try the next name.",
+      },
+      {
+        kind: "callout",
+        text: "Your website does not replace referrals. It protects them \u2014 it is the proof a referred client checks before they trust you with their money.",
+      },
+      { kind: "h2", text: "What should the first screen of an accounting website show?" },
+      {
+        kind: "p",
+        text: "The first screen on a phone decides whether the visitor stays. Before scrolling, they must see four things:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Who you help and where: \"Tax & Bookkeeping for Small Businesses in [Your Town]\" \u2014 not a slogan, not just a logo.",
+          "Whether you are taking new clients: say it plainly, with the season named, for example \"Now booking 2027 tax season appointments.\"",
+          "Proof you are qualified: CPA or enrolled-agent credentials, years in practice, and your real Google star rating.",
+          "One easy next step: a visible \"Book a Consultation\" button, plus your phone number.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "If any of these is missing, the visitor taps back to Google and tries the next firm.",
+      },
+      { kind: "h2", text: "Why does every accounting service need its own page?" },
+      {
+        kind: "p",
+        text: "Google ranks pages, not firms. A dedicated page for small-business tax returns can match that exact search in a way a general homepage never will.",
+      },
+      {
+        kind: "p",
+        text: "Each service page should answer the questions a client asks before booking:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Who it is for: sole traders, limited companies, landlords, e-commerce sellers \u2014 name your real client types.",
+          "What is included: the return, the meeting, the deadline reminders, the document checklist.",
+          "How pricing works: a starting price or honest range, and what makes the final fee higher or lower.",
+          "How you work: secure document upload, online meetings, response times \u2014 in plain words.",
+          "One clear next step: the same booking button on every page.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Do the same for bookkeeping, payroll, and business tax. Every service page is another door into your firm from Google, and it is also the page a referred client lands on to confirm you do exactly what they need. Our guide on how to get more customers from Google (https://craftlogic.live/blog/how-to-get-more-customers-from-google) explains how these pages work together.",
+      },
+      { kind: "h2", text: "How does online booking turn searches into clients?" },
+      {
+        kind: "p",
+        text: "Tax clients sort their paperwork at night, not during your office hours. GetApp's 2025 survey found 67% of consumers prefer booking online over calling \u2014 so a phone-only firm loses the after-hours client every single evening.",
+      },
+      {
+        kind: "p",
+        text: "A good booking flow is short: pick a service, pick a time, leave a name and email, get a confirmation. Then send one friendly reminder with a document checklist, so the first meeting is productive instead of a chase for missing papers.",
+      },
+      {
+        kind: "callout",
+        text: "Every extra field on your booking form costs you clients. Ask for the minimum now; collect the details after the appointment is confirmed.",
+      },
+      { kind: "h2", text: "What should an accounting firm show about price?" },
+      {
+        kind: "p",
+        text: "Price silence is expensive. In a 2026 check of 307 CPA firm homepages, only about 2% showed any price at all \u2014 yet \"how much does it cost\" is one of the first questions every new client asks.",
+      },
+      {
+        kind: "p",
+        text: "You do not need a fixed price for every case. A starting point or a typical range, with one line on what changes it, is enough to build trust and filter out the wrong enquiries. The firms that hide price completely look expensive even when they are not.",
+      },
+      { kind: "h2", text: "Generic Template vs. Client-Ready Accounting Website" },
+      {
+        kind: "list",
+        items: [
+          "First screen \u2014 Generic template site: Logo and slogan. Client-ready accounting website: Who you help, town, \"taking new clients,\" booking button.",
+          "Services \u2014 Generic template site: One long list. Client-ready accounting website: One page per service, written for that client type.",
+          "Price \u2014 Generic template site: Hidden completely. Client-ready accounting website: Starting price or honest range.",
+          "Booking \u2014 Generic template site: \"Call us\" only. Client-ready accounting website: Online booking, confirmation, document checklist.",
+          "Proof \u2014 Generic template site: Stock photos. Client-ready accounting website: Real reviews, credentials, named team.",
+          "Google profile \u2014 Generic template site: Unclaimed or empty. Client-ready accounting website: Complete profile, fresh reviews, correct hours.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "The right column is not decoration. It is the difference between a search that becomes a booked consultation and one that becomes your competitor's client. The same applies to your Google profile \u2014 see how a complete Google Business Profile brings more calls (https://craftlogic.live/blog/google-business-profile-more-calls).",
+      },
+      { kind: "h2", text: "Your December checklist before tax season" },
+      {
+        kind: "list",
+        items: [
+          "Update the homepage first screen \u2014 who you help, where, taking new clients, booking button.",
+          "Check every service page \u2014 client type, what is included, price guidance, booking button.",
+          "Test booking on your own phone at night, like a real client would.",
+          "Complete your Google Business Profile \u2014 services, hours, photos, and reply to every review.",
+          "Ask recent happy clients for a review now, while the season is quiet.",
+          "Publish one helpful tax-deadline post so Google sees a living, current firm.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "Finish this list in December and January works for you. Start it in February and you are fixing the boat during the flood.",
+      },
+      { kind: "h2", text: "How CRAFTLOGIC builds accounting websites" },
+      {
+        kind: "p",
+        text: "We build fast, mobile-first websites for professional firms \u2014 clear service pages, honest price guidance, online booking, and local SEO structure that helps Google understand exactly who you serve. You can see examples in our work (https://craftlogic.live/work) and the full list on our services (https://craftlogic.live/#services).",
+      },
+      {
+        kind: "p",
+        text: "Claim a Free Homepage Preview at https://craftlogic.live or write to info@craftlogic.live before paying anything. You see your new homepage design first, approve it, and only then decide. Projects start at $500, charged per project, with an exact, all-inclusive price and no hidden costs.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How do accounting firms get new clients in 2026?",
+      },
+      {
+        kind: "p",
+        text: "Mostly through referrals, but referred clients check your website and Google reviews before calling. A clear website with named services, price guidance, and online booking turns both referrals and Google searches into booked consultations.",
+      },
+      {
+        kind: "p",
+        text: "What should an accounting firm website include?",
+      },
+      {
+        kind: "p",
+        text: "A first screen naming who you help and where, one page per service, starting prices or ranges, real reviews and credentials, and online booking with a document checklist. A complete Google Business Profile completes the picture.",
+      },
+      {
+        kind: "p",
+        text: "When should an accountant update their website for tax season?",
+      },
+      {
+        kind: "p",
+        text: "In December, before January searches climb. Tax-related searches peak from January to March, so booking, service pages, and reviews should already be finished when that wave arrives.",
+      },
+      {
+        kind: "p",
+        text: "Should accountants show prices on their website?",
+      },
+      {
+        kind: "p",
+        text: "Yes \u2014 at least a starting price or typical range. It builds trust, answers the client's first question, and filters out enquiries that were never a fit, while the exact fee is still confirmed after a consultation.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
