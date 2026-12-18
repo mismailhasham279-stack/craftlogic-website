@@ -615,7 +615,7 @@ export const WHATSAPP_RAW = "923344957382";
 /* ---------------- 4 Official Social Profiles ---------------- */
 export const SOCIAL = {
   tiktok: "https://www.tiktok.com/@craftlogics?_r=1&_t=ZP-9AibnwtdjRf",
-  x: "https://x.com/web_developer92",
+  x: "https://x.com/craftlogics",
   linkedin:
     "https://www.linkedin.com/in/craft-logic-712857409?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   youtube: "https://youtube.com/@craft_logics?si=ugoevhrErI-Z7zwq",
