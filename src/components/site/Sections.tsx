@@ -35,7 +35,7 @@ const SOCIAL_LINKS = [
   },
   {
     name: "X",
-    href: "https://x.com/web_developer92",
+    href: "https://x.com/craftlogics",
   },
 ];
 
