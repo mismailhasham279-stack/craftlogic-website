@@ -91,8 +91,8 @@ export function SEO({
 
     // 7. Twitter / X Cards
     setMetaTag("name", "twitter:card", "summary_large_image");
-    setMetaTag("name", "twitter:site", "@web_developer92");
-    setMetaTag("name", "twitter:creator", "@web_developer92");
+    setMetaTag("name", "twitter:site", "@craftlogics");
+    setMetaTag("name", "twitter:creator", "@craftlogics");
     setMetaTag("name", "twitter:title", title);
     setMetaTag("name", "twitter:description", description);
     setMetaTag("name", "twitter:image", image);
