@@ -46,7 +46,7 @@ const JSON_LD = {
       },
       sameAs: [
         "https://www.tiktok.com/@craftlogics?_r=1&_t=ZP-9AibnwtdjRf",
-        "https://x.com/web_developer92",
+        "https://x.com/craftlogics",
         "https://www.linkedin.com/in/craft-logic-712857409?utm_source=share_via&utm_content=profile&utm_medium=member_android",
         "https://youtube.com/@craft_logics?si=ugoevhrErI-Z7zwq",
       ],
