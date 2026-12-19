@@ -7363,6 +7363,204 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-auto-repair-website-gets-calls",
+    title: "How an Auto Repair Website Gets More Calls in 2026",
+    description: "An auto repair website with honest price guidance, recent reviews and easy online booking turns 'mechanic near me' searches into booked jobs in 2026.",
+    date: "December 19, 2026",
+    published: "2026-12-19",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "In the United States, \"mechanic near me\" is searched about 673,000 times a month, and \"auto repair near me\" adds roughly 450,000 more (Google search volumes via DataForSEO, checked November\u2013December 2026). An auto repair website that proves honesty in the first screen turns those worried searches into booked jobs \u2014 the shop that hides its prices loses the car to the shop that does not.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-auto-repair-website-gets-calls.jpg",
+        alt: "Modern auto repair workshop with a car on a lift, tools and a smartphone showing a call and five stars",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "Drivers do not fear the repair. They fear the bill they cannot predict. Your website's first job is to remove that fear before they call.",
+      },
+      { kind: "h2", text: "What do drivers search before choosing a mechanic?" },
+      {
+        kind: "p",
+        text: "Most drivers search the problem, not your shop name. Your website should be built around the three searches they actually make:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Urgent help nearby: \"mechanic near me,\" \"auto repair near me\" \u2014 a warning light is on, the car will not start, and they are on a phone looking for someone open and close.",
+          "A named repair: \"brake repair near me\" alone is about 74,000 US searches a month, with transmission, AC and starter searches behind it. They want to know if you do that job and what it may cost.",
+          "Trust and price checks: your shop name after a referral, plus \"how much does brake repair cost\" \u2014 they are checking whether you look honest before handing over the keys.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "One generic \"Services\" page cannot answer all three. Each search needs its own clear page, or Google shows a competitor whose page matches the question exactly.",
+      },
+      { kind: "h2", text: "Why do reviews decide the call before your website does?" },
+      {
+        kind: "p",
+        text: "BrightLocal's 2026 Local Consumer Review Survey found 97% of consumers read reviews for local businesses, 47% will not use a business with fewer than 20 reviews, and 74% only care about reviews from the last three months. After reading positive reviews, 54% go on to check the business's website.",
+      },
+      {
+        kind: "p",
+        text: "That order matters. The review earns the click; your website must then confirm the promise. If the reviews say \"honest, fair price\" but your site shows no prices, no estimate process and no booking button, the driver hesitates \u2014 and hesitation sends them back to the map.",
+      },
+      {
+        kind: "callout",
+        text: "Ask for the review when the keys go back, while the relief is fresh. Never offer a discount for it \u2014 Google does not allow rewarded reviews.",
+      },
+      {
+        kind: "p",
+        text: "Our guide on how online reviews bring you more customers (https://craftlogic.live/blog/how-online-reviews-bring-you-more-customers) shows the honest way to build that review count, and getting more calls from your Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls) covers the map listing those reviews sit on.",
+      },
+      { kind: "h2", text: "What should the first screen of an auto repair website show?" },
+      {
+        kind: "p",
+        text: "The first screen on a phone decides whether the driver stays. Before scrolling, they must see four things:",
+      },
+      {
+        kind: "list",
+        items: [
+          "What you fix and where: \"Auto Repair, Brakes & Diagnostics in [Your Town]\" \u2014 not a slogan, not just a logo.",
+          "Whether you can take the car: today's hours, same-day or next-day availability if true, and a loaner or shuttle note if you offer one.",
+          "Proof you are honest: your real Google star rating and review count, certifications, and warranty on parts and labour if you give one.",
+          "One easy next step: a tap-to-call number and a \"Book a Service\" button that a thumb can reach.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "If any of these is missing, the driver taps back to Google and calls the next shop on the map.",
+      },
+      { kind: "h2", text: "Why does every repair need its own page?" },
+      {
+        kind: "p",
+        text: "Google ranks pages, not workshops. A dedicated brake-repair page can match \"brake repair near me\" in a way a general homepage never will.",
+      },
+      {
+        kind: "p",
+        text: "Each repair page should answer the questions a driver asks before booking:",
+      },
+      {
+        kind: "list",
+        items: [
+          "The symptoms: squealing, grinding, a soft pedal \u2014 in the words drivers use, not workshop jargon.",
+          "What the job includes: inspection, parts, labour, and what could change the final price.",
+          "Honest price guidance: a starting price or a realistic range, and what makes one car cost more than another.",
+          "How long it takes: same day, overnight, or while-you-wait \u2014 say it plainly.",
+          "One clear next step: the same call and booking buttons on every page.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "A price range with honest conditions beats \"call for a quote\" every time. Drivers read silence about price as a warning, not as professionalism.",
+      },
+      { kind: "h2", text: "How does a written-estimate promise win the job?" },
+      {
+        kind: "p",
+        text: "The deepest fear in auto repair is authorising one job and being billed for three. A simple promise on your website removes it: \"We inspect first, send you a written estimate with photos, and no work starts until you approve it.\"",
+      },
+      {
+        kind: "p",
+        text: "Show the process in three steps \u2014 inspect, estimate, approve \u2014 and keep the promise in the workshop.",
+      },
+      { kind: "h2", text: "Online booking or tap-to-call: which brings more jobs?" },
+      {
+        kind: "p",
+        text: "Both, for different jobs. Fixed services like oil changes, inspections and tyre fitting can be booked directly with a date and time. Unknown faults \u2014 a noise, a warning light, a car that will not start \u2014 need a diagnosis request that your team confirms by phone.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Oil change, inspection, tyres \u2014 Best next step: Book a time online. Why it works: Fixed job, fixed time, no phone tag.",
+          "Brakes squealing, AC not cold \u2014 Best next step: Repair page + booking request. Why it works: Price guidance first, then a confirmed slot.",
+          "Warning light, strange noise \u2014 Best next step: Tap-to-call or diagnosis form. Why it works: The job is unknown until you inspect it.",
+          "Car will not start \u2014 Best next step: Tap-to-call + towing note. Why it works: Urgent, emotional, needs a human fast.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "A short form asking for the car model, the symptom and a preferred day captures the evening searcher who will never call during your opening hours.",
+      },
+      { kind: "h2", text: "What should an auto repair website fix first? A 7-step checklist" },
+      {
+        kind: "list",
+        items: [
+          "First screen: services, town, hours, rating, tap-to-call and booking \u2014 all before scrolling.",
+          "Repair pages: one page each for brakes, diagnostics, AC, suspension and your other profitable jobs.",
+          "Price guidance: starting prices or honest ranges on every repair page.",
+          "Estimate promise: inspect, photo, written estimate, approval before work \u2014 stated on the homepage.",
+          "Recent reviews: ask at key handover, reply to every review, show the rating on your site.",
+          "Google Business Profile: correct categories, services, hours and real workshop photos.",
+          "Speed on phones: most of these searches happen beside a broken car \u2014 a slow page loses the job.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "You can see how we build sites like this in our portfolio (https://craftlogic.live/work), and the full list of what we offer is on our services page (https://craftlogic.live/#services).",
+      },
+      { kind: "h2", text: "How much does an auto repair website cost?" },
+      {
+        kind: "p",
+        text: "A focused workshop website with repair pages, booking and review proof is a small-business project, not an enterprise build. At CRAFTLOGIC, projects start from $500, priced per project with the full cost agreed before work begins \u2014 no hourly meter, no surprise extras.",
+      },
+      {
+        kind: "p",
+        text: "The honest test is simple: if the site brings even a few extra brake, AC or diagnostic jobs a month from searches you currently lose, it pays for itself quickly. If it does not, no design award will save it.",
+      },
+      {
+        kind: "callout",
+        text: "Judge a workshop website by booked cars, not by how it looks in a portfolio. Calls, booking requests and estimate approvals are the numbers that matter.",
+      },
+      { kind: "h2", text: "Your next step: see your homepage before you pay" },
+      {
+        kind: "p",
+        text: "If drivers in your town search \"mechanic near me\" and find your competitors first, start with proof, not promises. Claim a Free Homepage Preview at https://craftlogic.live or write to info@craftlogic.live \u2014 you see exactly how your new homepage would look and what it would say before paying anything.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How do I get my auto repair shop found on Google?",
+      },
+      {
+        kind: "p",
+        text: "Complete your Google Business Profile with the right categories, services, hours and real photos, then build one website page per repair you want more of. Recent reviews matter most: BrightLocal's 2026 survey found 47% of consumers will not use a business with fewer than 20 reviews.",
+      },
+      {
+        kind: "p",
+        text: "Should an auto repair website show prices?",
+      },
+      {
+        kind: "p",
+        text: "Yes \u2014 starting prices or honest ranges, with the conditions that change the final bill. Drivers fear an unpredictable bill more than the repair itself, so price guidance plus a written-estimate promise wins calls that \"call for a quote\" loses.",
+      },
+      {
+        kind: "p",
+        text: "Does my workshop need online booking?",
+      },
+      {
+        kind: "p",
+        text: "For fixed jobs like oil changes and inspections, online booking captures evening searchers who never call. For unknown faults, offer a short diagnosis-request form and tap-to-call instead, and confirm the slot by phone.",
+      },
+      {
+        kind: "p",
+        text: "How many reviews does an auto repair shop need?",
+      },
+      {
+        kind: "p",
+        text: "More than 20 is the floor, at 4 stars or higher, with fresh reviews from the last three months. Ask every happy customer at key handover and reply to each review \u2014 never offer a discount in exchange for one.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
