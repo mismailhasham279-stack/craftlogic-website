@@ -7561,6 +7561,216 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-chiropractor-website-gets-bookings",
+    title: "How a Chiropractor Website Gets More Bookings in 2026",
+    description: "A chiropractor website with clear first-visit pricing, insurance answers and online booking turns 'chiropractor near me' searches into booked patients.",
+    date: "December 20, 2026",
+    published: "2026-12-20",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "In the United States, \"chiropractor near me\" is searched about 246,000 times a month (Semrush US volume data, July 2026), and \"walk in chiropractor near me\" adds roughly 9,900 more. A chiropractor website that answers the first-visit questions \u2014 what happens, what it costs, whether you take their insurance \u2014 turns that pain-driven search into a booked appointment.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-chiropractor-website-gets-bookings.jpg",
+        alt: "Modern chiropractic clinic room with an adjustment table, spine model and a smartphone showing a booking calendar and five stars",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "A new patient is not choosing a treatment. They are choosing who to trust with their back. Your website's first job is to make that trust easy.",
+      },
+      { kind: "h2", text: "What do patients search before booking a chiropractor?" },
+      {
+        kind: "p",
+        text: "Most patients search in three ways, and each one needs a different page on your website:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Help nearby, now: \"chiropractor near me\" and \"walk in chiropractor near me\" \u2014 their neck or back hurts today, and they want someone close, open and bookable.",
+          "A named problem: \"chiropractor for sciatica,\" \"back pain chiropractor,\" \"neck pain chiropractor\" \u2014 thousands of US searches a month between them. They want to know if you treat their exact problem.",
+          "Cost and first visit: \"chiropractor cost\" and \"how much does a chiropractor cost\" together run about 7,300 US searches a month. They are deciding whether they can afford to start.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "One general \"Services\" page cannot answer all three. Google shows the clinic whose page matches the question, so each search needs its own clear page.",
+      },
+      { kind: "h2", text: "Why does trust decide the booking before treatment does?" },
+      {
+        kind: "p",
+        text: "A Gallup-Palmer report found 37% of US adults said trust was the main reason people do not see a chiropractor, while 47% of adults who had not seen one in the past year said knowing more about what chiropractors do would make them more likely to go.",
+      },
+      {
+        kind: "p",
+        text: "A plain-English page explaining what a first visit includes, and what you will never promise, answers that fear before the phone call.",
+      },
+      {
+        kind: "callout",
+        text: "Never promise a cure on your website. Honest words about what care can and cannot do build more trust than any claim.",
+      },
+      { kind: "h2", text: "Why do reviews decide who gets the click?" },
+      {
+        kind: "p",
+        text: "In December 2026, a study of Google Maps results in 30 US cities found the top three chiropractors had a median of about 181 reviews, against 97 for places four to twenty. BrightLocal's 2026 survey adds the patient side: 97% read reviews, 47% will not use a business with fewer than 20, and 74% only care about reviews from the last three months.",
+      },
+      {
+        kind: "p",
+        text: "After positive reviews, 54% check the website. Reviews earn the click; your site must confirm the promise with real photos, clear prices and easy booking.",
+      },
+      {
+        kind: "p",
+        text: "Our guide on how online reviews bring you more customers (https://craftlogic.live/blog/how-online-reviews-bring-you-more-customers) shows the honest way to build that count, and getting more calls from your Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls) covers the map listing those reviews sit on.",
+      },
+      { kind: "h2", text: "What should the first screen of a chiropractor website show?" },
+      {
+        kind: "p",
+        text: "Before scrolling on a phone, a patient in pain must see four things:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Who you help and where: \"Chiropractic Care for Back and Neck Pain in [Your Town]\" \u2014 not a slogan.",
+          "How soon they can be seen: today's hours, same-day or next-day openings if true, and whether walk-ins are welcome.",
+          "Proof you are trusted: your real Google rating and review count, plus your licence and qualifications.",
+          "One easy next step: a \"Book a Visit\" button and a tap-to-call number a thumb can reach.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "If any of these is missing, the patient taps back to the map and books the next clinic.",
+      },
+      { kind: "h2", text: "Why does every condition need its own page?" },
+      {
+        kind: "p",
+        text: "Google ranks pages, not clinics. A dedicated sciatica page can match \"chiropractor for sciatica\" in a way your homepage never will.",
+      },
+      {
+        kind: "p",
+        text: "Each condition page should answer, in plain words:",
+      },
+      {
+        kind: "list",
+        items: [
+          "The symptoms patients recognise, written the way they describe them.",
+          "What your care involves \u2014 assessment first, then the options you actually offer.",
+          "What the first visit costs and whether insurance is accepted.",
+          "How to book that specific appointment, with the same button on every page.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Prenatal, sports, pediatric and auto-accident care are also searched by name \u2014 each deserves its own page if you offer it.",
+      },
+      {
+        kind: "callout",
+        text: "One clear page per condition and per patient group is the cheapest marketing a clinic can buy \u2014 it answers the exact words patients type.",
+      },
+      { kind: "h2", text: "How much does a first visit cost? Answer it on the page" },
+      {
+        kind: "p",
+        text: "Cost silence loses patients. A simple new-patient page \u2014 what the first visit includes, how long it takes, what cash patients pay, which insurance plans you accept \u2014 gets read, and it gets calls from people who already know what to expect.",
+      },
+      {
+        kind: "p",
+        text: "You do not need a full price list for every visit. You need enough honesty that nobody fears a surprise bill at the front desk.",
+      },
+      { kind: "h2", text: "Online booking or tap-to-call: which fills the diary?" },
+      {
+        kind: "p",
+        text: "Both \u2014 and here most clinics leave bookings on the table. In that December 2026 Maps study, only 23% of top-three chiropractors had a booking link on their profile.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Back pain today, wants to be seen fast \u2014 Best next step: Online booking with real openings. Why it works: Books in a minute, no phone tag.",
+          "First visit, unsure what happens \u2014 Best next step: New-patient page + booking button. Why it works: Questions answered before they commit.",
+          "Insurance question before booking \u2014 Best next step: Insurance page + tap-to-call. Why it works: A human confirms cover in one call.",
+          "Evening searcher, clinic closed \u2014 Best next step: Booking form with preferred day. Why it works: Captures the patient who never calls.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Our post on how a booking system saves hours every week (https://craftlogic.live/blog/how-a-booking-system-saves-hours-every-week) shows that diary in action; the same pattern works for other clinics \u2014 see how patients find a dentist online (https://craftlogic.live/blog/how-patients-find-a-dentist-online).",
+      },
+      { kind: "h2", text: "What should a chiropractor website fix first? A 7-step checklist" },
+      {
+        kind: "list",
+        items: [
+          "First screen: who you help, town, hours, rating, booking and tap-to-call \u2014 before scrolling.",
+          "New-patient page: what the first visit includes, how long, what it costs, insurance accepted.",
+          "Condition pages: sciatica, back pain, neck pain and your other common cases, one page each.",
+          "Online booking: real openings patients can book at 9pm, plus a booking link on your Google profile.",
+          "Recent reviews: ask when a patient tells you they feel better, reply to every review, show the rating.",
+          "Google Business Profile: correct categories, services, hours and real clinic photos.",
+          "Speed on phones: pain searches happen on phones \u2014 a slow page loses the booking.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "You can see how we build sites like this in our portfolio (https://craftlogic.live/work), and the full list of what we offer is on our services page (https://craftlogic.live/#services).",
+      },
+      { kind: "h2", text: "How much does a chiropractor website cost?" },
+      {
+        kind: "p",
+        text: "A focused clinic website with condition pages, online booking and review proof is a small-business project, not an enterprise build. At CRAFTLOGIC, projects start from $500, priced per project with the full cost agreed before work begins \u2014 no hourly meter, no surprise extras.",
+      },
+      {
+        kind: "p",
+        text: "If the site books even a few extra new patients a month, it pays for itself quickly \u2014 patients return weekly, then monthly, so one booking is worth far more than one visit.",
+      },
+      {
+        kind: "callout",
+        text: "Judge a clinic website by booked new patients, not by how it looks. Bookings, calls and review growth are the numbers that matter.",
+      },
+      { kind: "h2", text: "Your next step: see your homepage before you pay" },
+      {
+        kind: "p",
+        text: "If patients in your town search \"chiropractor near me\" and find your competitors first, start with proof, not promises. Claim a Free Homepage Preview at https://craftlogic.live or write to info@craftlogic.live \u2014 you see exactly how your new homepage would look and what it would say before paying anything.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How do I get my chiropractic clinic found on Google?",
+      },
+      {
+        kind: "p",
+        text: "Complete your Google Business Profile with the right categories, services, hours and real photos, then build one website page per condition you treat. Reviews decide the map pack: a December 2026 study of 30 US cities found top-three chiropractors had a median of about 181 reviews.",
+      },
+      {
+        kind: "p",
+        text: "Should a chiropractor website show prices?",
+      },
+      {
+        kind: "p",
+        text: "Yes \u2014 at least the new-patient visit: what it includes, how long it takes, what cash patients pay and which insurance you accept. Cost searches run about 7,300 a month in the US, and silence about price reads as a warning, not professionalism.",
+      },
+      {
+        kind: "p",
+        text: "Does my clinic need online booking?",
+      },
+      {
+        kind: "p",
+        text: "Yes. Only 23% of top-three chiropractors in a December 2026 Maps study had a booking link, so a clinic that lets patients book real openings at 9pm wins the evening searcher competitors lose. Keep tap-to-call beside it for insurance questions.",
+      },
+      {
+        kind: "p",
+        text: "How many reviews does a chiropractic clinic need?",
+      },
+      {
+        kind: "p",
+        text: "More than 20 is the floor \u2014 BrightLocal's 2026 survey found 47% of consumers will not use a business below that \u2014 with fresh reviews from the last three months. Ask when a patient says they feel better, reply to each review, and never offer a reward for one.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
