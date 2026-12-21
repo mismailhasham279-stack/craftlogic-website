@@ -7771,6 +7771,229 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-landscaping-website-gets-estimates",
+    title: "How a Landscaping Website Gets Estimate Requests in 2026",
+    description: "A landscaping website that shows finished yards, prices and reviews turns 'landscapers near me' searches into estimate requests. Here is how in 2026.",
+    date: "December 21, 2026",
+    published: "2026-12-21",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "\"Landscaping near me\" gets about 120,000 searches a month in the US, according to Ahrefs figures reported in 2026 \u2014 yet the median landscaping company has only 7 Google reviews, and more than one in four has none at all (Home Service Base, October 2026). That gap is your opening.",
+      },
+      {
+        kind: "p",
+        text: "Homeowners are short of proof, not landscapers. A website showing finished yards, price guidance and recent reviews turns that search into an estimate request.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-landscaping-website-gets-estimates.jpg",
+        alt: "Finished landscaped backyard with a stone paver patio, green lawn and garden lights at golden hour, a smartphone on a patio table showing an estimate request form and five stars",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "Winter is when design work is booked. The company that looks ready in December gets the spring estimate calls.",
+      },
+      { kind: "h2", text: "How do homeowners find a landscaper near them?" },
+      {
+        kind: "p",
+        text: "They search Google, look at the map pack of three businesses, then check reviews, photos and the website before calling. A referral still gets Googled first \u2014 the neighbour gives your name, and the homeowner checks your profile before the phone rings.",
+      },
+      {
+        kind: "p",
+        text: "Season matters too. US searches for \"landscapers near me\" rise about fivefold from December to April (Google Keyword Planner, pulled November 2026). Design and install work is planned months before the first shovel goes in.",
+      },
+      {
+        kind: "p",
+        text: "Your website's winter job: earn enough trust for an estimate request while your calendar still has room.",
+      },
+      { kind: "h2", text: "Why do landscaping websites fail to get estimate requests?" },
+      {
+        kind: "p",
+        text: "Most fail in the same quiet ways. There is a homepage that says \"quality landscaping services,\" a gallery of stock photos, no prices, no service area, and a contact form that asks for everything except the job itself.",
+      },
+      {
+        kind: "p",
+        text: "The homeowner cannot tell three things: do you build patios or only mow lawns, do you work in their town, and roughly what will it cost? When those answers are missing, they call the next company.",
+      },
+      {
+        kind: "p",
+        text: "BrightLocal's 2026 Local Consumer Review Survey found 47% of consumers won't use a business with fewer than 20 reviews, and 74% only care about reviews from the last three months. After good reviews, 54% go to the website. Your site is where the shortlist is decided.",
+      },
+      {
+        kind: "callout",
+        text: "A homeowner compares three landscapers in ten minutes. The one whose website answers first usually gets the estimate.",
+      },
+      { kind: "h2", text: "What should a landscaping website show first?" },
+      {
+        kind: "p",
+        text: "Your first screen should say what you build, where you work, and how to ask for an estimate \u2014 in one glance on a phone. \"Patio, planting and garden design in [your towns]\" beats a vague slogan every time.",
+      },
+      {
+        kind: "p",
+        text: "Then show one finished yard, photographed well. Homeowners buy the yard they can picture themselves in.",
+      },
+      {
+        kind: "p",
+        text: "Add a clear estimate button that stays visible as they scroll. Every extra tap between interest and inquiry costs you jobs you never hear about.",
+      },
+      { kind: "h2", text: "Which pages does a landscaping website need to rank?" },
+      {
+        kind: "p",
+        text: "One page for each service you actually sell. Patios, retaining walls, planting design, irrigation, lighting and lawn care are different searches, made by different buyers with different budgets.",
+      },
+      {
+        kind: "p",
+        text: "\"Landscape design near me\" alone gets about 15,000 searches a month in the US. A single generic services page cannot rank well for all of those searches at once.",
+      },
+      {
+        kind: "p",
+        text: "Each service page needs five to ten photos of your own finished work, the towns you serve, price guidance, and a short estimate form. That is also what Google and AI assistants quote when they recommend a local company.",
+      },
+      {
+        kind: "callout",
+        text: "One page per service, one page per town. Thin pages copied between towns help nobody \u2014 put real jobs on each one.",
+      },
+      { kind: "h2", text: "How much does landscaping cost? Answer it on your website" },
+      {
+        kind: "p",
+        text: "Cost searches are buying searches. \"How much does landscaping cost\" and \"retaining wall cost\" each get about 2,200 searches a month, and \"paver patio cost\" about 1,200.",
+      },
+      {
+        kind: "p",
+        text: "You do not need a fixed price list. You need honest ranges and what moves the price: size, materials, access, drainage and finish. A homeowner who sees a range can decide whether to ask \u2014 and the ones who ask are qualified.",
+      },
+      {
+        kind: "p",
+        text: "Hiding every number does not protect your margin. It sends your best buyers to the competitor who answered.",
+      },
+      { kind: "h2", text: "Generic Template vs. Custom Landscaping Website" },
+      {
+        kind: "list",
+        items: [
+          "First screen \u2014 Generic template site: Slogan and stock photo. Custom landscaping website: Service, towns and estimate button.",
+          "Project photos \u2014 Generic template site: A few mixed images. Custom landscaping website: Finished yards by service and town.",
+          "Prices \u2014 Generic template site: \"Call for a quote\". Custom landscaping website: Honest ranges with cost drivers.",
+          "Reviews \u2014 Generic template site: Hidden or missing. Custom landscaping website: Recent reviews beside each service.",
+          "Estimate form \u2014 Generic template site: Name, email, message. Custom landscaping website: Job type, town, photos, timeline.",
+          "Phone speed \u2014 Generic template site: Heavy gallery, slow load. Custom landscaping website: Compressed photos, fast on mobile.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "The difference is whether a homeowner can judge your work, area and price in one visit.",
+      },
+      { kind: "h2", text: "How do reviews and photos win the shortlist?" },
+      {
+        kind: "p",
+        text: "Ask for the review at handover, with the finished yard in view. That is the moment the customer is happiest, and a review that names the project \u2014 a patio, a wall, a planting scheme \u2014 helps the next homeowner with the same job.",
+      },
+      {
+        kind: "p",
+        text: "Never offer a discount for a review, and never write one yourself. Google bans review gating and incentives, and fake reviews put your whole profile at risk.",
+      },
+      {
+        kind: "p",
+        text: "Reply to every review in your own words. A calm reply shows how you handle problems.",
+      },
+      {
+        kind: "callout",
+        text: "Ask every finished customer, on the day the job ends, with a direct link. Recent reviews beat a large old total.",
+      },
+      { kind: "h2", text: "What should your estimate form ask?" },
+      {
+        kind: "p",
+        text: "Keep it short, but ask what you need to reply well: the job type, the town, rough size, timeline, and photos of the yard if they have them. Five fields is enough.",
+      },
+      {
+        kind: "p",
+        text: "Then reply fast, and say when you will visit. Homeowners usually ask two or three companies; the first clear, friendly reply often wins the site visit.",
+      },
+      {
+        kind: "p",
+        text: "Your form is part of your booking and inquiry system (https://craftlogic.live/blog/how-a-booking-system-saves-hours-every-week), not an afterthought. See how we build these on our services page (https://craftlogic.live/#services) and in our portfolio (https://craftlogic.live/work).",
+      },
+      { kind: "h2", text: "How does your Google Business Profile support the website?" },
+      {
+        kind: "p",
+        text: "Your profile is what appears in the map pack, so it must match your website exactly: same name, same phone, same towns, same services. List every service you sell, not just \"landscaping.\"",
+      },
+      {
+        kind: "p",
+        text: "Add finished-project photos regularly, keep hours current, and link the profile to the right service page \u2014 not only the homepage. Our guide to getting more calls from your Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls) covers the full checklist.",
+      },
+      {
+        kind: "p",
+        text: "The same logic applies across the trades; our post on how homeowners find a contractor online (https://craftlogic.live/blog/how-homeowners-find-a-contractor-online-in-2026) shows why proof and speed decide the call. For reviews, read how online reviews bring you more customers (https://craftlogic.live/blog/how-online-reviews-bring-you-more-customers).",
+      },
+      { kind: "h2", text: "Your 7-step winter checklist before spring searches rise" },
+      {
+        kind: "list",
+        items: [
+          "Say it plainly: service, towns and estimate button on the first screen.",
+          "Photograph finished yards in good light, by service and by town.",
+          "Build one page per service you want to sell more of.",
+          "Publish price ranges and what changes the final cost.",
+          "Ask for reviews at handover and reply to every one.",
+          "Shorten the estimate form to job, town, size, timeline and photos.",
+          "Test it on your phone on mobile data, not office Wi-Fi.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Do these in winter, while searches are quiet, and the site is indexed and ready when demand climbs in spring. Ranking takes weeks to build, not days.",
+      },
+      { kind: "h2", text: "Get a free homepage preview before you pay anything" },
+      {
+        kind: "p",
+        text: "At CRAFTLOGIC we build custom websites for local service businesses, starting from $500 per project. You see a Free Homepage Preview first, approve the design, and only then get an exact all-inclusive quote.",
+      },
+      {
+        kind: "p",
+        text: "Claim yours at https://craftlogic.live or write to info@craftlogic.live. Show us your best finished yard, and we will show you the homepage it deserves.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How do I get more landscaping clients online?",
+      },
+      {
+        kind: "p",
+        text: "Start with a complete Google Business Profile, recent reviews, and a website with one page per service showing finished work, towns served and price ranges. Homeowners compare two or three companies, so the site that answers cost, area and proof first usually gets the estimate request.",
+      },
+      {
+        kind: "p",
+        text: "Should a landscaping website show prices?",
+      },
+      {
+        kind: "p",
+        text: "Yes \u2014 honest ranges, not fixed quotes. Cost searches are buying searches, and a range with the factors that move it helps qualified homeowners ask while filtering out jobs that were never a fit.",
+      },
+      {
+        kind: "p",
+        text: "What photos should a landscaper put on their website?",
+      },
+      {
+        kind: "p",
+        text: "Your own finished yards, photographed in good light, grouped by service and town. Five to ten strong photos per service page beat a large mixed gallery, and recent project photos also strengthen your Google profile.",
+      },
+      {
+        kind: "p",
+        text: "When is the best time to launch a landscaping website?",
+      },
+      {
+        kind: "p",
+        text: "In winter, before spring demand rises. Searches climb about fivefold from December to April, and a site launched early has time to be indexed and collect reviews before the rush.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
