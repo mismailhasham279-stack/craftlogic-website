@@ -7994,6 +7994,214 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-pest-control-website-gets-calls",
+    title: "How a Pest Control Website Gets Calls in 2026",
+    description: "See how a pest control website with pest pages, plan prices, safety answers and tap-to-call turns urgent near-me searches into booked jobs in 2026.",
+    date: "December 22, 2026",
+    published: "2026-12-22",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "\"Pest control near me\" is searched about 201,000 times a month in the US (Google Keyword Planner data pulled November\u2013December 2026). Almost none of those searchers are browsing for fun.",
+      },
+      {
+        kind: "p",
+        text: "They found mice in the kitchen, wasps by the door, or bed bugs in a bedroom. They want the problem gone, and they call the company that answers their questions first.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-pest-control-website-gets-calls.jpg",
+        alt: "Pest control website booking on a smartphone beside professional treatment equipment outside a house in winter",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "Pest control is an urgent search. The website that answers fastest \u2014 pest, price, safety, area \u2014 gets the call.",
+      },
+      { kind: "h2", text: "Why winter is rodent season for your website" },
+      {
+        kind: "p",
+        text: "When temperatures drop, mice and rats move indoors for warmth and food. Searches like \"how to get rid of mice\" peak in autumn and stay high through winter.",
+      },
+      {
+        kind: "p",
+        text: "That means December and January visitors are not comparing logos. They are comparing who can come soon, what it costs, and whether it is safe around children and pets.",
+      },
+      { kind: "h2", text: "What does a homeowner check before calling a pest control company?" },
+      {
+        kind: "p",
+        text: "Before booking, a homeowner needs six answers: Are you licensed? Do you come to my street? Do you treat my pest? What does the plan cover? What if pests come back? How do I book without a long phone call?",
+      },
+      {
+        kind: "p",
+        text: "If your homepage answers those six in the first screen or two, you have done most of the selling. If it says only \"quality pest solutions,\" the visitor keeps scrolling \u2014 to your competitor.",
+      },
+      {
+        kind: "p",
+        text: "97% of consumers read reviews for local businesses, and 41% always do (BrightLocal Local Consumer Review Survey 2026). Your reviews get you considered; your website closes the booking.",
+      },
+      {
+        kind: "callout",
+        text: "Reviews get you on the shortlist. Clear pest pages, plan prices and safety answers get you the job.",
+      },
+      { kind: "h2", text: "Why does every pest need its own page?" },
+      {
+        kind: "p",
+        text: "People search for their exact problem, not \"pest control\" in general. \"Bed bug exterminator,\" \"cockroach exterminator\" and \"exterminator near me\" each get tens of thousands of US searches a month.",
+      },
+      {
+        kind: "p",
+        text: "One page that says \"we handle all pests\" matches almost none of those searches well. A dedicated page for each pest you treat matches the search, the worry, and the booking in one place.",
+      },
+      {
+        kind: "p",
+        text: "Each pest page should say, in plain words:",
+      },
+      {
+        kind: "list",
+        items: [
+          "The signs that confirm this pest, so the visitor knows they are in the right place",
+          "What your visit involves and how many visits are usually needed",
+          "How to prepare the home before treatment",
+          "When it is safe for children and pets afterwards",
+          "A clear next step: tap to call, or a short booking form",
+        ],
+      },
+      { kind: "h2", text: "How much does pest control cost \u2014 and should your website say?" },
+      {
+        kind: "p",
+        text: "Cost is one of the first questions every homeowner asks. A page that hides every number behind \"call for a quote\" forces a phone call many people will not make.",
+      },
+      {
+        kind: "p",
+        text: "You do not have to publish an exact price for every home. A clear starting price, or what sets the price \u2014 home size, pest type, visit frequency, first treatment \u2014 is enough to build trust and filter out callers who were never going to pay your rates.",
+      },
+      { kind: "h2", text: "One-time treatment vs. recurring plan: which should you sell online?" },
+      {
+        kind: "p",
+        text: "One-off treatments pay today. Quarterly or monthly plans are the steady income of this trade \u2014 and the plan page is where that income is won or lost.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Pests covered \u2014 \"Call for a quote\" website: \"All pests\" \u2014 unclear. Clear plan website: Named pests, in writing.",
+          "Visit frequency \u2014 \"Call for a quote\" website: Not stated. Clear plan website: Monthly / quarterly, stated.",
+          "If pests return \u2014 \"Call for a quote\" website: No promise shown. Clear plan website: Re-service rule in plain words.",
+          "Price \u2014 \"Call for a quote\" website: Hidden. Clear plan website: Starting price or price factors.",
+          "Booking \u2014 \"Call for a quote\" website: Phone only, office hours. Clear plan website: Tap-to-call + short form, 24/7.",
+          "Result \u2014 \"Call for a quote\" website: Visitor calls a competitor. Clear plan website: Visitor books with confidence.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "Homeowners comparing plans are comparing certainty. The company that explains the plan in writing wins.",
+      },
+      { kind: "h2", text: "Is pest treatment safe for children and pets?" },
+      {
+        kind: "p",
+        text: "This is the second question after speed, and most pest websites never answer it. Silence makes a worried parent assume the worst and call someone else.",
+      },
+      {
+        kind: "p",
+        text: "Answer it on every pest page, not only on a safety page nobody finds. Say what products you use, where you apply them, what the household should do, and how long to stay out of treated rooms.",
+      },
+      {
+        kind: "p",
+        text: "Clear, specific safety information is one of the strongest trust signals a pest control website can have. It also reduces the anxious phone calls that eat your office time.",
+      },
+      { kind: "h2", text: "How does Google Maps send pest control jobs to your website?" },
+      {
+        kind: "p",
+        text: "For \"near me\" searches, Google shows a map pack of local businesses first. Your Google Business Profile \u2014 services, areas, photos, reviews \u2014 decides whether you appear there.",
+      },
+      {
+        kind: "p",
+        text: "But the profile alone does not finish the job. A homeowner who taps through and finds clear pest pages, a licence number, named service towns and recent reviews books instead of scrolling on.",
+      },
+      {
+        kind: "p",
+        text: "Keep both in sync: same services, same towns, same phone number on your profile and your website. We explain the profile side in how to get more calls from your Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls), and the review side in how online reviews bring you more customers (https://craftlogic.live/blog/how-online-reviews-bring-you-more-customers).",
+      },
+      { kind: "h2", text: "What should a pest control website include in 2026?" },
+      {
+        kind: "p",
+        text: "Work through this checklist in order. Each item answers a real question a homeowner asks before booking.",
+      },
+      {
+        kind: "list",
+        items: [
+          "First screen: what you treat, where you work, and a tap-to-call button \u2014 visible on a phone without scrolling.",
+          "A page per pest: rodents, bed bugs, cockroaches, ants, wasps, termites \u2014 only the ones you actually treat.",
+          "Plan page: pests covered, visit frequency, re-service promise, starting price.",
+          "Safety answers: children, pets, preparation, and when rooms are safe again.",
+          "Proof: licence number, insurance, real photos of your vans and equipment, recent reviews with town names.",
+          "Service area by name: towns and neighbourhoods listed in words, not only a radius map.",
+          "Fast mobile booking: tap-to-call on every page plus a short form for late-night finds.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Speed matters too: an urgent visitor on a phone will not wait for a slow page. See why your website must load in under 2 seconds (https://craftlogic.live/blog/why-your-website-must-load-in-under-2-seconds), and how the same pattern works for other trades in how a plumber website gets calls (https://craftlogic.live/blog/how-plumber-website-gets-calls).",
+      },
+      {
+        kind: "callout",
+        text: "Hand your phone to someone outside the company. If they cannot find pest, price, area and booking in two minutes, neither can a customer.",
+      },
+      { kind: "h2", text: "How CRAFTLOGIC builds pest control websites" },
+      {
+        kind: "p",
+        text: "At CRAFTLOGIC we build fast, mobile-first websites for local service companies \u2014 pest pages that match real searches, plan pages that sell recurring work, and booking that works at midnight. See examples in our portfolio (https://craftlogic.live/work) and what is included in our services (https://craftlogic.live/#services).",
+      },
+      {
+        kind: "p",
+        text: "Projects start from $500, fixed per project, not hourly. You see a free homepage concept first, and the exact all-inclusive quote only after you approve the design \u2014 no hidden costs.",
+      },
+      { kind: "h2", text: "Ready to turn urgent searches into booked jobs?" },
+      {
+        kind: "p",
+        text: "Claim your Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live before paying anything. Tell us your town and the pests you treat most, and we will show you what your homepage could look like.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "Do pest control companies need a website if they are on Google Maps?",
+      },
+      {
+        kind: "p",
+        text: "Yes \u2014 the map listing gets you seen, but the website answers price, safety and plan questions that decide the booking. Homeowners who find clear answers book; those who find nothing keep scrolling.",
+      },
+      {
+        kind: "p",
+        text: "What pages should a pest control website have?",
+      },
+      {
+        kind: "p",
+        text: "A homepage, one page per pest you treat, a recurring plan page with prices, a service-area page naming your towns, and a contact page with tap-to-call. That structure matches how homeowners actually search.",
+      },
+      {
+        kind: "p",
+        text: "Should a pest control website show prices?",
+      },
+      {
+        kind: "p",
+        text: "At least a starting price or the factors that set the price. Hidden prices force phone calls many homeowners will not make, while clear pricing builds trust and filters out unsuitable enquiries.",
+      },
+      {
+        kind: "p",
+        text: "How do I get more pest control calls from Google?",
+      },
+      {
+        kind: "p",
+        text: "Complete your Google Business Profile, collect recent reviews, and link it to a fast website with pest-specific pages and named service areas. Ranking is earned over time and never guaranteed, but this is the honest route that works.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
