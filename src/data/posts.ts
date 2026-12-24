@@ -8202,6 +8202,201 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-moving-company-website-gets-quotes",
+    title: "How a Moving Company Website Gets Quote Requests in 2026",
+    description: "See how a moving company website with clear prices, licence proof, real reviews and a fast quote form turns 'movers near me' searches into booked moves.",
+    date: "December 24, 2026",
+    published: "2026-12-24",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "\"Movers near me\" is searched about 301,000 times a month in the US (Google Keyword Planner data, November 2025\u2013October 2026). Almost every one of those searchers has a date, a home full of belongings, and a shortlist of two or three companies.",
+      },
+      {
+        kind: "p",
+        text: "They are not looking for the cheapest truck. They are looking for a company they can trust with everything they own \u2014 and your website is where that trust is won or lost.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-moving-company-website-gets-quotes.jpg",
+        alt: "Moving company website quote form on a smartphone beside a navy and teal moving truck and packed boxes",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "A moving customer is handing strangers their whole home. Your website must prove you are real, licensed and clear on price before it asks for the quote.",
+      },
+      { kind: "h2", text: "Why January is the month to fix your website" },
+      {
+        kind: "p",
+        text: "Moving searches rise and fall with the calendar. US searches for \"movers near me\" peaked at about 368,000 in January, February and October 2026, well above the quieter winter weeks.",
+      },
+      {
+        kind: "p",
+        text: "That means the pages, reviews and quote form you fix now are in place when the January rush arrives. Rankings and reviews take weeks to build, so December is preparation month, not waiting month.",
+      },
+      { kind: "h2", text: "What does a customer check before requesting a moving quote?" },
+      {
+        kind: "p",
+        text: "Before asking for a price, a customer needs six answers: Are you a real, licensed company? Do you move from my town to my new town? What will it roughly cost? How do you protect my furniture? What happens if something breaks? How fast will you reply?",
+      },
+      {
+        kind: "p",
+        text: "If your homepage answers those six in the first screen or two, you have done most of the selling. If it says only \"trusted moving solutions,\" the visitor requests a quote from the next company instead.",
+      },
+      {
+        kind: "p",
+        text: "97% of consumers read reviews for local businesses, and 41% always do (BrightLocal Local Consumer Review Survey 2026). Your reviews get you considered; your website turns that consideration into a quote request.",
+      },
+      {
+        kind: "callout",
+        text: "Reviews get you on the shortlist. Licence proof, clear pricing and a fast quote form get you the move.",
+      },
+      { kind: "h2", text: "Why does every type of move need its own page?" },
+      {
+        kind: "p",
+        text: "People search for their exact move, not \"moving company\" in general. \"Local movers,\" \"long distance movers,\" \"piano movers near me\" and \"office movers\" each get tens of thousands of US searches a month.",
+      },
+      {
+        kind: "p",
+        text: "One page that says \"we move everything\" matches almost none of those searches well. A dedicated page for each service you offer matches the search, the worry, and the quote in one place.",
+      },
+      {
+        kind: "p",
+        text: "Each service page should say, in plain words:",
+      },
+      {
+        kind: "list",
+        items: [
+          "What is included: crew size, truck, blankets, packing, stairs and long carries",
+          "How the price is worked out for this type of move",
+          "What you need from the customer before moving day",
+          "How furniture and fragile items are protected",
+          "A clear next step: a short quote form, or tap to call",
+        ],
+      },
+      { kind: "h2", text: "How much does a move cost \u2014 and should your website say?" },
+      {
+        kind: "p",
+        text: "Cost is the first question every moving customer asks. A page that hides every number behind \"get a quote\" forces a form many people will not fill in for a company they do not trust yet.",
+      },
+      {
+        kind: "p",
+        text: "You do not have to publish an exact price for every home. A clear starting price, an hourly rate for local moves, or the factors that set the price \u2014 distance, home size, packing, access \u2014 is enough to build trust and filter out enquiries that were never going to book.",
+      },
+      { kind: "h2", text: "Broker vs. carrier: can customers tell what you are?" },
+      {
+        kind: "p",
+        text: "Customers are warned to check whether a mover is a broker who sells the job on, or the carrier who actually arrives with the truck. If your website never says which you are, cautious customers assume the worst.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Who arrives \u2014 Vague website: Not stated. Clear, trusted website: Your own crew and marked truck, stated.",
+          "Licence \u2014 Vague website: No number shown. Clear, trusted website: Licence / USDOT number in the footer.",
+          "Price \u2014 Vague website: \"Get a quote\" only. Clear, trusted website: Starting price or price factors.",
+          "Estimate \u2014 Vague website: Phone guess. Clear, trusted website: Written estimate after a survey.",
+          "Damage cover \u2014 Vague website: Not mentioned. Clear, trusted website: Cover options in plain words.",
+          "Booking \u2014 Vague website: Long form, slow reply. Clear, trusted website: Short form, fast written reply.",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "Moving fraud stories make customers careful. The company that shows its licence, address and pricing in writing wins the careful customer.",
+      },
+      { kind: "h2", text: "How does Google Maps send moving jobs to your website?" },
+      {
+        kind: "p",
+        text: "For \"near me\" searches, Google shows a map pack of local businesses first. Your Google Business Profile \u2014 services, service areas, photos of your real trucks, reviews \u2014 decides whether you appear there.",
+      },
+      {
+        kind: "p",
+        text: "But the profile alone does not finish the job. A customer who taps through and finds service pages, a licence number, named towns and recent reviews requests a quote instead of scrolling on.",
+      },
+      {
+        kind: "p",
+        text: "Keep both in sync: same services, same areas, same phone number on your profile and your website. We explain the profile side in how to get more calls from your Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls), and the review side in how online reviews bring you more customers (https://craftlogic.live/blog/how-online-reviews-bring-you-more-customers).",
+      },
+      { kind: "h2", text: "What should a moving company website include in 2026?" },
+      {
+        kind: "p",
+        text: "Work through this checklist in order. Each item answers a real question a customer asks before requesting a quote.",
+      },
+      {
+        kind: "list",
+        items: [
+          "First screen: what you move, where you work, and a \"Get my quote\" button \u2014 visible on a phone without scrolling.",
+          "A page per service: local, long distance, packing, office, piano \u2014 only the moves you actually do.",
+          "Pricing guidance: starting price, hourly rate, or the factors that set the price.",
+          "Trust proof: licence number, insurance, real photos of your trucks and crew, recent reviews with town names.",
+          "Service area by name: towns and routes listed in words, not only a radius map.",
+          "Short quote form: from, to, date, home size, phone \u2014 five fields, not twenty.",
+          "Fast reply promise: say how quickly a written quote arrives, then keep that promise.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Speed matters too: a customer comparing three movers on a phone will not wait for a slow page. See why your website must load in under 2 seconds (https://craftlogic.live/blog/why-your-website-must-load-in-under-2-seconds), and how the same pattern works for other trades in how a cleaning company gets found online (https://craftlogic.live/blog/how-customers-find-cleaning-company-online).",
+      },
+      {
+        kind: "callout",
+        text: "Hand your phone to someone outside the company. If they cannot find price guidance, licence proof and the quote form in two minutes, neither can a customer.",
+      },
+      { kind: "h2", text: "How CRAFTLOGIC builds moving company websites" },
+      {
+        kind: "p",
+        text: "At CRAFTLOGIC we build fast, mobile-first websites for local service companies \u2014 service pages that match real searches, pricing pages that build trust, and quote forms that work at midnight. See examples in our portfolio (https://craftlogic.live/work) and what is included in our services (https://craftlogic.live/#services).",
+      },
+      {
+        kind: "p",
+        text: "Projects start from $500, fixed per project, not hourly. You see a free homepage concept first, and the exact all-inclusive quote only after you approve the design \u2014 no hidden costs.",
+      },
+      { kind: "h2", text: "Ready to turn moving searches into booked moves?" },
+      {
+        kind: "p",
+        text: "Claim your Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live before paying anything. Tell us your town and the moves you want more of, and we will show you what your homepage could look like.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "Do moving companies need a website if they are on Google Maps?",
+      },
+      {
+        kind: "p",
+        text: "Yes \u2014 the map listing gets you seen, but the website answers licence, pricing and damage-cover questions that decide the quote request. Customers who find clear answers enquire; those who find nothing keep scrolling.",
+      },
+      {
+        kind: "p",
+        text: "What pages should a moving company website have?",
+      },
+      {
+        kind: "p",
+        text: "A homepage, one page per service you offer, a pricing guidance page, a service-area page naming your towns and routes, and a short quote form. That structure matches how customers actually search.",
+      },
+      {
+        kind: "p",
+        text: "Should a moving company website show prices?",
+      },
+      {
+        kind: "p",
+        text: "At least a starting price, an hourly rate, or the factors that set the price. Hidden prices force enquiries many customers will not make, while clear pricing builds trust and filters out unsuitable jobs.",
+      },
+      {
+        kind: "p",
+        text: "How do I get more moving quote requests from Google?",
+      },
+      {
+        kind: "p",
+        text: "Complete your Google Business Profile, collect recent reviews, and link it to a fast website with service-specific pages and named areas. Ranking is earned over time and never guaranteed, but this is the honest route that works.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
