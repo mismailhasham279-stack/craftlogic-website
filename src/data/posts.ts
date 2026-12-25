@@ -8397,6 +8397,193 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-locksmith-website-gets-calls",
+    title: "How a Locksmith Website Gets More Calls in 2026",
+    description: "A locksmith website with clear call-out prices, licence proof, real reviews and tap-to-call turns urgent 'locksmith near me' searches into booked jobs.",
+    date: "December 25, 2026",
+    published: "2026-12-25",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "\"Locksmith near me\" is searched about 301,000 times a month in the US (Semrush US data, December 2026). Most of those searchers are standing outside a locked door, in a car park, or at a new home that needs its locks changed today.",
+      },
+      {
+        kind: "p",
+        text: "They will call one of the first businesses they trust. A locksmith website that proves you are real, local and clear on price wins that call \u2014 a vague one loses it in seconds.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-locksmith-website-gets-calls.jpg",
+        alt: "Locksmith website design with brass lock, cut keys and a phone showing five stars and a call button",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "A locked-out customer is not comparing design. They are checking: are you real, are you near, what will it cost, and can I call you in one tap?",
+      },
+      { kind: "h2", text: "Why trust is the whole job for a locksmith website" },
+      {
+        kind: "p",
+        text: "Locksmithing has a trust problem other trades do not. Fake listings and bait prices are common enough that consumer agencies warn customers to ask for the full price upfront, including service and travel costs.",
+      },
+      {
+        kind: "p",
+        text: "That warning is your opportunity. When your website answers the scam checks before the customer even asks, you look like the safe choice next to every listing that hides its price and address.",
+      },
+      { kind: "h2", text: "What should a locksmith website show first?" },
+      {
+        kind: "p",
+        text: "Put five things where a phone visitor sees them without scrolling: a tap-to-call number, your service area, your call-out price or price range, your licence or registration where your state issues one, and your Google rating with review count.",
+      },
+      {
+        kind: "p",
+        text: "A November 2026 check of 20 top-ranked US locksmith websites found only 3 showed any price and only 4 showed a licence number \u2014 none showed all five trust items together. That gap is the easiest win in this trade.",
+      },
+      {
+        kind: "p",
+        text: "97% of consumers read reviews for local businesses, and 47% will not use one with fewer than 20 reviews (BrightLocal Local Consumer Review Survey 2026). If your reviews are strong, show the number on the homepage instead of hoping visitors find it.",
+      },
+      {
+        kind: "callout",
+        text: "Your Google reviews already did the hard work. Put the stars and the count beside your call button, where the decision happens.",
+      },
+      { kind: "h2", text: "How much does a locksmith call-out cost?" },
+      {
+        kind: "p",
+        text: "This is the question customers fear asking, because they have heard stories of a low phone quote becoming a large bill at the door. Answer it on the website, in plain numbers.",
+      },
+      {
+        kind: "p",
+        text: "Show your call-out or service fee, what a standard lockout opening usually costs, and what makes the price change \u2014 night hours, a high-security lock, or a car key that needs programming. A clear range beats \"call for pricing\" every time.",
+      },
+      { kind: "h2", text: "Price guidance that builds trust" },
+      {
+        kind: "list",
+        items: [
+          "Emergency lockout: service fee + typical total range, day and night.",
+          "Lock change or rekey: price per lock, and whether new hardware is included.",
+          "Car keys: range by key type, and what information you need from the customer.",
+          "What is included: travel within your area, and any extra charge beyond it.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "You are not locking yourself into one price. You are proving the final bill will not be a surprise, which is exactly what a nervous customer needs to hear.",
+      },
+      { kind: "h2", text: "Which service pages does a locksmith website need?" },
+      {
+        kind: "p",
+        text: "One page that lists everything ranks for almost nothing. Give each service people actually search for its own page: emergency lockout, lock change and rekeying, car key replacement, smart lock installation, and commercial locks for shops and offices.",
+      },
+      {
+        kind: "p",
+        text: "Each page should say what the job involves, roughly how long it takes, the price guidance, and the towns you cover. That is the same structure we use on our services (https://craftlogic.live/#services) work for local trades, and you can see finished examples in our portfolio (https://craftlogic.live/work).",
+      },
+      { kind: "h2", text: "Town pages, done honestly" },
+      {
+        kind: "p",
+        text: "If you genuinely cover several towns, a page for each main town helps Google match you to \"locksmith near me\" searches there. Keep each page real \u2014 response times, areas and reviews from that town \u2014 never the same text with only the town name swapped.",
+      },
+      {
+        kind: "callout",
+        text: "One honest page per service and per main town beats thirty copied pages. Google and customers both spot copies.",
+      },
+      { kind: "h2", text: "How do reviews win the emergency call?" },
+      {
+        kind: "p",
+        text: "74% of consumers only consider reviews from the last three months, and 68% will only use a business rated four stars or higher (BrightLocal 2026). For an emergency trade, fresh reviews are proof you still show up fast.",
+      },
+      {
+        kind: "p",
+        text: "Ask for the review the same day, while the relief is fresh: a short text with your Google review link after the job. Reply to every review, including the hard ones \u2014 calm replies are read by the next locked-out customer.",
+      },
+      {
+        kind: "p",
+        text: "Our guide on how online reviews bring more customers (https://craftlogic.live/blog/how-online-reviews-bring-you-more-customers) shows the asking routine in detail. The same habit also strengthens your Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls), where most emergency searches start.",
+      },
+      { kind: "h2", text: "Generic listing vs. a locksmith website that gets calls" },
+      {
+        kind: "list",
+        items: [
+          "Price: a generic listing says \"call for pricing\"; a website built to win the call shows the call-out fee and typical ranges.",
+          "Proof you are real: no address and no licence, versus service area, licence, and real van and workshop photos.",
+          "Reviews: hidden on Google, versus stars and count beside the call button.",
+          "Calling: number buried in text, versus a one-tap call button on every phone screen.",
+          "Services: one long list, versus a page for each service and main town.",
+          "Speed: slow, cluttered pages, versus fast pages that open on a weak signal.",
+        ],
+      },
+      { kind: "h2", text: "Your 7-step locksmith website checklist" },
+      {
+        kind: "list",
+        items: [
+          "1. Tap-to-call button fixed on phone screens, with your real local number.",
+          "2. Call-out price guidance on the homepage and every service page.",
+          "3. Licence or registration shown where your state issues one.",
+          "4. Google stars and review count beside the call button.",
+          "5. One page per service \u2014 lockout, rekey, car keys, smart locks, commercial.",
+          "6. Honest town pages for the areas you truly cover, with real detail.",
+          "7. Same-day review texts after every job, and a reply to every review.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Speed matters more for you than most trades: a locked-out visitor on a weak signal will not wait. Our guide on why your website must load in under 2 seconds (https://craftlogic.live/blog/why-your-website-must-load-in-under-2-seconds) covers the fixes.",
+      },
+      {
+        kind: "callout",
+        text: "Fix the five trust items first \u2014 call button, price, licence, reviews, service area. Everything else on the site supports those five.",
+      },
+      { kind: "h2", text: "See your new homepage before you pay anything" },
+      {
+        kind: "p",
+        text: "If your current website hides your price, your reviews or your phone number, you are losing emergency calls you already earned. CRAFTLOGIC builds fast, trust-first websites for local service businesses, starting from $500 per project.",
+      },
+      {
+        kind: "p",
+        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live. You see the design first, approve it, and only then decide \u2014 no payment before you have seen exactly what you are buying.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How do I get more locksmith calls from Google?",
+      },
+      {
+        kind: "p",
+        text: "Complete your Google Business Profile, keep fresh reviews coming, and make your website prove price, licence and service area in the first screen. Most emergency customers call one of the first three trusted results they see.",
+      },
+      {
+        kind: "p",
+        text: "Should a locksmith website show prices?",
+      },
+      {
+        kind: "p",
+        text: "Yes \u2014 show your call-out fee and typical ranges, plus what changes the price. Clear pricing answers the biggest fear in this trade and separates you from bait-price listings.",
+      },
+      {
+        kind: "p",
+        text: "What pages does a locksmith website need?",
+      },
+      {
+        kind: "p",
+        text: "A homepage with the five trust items, one page per service (lockout, rekey, car keys, smart locks, commercial), honest town pages, and a contact page with tap-to-call. Each page should carry price guidance and reviews.",
+      },
+      {
+        kind: "p",
+        text: "How many reviews does a locksmith need?",
+      },
+      {
+        kind: "p",
+        text: "At least 20 to clear the bar most consumers set, and fresh ones every month, because 74% only consider reviews from the last three months. Ask the same day, by text, after every job.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
