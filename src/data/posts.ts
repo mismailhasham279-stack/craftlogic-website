@@ -8584,6 +8584,205 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-physiotherapy-website-gets-bookings",
+    title: "How a Physiotherapy Website Gets Bookings in 2026",
+    description: "A physiotherapy website with clear first-visit prices, insurance answers and online booking turns 'physio near me' searches into booked patients.",
+    date: "December 26, 2026",
+    published: "2026-12-26",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "\"Physical therapy near me\" is searched about 368,000 times a month in the US (Google Ads data pulled December 2026). Most of those searchers are in pain right now \u2014 a sore back, a knee that will not bend, a shoulder that stopped them sleeping.",
+      },
+      {
+        kind: "p",
+        text: "They are not browsing. They are choosing one clinic, usually tonight, from the few that answer their questions fastest. A physiotherapy website that shows price, insurance, availability and proof wins that booking.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-physiotherapy-website-gets-bookings.jpg",
+        alt: "Physiotherapy website booking on a smartphone in a navy and teal treatment room with table, bands and five stars",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "A patient in pain checks four things: can you treat my problem, what does the first visit cost, do you take my insurance, and can I book without calling?",
+      },
+      { kind: "h2", text: "Why direct booking changed everything for physio clinics" },
+      {
+        kind: "p",
+        text: "Patients no longer need a doctor's note to start. The American Physical Therapy Association reports that all 50 states now allow some form of direct access to a physical therapist \u2014 yet only 41% of adults know it (APTA, 2025).",
+      },
+      {
+        kind: "p",
+        text: "That gap is your opportunity. The clinic whose website says \"book direct, no referral needed\" in plain words gets the patient who would otherwise wait weeks, or give up and search again.",
+      },
+      { kind: "h2", text: "What should a physiotherapy website show first?" },
+      {
+        kind: "p",
+        text: "Put five things where a phone visitor sees them without scrolling: a Book Online button, your first-visit price or price guidance, the insurance plans you accept, your Google rating with review count, and your location with opening hours.",
+      },
+      {
+        kind: "p",
+        text: "97% of consumers read reviews for local businesses, and 47% will not use one with fewer than 20 reviews (BrightLocal Local Consumer Review Survey 2026). If your reviews are strong, show the stars beside the booking button \u2014 not buried at the bottom of the page.",
+      },
+      {
+        kind: "p",
+        text: "74% only consider reviews from the last three months (BrightLocal 2026). For a clinic, fresh reviews are proof that real patients are still getting better with you this month, not three years ago.",
+      },
+      {
+        kind: "callout",
+        text: "Your Google reviews already did the hard work. Put the stars and the count beside your booking button, where the decision happens.",
+      },
+      { kind: "h2", text: "How much does a first physiotherapy visit cost?" },
+      {
+        kind: "p",
+        text: "This is the question patients fear asking, so most clinic websites hide it \u2014 and lose the booking to the clinic that answers it. Show your initial assessment price, your follow-up price, and how long each session lasts.",
+      },
+      {
+        kind: "p",
+        text: "Then answer the insurance question in the same place: which plans you bill directly, whether you are in-network or out-of-network, and what a self-pay patient should expect. Plain numbers build more trust than \"contact us for pricing\" ever will.",
+      },
+      { kind: "h2", text: "Price guidance that builds trust" },
+      {
+        kind: "list",
+        items: [
+          "Initial assessment: price, session length, and what it includes.",
+          "Follow-up sessions: price per session, and any package pricing.",
+          "Insurance: plans accepted, direct billing, and what the patient pays.",
+          "No referral needed: say it clearly, with any state limits explained simply.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "You are not promising a cure or a fixed number of sessions. You are proving the first step is clear and affordable, which is exactly what a patient in pain needs to hear.",
+      },
+      { kind: "h2", text: "Which condition pages does a physio website need?" },
+      {
+        kind: "p",
+        text: "Patients search for their problem, not your profession. \"Physical therapy for back pain\" alone gets about 40,500 US searches a month, and pelvic floor therapy searches run to 27,100 a month (Google Ads data, December 2026).",
+      },
+      {
+        kind: "p",
+        text: "Give each condition you treat most its own page: back pain, neck pain, knee rehab after surgery, sports injuries, pelvic health, and shoulder pain. Each page should explain what a first visit looks like, how treatment usually progresses, and how to book.",
+      },
+      {
+        kind: "p",
+        text: "That is the same structure we use in our services (https://craftlogic.live/#services) work for clinics, and you can see finished examples in our portfolio (https://craftlogic.live/work). One honest page per condition also helps Google match you to the exact search, instead of one general page ranking for nothing.",
+      },
+      {
+        kind: "callout",
+        text: "One honest page per condition you treat beats one long services list. Patients search for their pain, not your job title.",
+      },
+      { kind: "h2", text: "Therapist bios that patients actually trust" },
+      {
+        kind: "p",
+        text: "Show each therapist's photo, qualifications, registration or licence, and the conditions they treat most. A patient choosing who will handle their injured knee wants to see a real, qualified person before they book.",
+      },
+      {
+        kind: "p",
+        text: "Keep the language simple and honest. Never promise outcomes you cannot guarantee \u2014 explain your approach, your experience, and what the first session will cover.",
+      },
+      { kind: "h2", text: "How does online booking fill your calendar?" },
+      {
+        kind: "p",
+        text: "If a patient must phone during office hours to book, you lose the person searching at 9pm with a sore back. Online booking with live availability, instant confirmation and automatic reminders turns that evening search into a filled slot.",
+      },
+      {
+        kind: "p",
+        text: "Our guide on how a booking system saves hours every week (https://craftlogic.live/blog/how-a-booking-system-saves-hours-every-week) shows the setup in detail. The same system cuts no-shows, because reminders reach patients before they forget.",
+      },
+      {
+        kind: "p",
+        text: "Ask for the review at discharge, when the result is fresh: a short text or email with your Google review link. Reply to every review in general words, never confirming anyone was a patient \u2014 privacy comes first in healthcare.",
+      },
+      {
+        kind: "p",
+        text: "Our guide on how online reviews bring more customers (https://craftlogic.live/blog/how-online-reviews-bring-you-more-customers) covers the asking routine, and a complete Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls) is where most \"physio near me\" searches start.",
+      },
+      { kind: "h2", text: "Generic clinic site vs. a website that gets bookings" },
+      {
+        kind: "list",
+        items: [
+          "First-visit price: a generic site says \"contact us for pricing\"; a website built to win the booking shows assessment and follow-up prices.",
+          "Referral: not mentioned, versus \"book direct, no referral needed\" up front.",
+          "Insurance: vague or missing, versus plans listed with direct billing explained.",
+          "Conditions: one long services list, versus a page for each condition treated.",
+          "Booking: phone number only, versus online booking with live availability.",
+          "Reviews: hidden on Google, versus stars and count beside the booking button.",
+        ],
+      },
+      { kind: "h2", text: "Your 7-step physiotherapy website checklist" },
+      {
+        kind: "list",
+        items: [
+          "1. Book Online button fixed on phone screens, with live availability.",
+          "2. First-visit price guidance on the homepage and every condition page.",
+          "3. Insurance plans listed, with direct billing explained in plain words.",
+          "4. \"No referral needed\" stated clearly, with any limits explained simply.",
+          "5. One page per condition \u2014 back, knee, shoulder, sports, pelvic health.",
+          "6. Therapist bios with photo, qualifications and registration shown.",
+          "7. Review request at discharge, and a general reply to every review.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Speed matters too: a patient on a phone with a painful back will not wait for slow pages. Our guide on why your website must load in under 2 seconds (https://craftlogic.live/blog/why-your-website-must-load-in-under-2-seconds) covers the fixes.",
+      },
+      {
+        kind: "callout",
+        text: "Fix the five booking items first \u2014 booking button, price, insurance, referral answer, reviews. Everything else on the site supports those five.",
+      },
+      { kind: "h2", text: "See your new homepage before you pay anything" },
+      {
+        kind: "p",
+        text: "If your current website hides your prices, your insurance list or your booking button, you are losing patients who already found you. CRAFTLOGIC builds fast, trust-first websites for clinics and local service businesses, starting from $500 per project.",
+      },
+      {
+        kind: "p",
+        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live. You see the design first, approve it, and only then decide \u2014 no payment before you have seen exactly what you are buying.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How do I get more physiotherapy patients from Google?",
+      },
+      {
+        kind: "p",
+        text: "Complete your Google Business Profile, keep fresh reviews coming, and make your website answer price, insurance and referral questions in the first screen. Most patients book one of the first few trusted clinics they see.",
+      },
+      {
+        kind: "p",
+        text: "Do patients need a referral for physiotherapy?",
+      },
+      {
+        kind: "p",
+        text: "In the US, all 50 states allow some form of direct access, though some states limit visits or time before a referral is needed. Say clearly on your website whether patients can book direct with you.",
+      },
+      {
+        kind: "p",
+        text: "Should a physiotherapy website show prices?",
+      },
+      {
+        kind: "p",
+        text: "Yes \u2014 show your initial assessment and follow-up prices, session lengths, and which insurance plans you accept. Clear pricing answers the biggest fear patients have and separates you from clinics that hide it.",
+      },
+      {
+        kind: "p",
+        text: "What pages does a physiotherapy website need?",
+      },
+      {
+        kind: "p",
+        text: "A homepage with booking, price and reviews, one page per condition you treat, therapist bios with qualifications, an insurance and pricing page, and a contact page with online booking. Each page should carry a clear booking button.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
