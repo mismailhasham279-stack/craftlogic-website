@@ -102,7 +102,7 @@ export function Work() {
         <div className="flex flex-col justify-between gap-3 sm:gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <span className="font-mono text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0AAA8C]">
-              SELECTED WORK • 06 LIVE PROJECTS
+              SELECTED WORK • 08 LIVE PROJECTS
             </span>
             <h2 className="font-display mt-2 sm:mt-3 text-2xl font-extrabold tracking-[-0.03em] text-[#0A0A0A] sm:text-4xl lg:text-[44px] lg:leading-[1.12]">
               Recent websites &amp; platforms launched for our clients.
