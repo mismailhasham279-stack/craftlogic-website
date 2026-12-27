@@ -1,6 +1,6 @@
 import React from "react";
 import { useReducedMotion, motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, QrCode } from "lucide-react";
 import { LaptopShowcase } from "./LaptopShowcase";
 
 interface HeroProps {
@@ -76,6 +76,15 @@ export function Hero({ onOpenInquiry }: HeroProps) {
               <span>Explore Work</span>
             </a>
           </div>
+
+          <a
+            href="/work/qr-ordering-system"
+            className="mt-3 sm:mt-4 inline-flex min-h-[42px] sm:min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#0AAA8C] px-6 py-2.5 sm:px-7 sm:py-3 text-xs sm:text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-[#0A0A0A] active:scale-[0.98]"
+          >
+            <QrCode className="h-4 w-4" aria-hidden="true" />
+            <span>QR Ordering System</span>
+            <ArrowRight className="h-3.5 w-3.5 sm:h-4 sm:w-4 stroke-[2.25]" aria-hidden="true" />
+          </a>
         </div>
       </motion.div>
 
