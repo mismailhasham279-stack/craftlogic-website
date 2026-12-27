@@ -8783,6 +8783,220 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-daycare-website-gets-enrollments",
+    title: "How a Daycare Website Gets Enrollments in 2026",
+    description: "Parents search 'daycare near me' 450,000 times a month. Ages, hours, tuition guidance and tour booking on your daycare website turn searches into tours.",
+    date: "December 27, 2026",
+    published: "2026-12-27",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "\"Daycare near me\" is searched about 450,000 times a month in the US, and it peaks near 550,000 in January (Google Keyword Planner data, read October 2026). \"Preschool near me\" peaks in January too, at about 201,000 searches.",
+      },
+      {
+        kind: "p",
+        text: "That means the next few weeks are enrollment season. Parents are choosing now, late at night, on their phones. A daycare website that answers their questions first gets the tour booking.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-daycare-website-gets-enrollments.jpg",
+        alt: "Daycare website design with a bright navy and teal classroom, small tables, toy blocks and a phone showing tour booking and five stars",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "A parent checks five things: ages you accept, hours, tuition guidance, safety and licence proof, and how to book a tour.",
+      },
+      { kind: "h2", text: "Why January decides your whole year" },
+      {
+        kind: "p",
+        text: "Parents plan around work changes, new babies and fall enrollment. January and August are the two big search windows, so a website that is ready before January catches families while they are still comparing.",
+      },
+      {
+        kind: "p",
+        text: "Infant care is steadier, because parental leave ends in every month. \"Infant daycare near me\" runs at about 18,100 searches a month, so your infant room page should work all year, not only in enrollment season.",
+      },
+      { kind: "h2", text: "What should a daycare website show first?" },
+      {
+        kind: "p",
+        text: "Put five things where a phone visitor sees them without scrolling: a Book a Tour button, the ages you accept, your opening hours, your Google rating with review count, and your location.",
+      },
+      {
+        kind: "p",
+        text: "97% of consumers read reviews for local businesses, and 47% will not use one with fewer than 20 reviews (BrightLocal Local Consumer Review Survey 2026). For childcare, reviews are not decoration \u2014 they are the trust check before a parent trusts you with their child.",
+      },
+      {
+        kind: "p",
+        text: "74% only consider reviews from the last three months (BrightLocal 2026). Fresh parent reviews prove your classrooms are loved now, not three years ago.",
+      },
+      {
+        kind: "callout",
+        text: "Put your stars and review count beside the Book a Tour button, where the parent's decision actually happens.",
+      },
+      { kind: "h2", text: "How much does daycare cost per month?" },
+      {
+        kind: "p",
+        text: "\"Daycare cost\" and \"affordable daycare near me\" are searched thousands of times a month, yet most daycare websites hide tuition completely. Parents then assume the worst, or choose the center that gave a clear range.",
+      },
+      {
+        kind: "p",
+        text: "You do not need one exact price for every family. Show tuition guidance by age group, what is included (meals, diapers, extended hours), and any registration or waitlist fee. Honest ranges build more trust than \"call for pricing\" ever will.",
+      },
+      { kind: "h2", text: "Tuition guidance that builds trust" },
+      {
+        kind: "list",
+        items: [
+          "By age group: infant, toddler, preschool and after-school ranges.",
+          "What is included: meals, snacks, supplies and extended hours.",
+          "Extra fees: registration, waitlist and late pickup, stated plainly.",
+          "Help available: subsidies or employer benefits you accept, if any.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "A parent who understands the price books a tour. A parent who cannot find it keeps searching.",
+      },
+      { kind: "h2", text: "Which age-group pages does a daycare website need?" },
+      {
+        kind: "p",
+        text: "Parents do not search for \"childcare\" in general. They search for their child's exact age, so give each room its own page, written the way parents search.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Infant daycare: from what age, ratios, feeding and sleep routines.",
+          "Toddler program: daily routine, meals, outdoor play and potty training support.",
+          "Preschool / pre-K: learning goals, school readiness and class size.",
+          "After-school care: pickup schools, homework help and closing time.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Each page should end with the same clear step: book a tour, or join the waitlist for that age group. One page per age also helps Google match you to the exact search.",
+      },
+      {
+        kind: "callout",
+        text: "One page per age group \u2014 infant, toddler, preschool, after-school \u2014 each with its own tour or waitlist button.",
+      },
+      { kind: "h2", text: "How do parents know your daycare is safe?" },
+      {
+        kind: "p",
+        text: "Safety is the real question behind every search. Show your licence number, staff background checks, teacher-to-child ratios, secure entry, and how you update parents during the day.",
+      },
+      {
+        kind: "p",
+        text: "Real photos of your real classrooms matter more than stock photos. A clean, bright room, a safe outdoor area and a tidy kitchen tell a parent more than any slogan.",
+      },
+      { kind: "h2", text: "Proof parents look for" },
+      {
+        kind: "list",
+        items: [
+          "Licence and ratios for each age group, in plain words.",
+          "Teacher profiles with qualifications and years at your center.",
+          "Daily updates \u2014 photos, meals and nap reports through your parent app.",
+          "Recent parent reviews, answered by you, not ignored.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Our guide on how online reviews bring you more customers (https://craftlogic.live/blog/how-online-reviews-bring-you-more-customers) shows how to ask for reviews without sounding pushy. For a daycare, asking at pickup after a happy first month works best.",
+      },
+      { kind: "h2", text: "Daycare website vs. Google profile only: which fills seats?" },
+      {
+        kind: "list",
+        items: [
+          "Ages and rooms: Google profile only \u2014 one short description; a daycare website \u2014 has a page for each age group.",
+          "Tuition guidance: Google profile only \u2014 not shown; a daycare website \u2014 clear ranges by age.",
+          "Tour booking: Google profile only \u2014 phone call only; a daycare website \u2014 book a tour online, any time.",
+          "Safety proof: Google profile only \u2014 a few photos; a daycare website \u2014 licence, ratios, teachers, routines.",
+          "Waitlist: Google profile only \u2014 no system; a daycare website \u2014 join by age group, get called first.",
+          "January searches: Google profile only \u2014 one listing among many; a daycare website \u2014 pages Google can rank per age.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Your Google profile still matters \u2014 it wins the map result. Our post on getting more calls from your Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls) covers that side. But the profile sends parents to your website to decide, and that is where tours are won or lost.",
+      },
+      { kind: "h2", text: "How fast should a daycare website load on a phone?" },
+      {
+        kind: "p",
+        text: "Most parents search on a phone, often with a baby in one arm. If your site takes more than a few seconds, or the tour button is hard to tap, they move to the next center.",
+      },
+      {
+        kind: "p",
+        text: "Keep pages light, photos compressed and buttons big. Our guide on why your website must load in under 2 seconds (https://craftlogic.live/blog/why-your-website-must-load-in-under-2-seconds) explains the revenue side of speed in plain words.",
+      },
+      {
+        kind: "callout",
+        text: "Test your own site on your phone tonight. If you cannot book a tour in under a minute, parents cannot either.",
+      },
+      { kind: "h2", text: "7-step checklist before January enrollment season" },
+      {
+        kind: "list",
+        items: [
+          "1. Book a Tour button visible on the first phone screen, on every page.",
+          "2. Ages and hours stated clearly, including earliest drop-off and latest pickup.",
+          "3. Tuition guidance by age group, with what is included.",
+          "4. One page per age group \u2014 infant, toddler, preschool, after-school.",
+          "5. Licence, ratios and teacher profiles shown as safety proof.",
+          "6. Fresh parent reviews \u2014 aim for 20 or more, with recent ones on top.",
+          "7. Waitlist form by age group, so full rooms still collect future families.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "You can see how we build sites like this in our portfolio (https://craftlogic.live/work), and what a complete build includes on our services page (https://craftlogic.live/#services). A custom booking and waitlist flow is exactly the kind of system we engineer for local businesses.",
+      },
+      { kind: "h2", text: "Claim your Free Homepage Preview" },
+      {
+        kind: "p",
+        text: "January searches are coming whether your website is ready or not. See what your daycare homepage could look like before you pay anything.",
+      },
+      {
+        kind: "p",
+        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live. Projects start from $500, with the design approved by you before the full build begins.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How do parents find a daycare near them?",
+      },
+      {
+        kind: "p",
+        text: "Most start with a Google search like \"daycare near me,\" then check reviews, ages, hours and tuition on the website. Centers that answer those questions clearly and offer online tour booking get contacted first.",
+      },
+      {
+        kind: "p",
+        text: "Should a daycare website show tuition prices?",
+      },
+      {
+        kind: "p",
+        text: "Yes \u2014 at least a clear range by age group, with what is included. Parents who cannot find any price guidance usually move on to a center that shows it.",
+      },
+      {
+        kind: "p",
+        text: "What is the best time to update a daycare website?",
+      },
+      {
+        kind: "p",
+        text: "Before January and August, the two peak search windows for daycare and preschool. Updating ages, tuition, photos and tour booking in December puts you in front of January families.",
+      },
+      {
+        kind: "p",
+        text: "Do daycares need online tour booking?",
+      },
+      {
+        kind: "p",
+        text: "It helps a lot, because parents search late at night when your office is closed. A simple tour form or calendar captures that family instead of losing them to the next center.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
