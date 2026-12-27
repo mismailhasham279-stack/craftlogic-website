@@ -16,6 +16,9 @@ import { Route as ServicesIndexRouteImport } from './routes/services.index'
 import { Route as ServicesSlugRouteImport } from './routes/services.$slug'
 import { Route as WorkIndexRouteImport } from './routes/work.index'
 import { Route as WorkSlugRouteImport } from './routes/work.$slug'
+import { Route as WorkCafeQrOrderingSystemRouteImport } from './routes/work.cafe-qr-ordering-system'
+import { Route as WorkQrOrderingSystemRouteImport } from './routes/work.qr-ordering-system'
+import { Route as WorkRestaurantQrOrderingSystemRouteImport } from './routes/work.restaurant-qr-ordering-system'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -52,12 +55,32 @@ const WorkSlugRoute = WorkSlugRouteImport.update({
   path: '/work/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WorkCafeQrOrderingSystemRoute =
+  WorkCafeQrOrderingSystemRouteImport.update({
+    id: '/work/cafe-qr-ordering-system',
+    path: '/work/cafe-qr-ordering-system',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const WorkQrOrderingSystemRoute = WorkQrOrderingSystemRouteImport.update({
+  id: '/work/qr-ordering-system',
+  path: '/work/qr-ordering-system',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorkRestaurantQrOrderingSystemRoute =
+  WorkRestaurantQrOrderingSystemRouteImport.update({
+    id: '/work/restaurant-qr-ordering-system',
+    path: '/work/restaurant-qr-ordering-system',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/work/$slug': typeof WorkSlugRoute
+  '/work/cafe-qr-ordering-system': typeof WorkCafeQrOrderingSystemRoute
+  '/work/qr-ordering-system': typeof WorkQrOrderingSystemRoute
+  '/work/restaurant-qr-ordering-system': typeof WorkRestaurantQrOrderingSystemRoute
   '/blog/': typeof BlogIndexRoute
   '/services/': typeof ServicesIndexRoute
   '/work/': typeof WorkIndexRoute
@@ -67,6 +90,9 @@ export interface FileRoutesByTo {
   '/blog/$slug': typeof BlogSlugRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/work/$slug': typeof WorkSlugRoute
+  '/work/cafe-qr-ordering-system': typeof WorkCafeQrOrderingSystemRoute
+  '/work/qr-ordering-system': typeof WorkQrOrderingSystemRoute
+  '/work/restaurant-qr-ordering-system': typeof WorkRestaurantQrOrderingSystemRoute
   '/blog': typeof BlogIndexRoute
   '/services': typeof ServicesIndexRoute
   '/work': typeof WorkIndexRoute
@@ -77,6 +103,9 @@ export interface FileRoutesById {
   '/blog/$slug': typeof BlogSlugRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/work/$slug': typeof WorkSlugRoute
+  '/work/cafe-qr-ordering-system': typeof WorkCafeQrOrderingSystemRoute
+  '/work/qr-ordering-system': typeof WorkQrOrderingSystemRoute
+  '/work/restaurant-qr-ordering-system': typeof WorkRestaurantQrOrderingSystemRoute
   '/blog/': typeof BlogIndexRoute
   '/services/': typeof ServicesIndexRoute
   '/work/': typeof WorkIndexRoute
@@ -88,6 +117,9 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/services/$slug'
     | '/work/$slug'
+    | '/work/cafe-qr-ordering-system'
+    | '/work/qr-ordering-system'
+    | '/work/restaurant-qr-ordering-system'
     | '/blog/'
     | '/services/'
     | '/work/'
@@ -97,6 +129,9 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/services/$slug'
     | '/work/$slug'
+    | '/work/cafe-qr-ordering-system'
+    | '/work/qr-ordering-system'
+    | '/work/restaurant-qr-ordering-system'
     | '/blog'
     | '/services'
     | '/work'
@@ -106,6 +141,9 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/services/$slug'
     | '/work/$slug'
+    | '/work/cafe-qr-ordering-system'
+    | '/work/qr-ordering-system'
+    | '/work/restaurant-qr-ordering-system'
     | '/blog/'
     | '/services/'
     | '/work/'
@@ -116,6 +154,9 @@ export interface RootRouteChildren {
   BlogSlugRoute: typeof BlogSlugRoute
   ServicesSlugRoute: typeof ServicesSlugRoute
   WorkSlugRoute: typeof WorkSlugRoute
+  WorkCafeQrOrderingSystemRoute: typeof WorkCafeQrOrderingSystemRoute
+  WorkQrOrderingSystemRoute: typeof WorkQrOrderingSystemRoute
+  WorkRestaurantQrOrderingSystemRoute: typeof WorkRestaurantQrOrderingSystemRoute
   BlogIndexRoute: typeof BlogIndexRoute
   ServicesIndexRoute: typeof ServicesIndexRoute
   WorkIndexRoute: typeof WorkIndexRoute
@@ -172,6 +213,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WorkSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/work/cafe-qr-ordering-system': {
+      id: '/work/cafe-qr-ordering-system'
+      path: '/work/cafe-qr-ordering-system'
+      fullPath: '/work/cafe-qr-ordering-system'
+      preLoaderRoute: typeof WorkCafeQrOrderingSystemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/work/qr-ordering-system': {
+      id: '/work/qr-ordering-system'
+      path: '/work/qr-ordering-system'
+      fullPath: '/work/qr-ordering-system'
+      preLoaderRoute: typeof WorkQrOrderingSystemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/work/restaurant-qr-ordering-system': {
+      id: '/work/restaurant-qr-ordering-system'
+      path: '/work/restaurant-qr-ordering-system'
+      fullPath: '/work/restaurant-qr-ordering-system'
+      preLoaderRoute: typeof WorkRestaurantQrOrderingSystemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -180,6 +242,9 @@ const rootRouteChildren: RootRouteChildren = {
   BlogSlugRoute: BlogSlugRoute,
   ServicesSlugRoute: ServicesSlugRoute,
   WorkSlugRoute: WorkSlugRoute,
+  WorkCafeQrOrderingSystemRoute: WorkCafeQrOrderingSystemRoute,
+  WorkQrOrderingSystemRoute: WorkQrOrderingSystemRoute,
+  WorkRestaurantQrOrderingSystemRoute: WorkRestaurantQrOrderingSystemRoute,
   BlogIndexRoute: BlogIndexRoute,
   ServicesIndexRoute: ServicesIndexRoute,
   WorkIndexRoute: WorkIndexRoute,
