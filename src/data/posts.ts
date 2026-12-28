@@ -8997,6 +8997,210 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-optometrist-website-gets-eye-exams",
+    title: "How an Optometrist Website Gets Eye Exams in 2026",
+    description: "Eye exam near me peaks at 450,000 US searches in January. Insurance, exam pricing and online booking on your optometrist website turn searches into exams.",
+    date: "December 28, 2026",
+    published: "2026-12-28",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "\"Eye doctor near me\" is searched about 450,000 times a month in the US, \"optometrist near me\" about 301,000 times, and \"eye exam near me\" about 201,000 times (Google Ads Keyword Planner data, pulled December 2026).",
+      },
+      {
+        kind: "p",
+        text: "\"Eye exam near me\" also peaks in January, at about 450,000 searches, when new vision benefits start and people finally book the exam they postponed. An optometrist website that answers insurance, price and booking questions first gets that exam.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-optometrist-website-gets-eye-exams.jpg",
+        alt: "Optometrist website design with a bright navy and teal eye exam room, phoropter, eyeglass frames and a phone showing exam booking and five stars",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "A patient checks five things: insurance you accept, exam price without insurance, online booking, reviews, and how soon they can be seen.",
+      },
+      { kind: "h2", text: "Why January decides your exam book" },
+      {
+        kind: "p",
+        text: "January is benefit-renewal season. Patients who waited in December search again with fresh coverage, and parents book children's exams before school routines fill up.",
+      },
+      {
+        kind: "p",
+        text: "The same searches stay strong all year, because prescriptions expire and glasses break in every month. A website ready before January catches the peak, then keeps working through back-to-school and year-end benefit deadlines.",
+      },
+      { kind: "h2", text: "What should an optometrist website show first?" },
+      {
+        kind: "p",
+        text: "Put five things where a phone visitor sees them without scrolling: a Book an Eye Exam button, insurance plans you accept, your location, opening hours, and your Google rating with review count.",
+      },
+      {
+        kind: "p",
+        text: "97% of consumers read reviews for local businesses, and 47% will not use one with fewer than 20 reviews (BrightLocal Local Consumer Review Survey 2026). For eye care, reviews answer the real fear: will this doctor be careful, honest and on time?",
+      },
+      {
+        kind: "p",
+        text: "74% only consider reviews from the last three months (BrightLocal 2026). Fresh reviews prove your practice is trusted now, not three years ago.",
+      },
+      {
+        kind: "callout",
+        text: "Put your stars and review count beside the Book an Eye Exam button, where the patient's decision actually happens.",
+      },
+      { kind: "h2", text: "How much does an eye exam cost without insurance?" },
+      {
+        kind: "p",
+        text: "\"Eye exam cost without insurance\" is searched about 6,600 times a month in the US (Google Ads data, December 2026), and \"cheap eye exam near me\" about 14,800 times. Most practice websites hide the price completely, so patients assume the worst and choose a chain that shows a number.",
+      },
+      {
+        kind: "p",
+        text: "Show a clear self-pay exam price, what it includes, and what costs extra, like contact lens fitting or retinal imaging. Honest pricing builds more trust than \"call for pricing\" ever will.",
+      },
+      { kind: "h2", text: "Exam pricing that builds trust" },
+      {
+        kind: "list",
+        items: [
+          "Comprehensive exam: your self-pay price, stated plainly.",
+          "Contact lens exam: the extra fee, and what fitting includes.",
+          "Children's exam: price and youngest age you see.",
+          "Extras: retinal imaging or dilation, priced before the visit.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "A patient who understands the price books. A patient who cannot find it keeps searching.",
+      },
+      { kind: "h2", text: "Which insurance plans does your practice accept?" },
+      {
+        kind: "p",
+        text: "Insurance is the first filter for most patients. \"Eye doctor that takes medicaid near me\" alone runs at about 12,100 searches a month in the US (Google Ads data, December 2026), yet many independent practices never name the plans they accept.",
+      },
+      {
+        kind: "p",
+        text: "List every vision and medical plan you take, in plain names patients recognise from their insurance card. Add one line on how to check coverage before booking, so nobody arrives unsure.",
+      },
+      {
+        kind: "callout",
+        text: "Name your accepted insurance plans on the homepage and booking page \u2014 not buried in a PDF nobody opens.",
+      },
+      { kind: "h2", text: "Which service pages does an optometrist website need?" },
+      {
+        kind: "p",
+        text: "Patients do not search for \"eye care\" in general. They search for their exact need, so give each service its own page, written the way patients search.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Comprehensive eye exam: what is checked, how long it takes, price.",
+          "Contact lens exam and fitting: brands, trial lenses, follow-up care.",
+          "Children's eye exams: ages seen, what parents should expect.",
+          "Dry eye, diabetic and urgent eye care: symptoms, when to book, same-day options.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Each page should end with the same clear step: book this exam online, or call if it is urgent. One page per service also helps Google match you to the exact search, instead of one generic page matching nothing well.",
+      },
+      {
+        kind: "p",
+        text: "Our guide on how patients find a dentist online (https://craftlogic.live/blog/how-patients-find-a-dentist-online) shows the same pattern in another clinic business. Patients compare, then book with whoever answered clearly.",
+      },
+      { kind: "h2", text: "Optometrist website vs. Google profile only: which fills the book?" },
+      {
+        kind: "list",
+        items: [
+          "Insurance accepted: Google profile only \u2014 not shown clearly; an optometrist website \u2014 every plan named.",
+          "Exam price: Google profile only \u2014 not shown; an optometrist website \u2014 self-pay price stated.",
+          "Booking: Google profile only \u2014 phone call only; an optometrist website \u2014 book online, any time.",
+          "Services: Google profile only \u2014 one short description; an optometrist website \u2014 a page per exam type.",
+          "Children's exams: Google profile only \u2014 hard to confirm; an optometrist website \u2014 ages and price shown.",
+          "January searches: Google profile only \u2014 one listing among many; an optometrist website \u2014 pages Google can rank per service.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Your Google profile still matters \u2014 it wins the map result. Our post on getting more calls from your Google Business Profile (https://craftlogic.live/blog/google-business-profile-more-calls) covers that side. But the profile sends patients to your website to decide, and that is where exams are won or lost.",
+      },
+      { kind: "h2", text: "How fast should an optometry website load on a phone?" },
+      {
+        kind: "p",
+        text: "Most patients search on a phone, often because their glasses just broke or their vision changed. If your site takes more than a few seconds, or the booking button is hard to tap, they move to the next practice.",
+      },
+      {
+        kind: "p",
+        text: "Keep pages light, photos compressed and buttons big. Our guide on why your website must load in under 2 seconds (https://craftlogic.live/blog/why-your-website-must-load-in-under-2-seconds) explains the revenue side of speed in plain words.",
+      },
+      {
+        kind: "callout",
+        text: "Test your own site on your phone tonight. If you cannot book an exam in under a minute, patients cannot either.",
+      },
+      { kind: "h2", text: "7-step checklist before January exam season" },
+      {
+        kind: "list",
+        items: [
+          "1. Book an Eye Exam button visible on the first phone screen, on every page.",
+          "2. Insurance plans named on the homepage and booking page.",
+          "3. Self-pay exam price stated, with contact lens and children's pricing.",
+          "4. One page per service \u2014 comprehensive, contact lens, children's, dry eye and urgent care.",
+          "5. Fresh patient reviews \u2014 aim for 20 or more, with recent ones on top.",
+          "6. Hours and location matching your Google profile exactly.",
+          "7. Online booking with reminders, so January no-shows do not empty the book.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "You can see how we build sites like this in our portfolio (https://craftlogic.live/work), and what a complete build includes on our services page (https://craftlogic.live/#services). A custom booking flow with insurance and pricing pages is exactly the kind of system we engineer for local clinics.",
+      },
+      { kind: "h2", text: "Claim your Free Homepage Preview" },
+      {
+        kind: "p",
+        text: "January searches are coming whether your website is ready or not. See what your optometrist homepage could look like before you pay anything.",
+      },
+      {
+        kind: "p",
+        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live. Projects start from $500, with the design approved by you before the full build begins.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "How do patients find an optometrist near them?",
+      },
+      {
+        kind: "p",
+        text: "Most start with a Google search like \"eye doctor near me\" or \"optometrist near me,\" then check insurance, reviews and booking on the website. Practices that answer those questions clearly get booked first.",
+      },
+      {
+        kind: "p",
+        text: "Should an optometrist website show exam prices?",
+      },
+      {
+        kind: "p",
+        text: "Yes \u2014 at least a clear self-pay price for a comprehensive exam, plus contact lens and children's pricing. Patients who cannot find any price usually choose a practice or chain that shows one.",
+      },
+      {
+        kind: "p",
+        text: "What is the best time to update an optometry website?",
+      },
+      {
+        kind: "p",
+        text: "Before January, when \"eye exam near me\" searches peak as vision benefits renew, and again before back-to-school season. Updating insurance, pricing, photos and booking in December puts you in front of January patients.",
+      },
+      {
+        kind: "p",
+        text: "Do optometrists need online booking?",
+      },
+      {
+        kind: "p",
+        text: "It helps a lot, because patients search at night and on weekends when your front desk is closed. A simple booking calendar with reminders captures that exam instead of losing it to the next practice.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
