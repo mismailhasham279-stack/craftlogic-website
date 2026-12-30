@@ -319,11 +319,12 @@ export function ProjectInquiryModal({ isOpen, onClose }: ProjectInquiryModalProp
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   <div>
                     <label className="block text-xs font-semibold text-neutral-700 mb-1">
-                      Estimated Budget (Optional)
+                      Your Budget (Optional)
                     </label>
                     <input
                       type="text"
-                      placeholder="e.g. $500 - $2,000"
+                      name="budget"
+                      placeholder="Your budget, in your own words"
                       value={formData.budget}
                       onChange={(e) => setFormData({ ...formData, budget: e.target.value })}
                       className="w-full min-h-[42px] rounded-xl border border-neutral-200 bg-neutral-50 px-3.5 py-2 text-xs sm:text-sm text-[#0A0A0A] placeholder-neutral-400 focus:border-[#0AAA8C] focus:bg-white focus:outline-none"
