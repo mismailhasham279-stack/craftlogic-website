@@ -113,9 +113,11 @@ export function QrLanding() {
             ))}
           </div>
           <div className="mt-10 rounded-3xl bg-[#0A0A0A] p-6 text-white sm:p-10">
-            <h2 className="font-display text-2xl font-extrabold sm:text-3xl">Projects start from $500.</h2>
+            <h2 className="font-display text-2xl font-extrabold sm:text-3xl">Tell us your budget.</h2>
             <p className="mt-2 max-w-xl text-sm leading-relaxed text-neutral-300">
-              See your new homepage first with a Free Homepage Preview, then decide.
+              Big or small, every business is welcome. See your new homepage first with a
+              Free Homepage Preview, share your budget, and we will shape the right plan
+              around it.
             </p>
             <a href="/#contact" className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#0AAA8C] px-6 py-3 text-sm font-semibold text-white hover:bg-white hover:text-[#0A0A0A]">
               Claim Free Homepage Preview <ArrowUpRight className="h-4 w-4" />
@@ -233,17 +235,38 @@ export function QrCaseStudy({ variant }: { variant: QrVariant }) {
             <p className="mt-2 max-w-2xl text-sm leading-relaxed text-neutral-600 sm:text-base">
               The system is set up with your menu, your prices, your photos and your tables. It runs
               in the browser — guests need no app, and your team can use it on a phone, tablet or
-              computer. Dine-in, takeaway and delivery flows included. Projects start from $500.
+              computer. Dine-in, takeaway and delivery flows included.
             </p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <a href="/#contact" className="inline-flex items-center gap-2 rounded-full bg-[#0AAA8C] px-6 py-3 text-sm font-semibold text-white hover:bg-[#0A0A0A]">
-                Claim Free Homepage Preview <ArrowUpRight className="h-4 w-4" />
-              </a>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 sm:gap-5">
+              <div className="flex flex-col rounded-3xl bg-[#0A0A0A] p-5 text-white sm:p-7">
+                <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-[#0AAA8C]">Free Homepage Preview</span>
+                <h3 className="font-display mt-2 text-xl font-extrabold sm:text-2xl">See your homepage first</h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-neutral-300">
+                  We design your new homepage first, with no obligation. You see the real
+                  design for your business, then decide.
+                </p>
+                <button type="button" onClick={() => setOpen(true)} className="mt-5 inline-flex items-center justify-center gap-2 rounded-full bg-[#0AAA8C] px-6 py-3 text-sm font-semibold text-white hover:bg-white hover:text-[#0A0A0A] cursor-pointer">
+                  Get Free Preview <ArrowUpRight className="h-4 w-4" />
+                </button>
+              </div>
+              <div className="flex flex-col rounded-3xl border border-[#0AAA8C]/50 bg-[#0AAA8C]/5 p-5 sm:p-7">
+                <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-[#0AAA8C]">Your Budget</span>
+                <h3 className="font-display mt-2 text-xl font-extrabold sm:text-2xl">Tell us your budget</h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-neutral-600">
+                  Big or small, every business is welcome. Share your budget and we will
+                  shape the best plan around it.
+                </p>
+                <button type="button" onClick={() => setOpen(true)} className="mt-5 inline-flex items-center justify-center gap-2 rounded-full bg-[#0A0A0A] px-6 py-3 text-sm font-semibold text-white hover:bg-[#0AAA8C] cursor-pointer">
+                  Share Your Budget <ArrowRight className="h-4 w-4" />
+                </button>
+              </div>
+            </div>
+            <div className="mt-5 flex flex-wrap items-center gap-3">
               <a href={`/work/${other}-qr-ordering-system`} className="inline-flex items-center gap-2 rounded-full border border-neutral-300 px-6 py-3 text-sm font-semibold hover:border-[#0A0A0A]">
                 See the {other} version <ArrowRight className="h-4 w-4" />
               </a>
+              <p className="text-sm text-neutral-500">info@craftlogic.live</p>
             </div>
-            <p className="mt-4 text-sm text-neutral-500">info@craftlogic.live</p>
           </div>
         </div>
       </main>
