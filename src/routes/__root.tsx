@@ -58,7 +58,6 @@ const JSON_LD = {
       url: `${SITE_URL}/`,
       telephone: "+923344957382",
       email: "info@craftlogic.live",
-      priceRange: "$$$",
       address: {
         "@type": "PostalAddress",
         addressCountry: "PK",
