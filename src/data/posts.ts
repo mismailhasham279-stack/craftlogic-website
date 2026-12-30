@@ -105,7 +105,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "Here is the straight answer: in 2026, a professional small-business website typically costs between $500 and $5,000. A simple, well-built site for a local business sits at the lower end. A larger site with online booking, many pages, or custom features sits higher. Anything far outside that range deserves a second look.",
+        text: "Here is the straight answer: in 2026, a professional small-business website typically costs between a few hundred dollars and $5,000. A simple, well-built site for a local business sits at the lower end. A larger site with online booking, many pages, or custom features sits higher. Anything far outside that range deserves a second look.",
       },
       {
         kind: "h2",
@@ -115,14 +115,14 @@ export const POSTS: Post[] = [
         kind: "list",
         items: [
           "DIY website builders ($0–$30/month): Tools like Wix or Squarespace look cheap, but you build it yourself and the monthly fee never stops. Over three years, that \"cheap\" site often costs more than a professionally built one.",
-          "Freelancer or small studio ($500–$3,000): The sweet spot for most small businesses. You get a custom design, proper pages, contact forms, and basic search optimisation, built by someone who does this every day.",
+          "Freelancer or small studio (a few hundred to a few thousand dollars): The sweet spot for most small businesses. You get a custom design, proper pages, contact forms, and basic search optimisation, built by someone who does this every day.",
           "Agency ($3,000–$10,000+): Bigger teams and longer processes. That makes sense for large companies, but for a local med spa, dental clinic, or law firm, it is usually more than you need.",
           "Custom web application ($5,000+): If your site needs logins, dashboards, or complex tools built from scratch, the price rises — because you are no longer buying a website, you are buying software.",
         ],
       },
       {
         kind: "p",
-        text: "Most of the businesses CRAFTLOGIC works with — med spas, dentists, realtors, wedding planners, interior designers, law firms, and contractors — land comfortably in the $500–$3,000 range.",
+        text: "Most of the businesses CRAFTLOGIC works with — med spas, dentists, realtors, wedding planners, interior designers, law firms, and contractors — land comfortably in that range.",
       },
       {
         kind: "h2",
@@ -4187,7 +4187,7 @@ export const POSTS: Post[] = [
           "Conversion rate: mobile app \u2014 about 3.5% (up to 6% for loyal users); mobile website \u2014 about 2%.",
           "Cart abandonment: mobile app \u2014 about 20%; mobile website \u2014 about 80%.",
           "How new customers find you: mobile app \u2014 app store only, they must know your name; mobile website \u2014 Google, they find you by what they need.",
-          "Cost to build: mobile app \u2014 $20,000\u2013$80,000+; mobile website \u2014 $500\u2013$3,000.",
+          "Cost to build: mobile app \u2014 $20,000\u2013$80,000+; mobile website \u2014 a few hundred to a few thousand dollars, once.",
           "Yearly running cost: mobile app \u2014 15\u201320% of build cost + store fees; mobile website \u2014 domain + hosting, under $200 a year.",
           "Customer retention: mobile app \u2014 only 4% still active after 30 days; mobile website \u2014 no install, every visit is one tap away.",
         ],
@@ -4254,7 +4254,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "Compare that with a professional website: $500\u2013$3,000 once, plus a small yearly cost for domain and hosting. It works on every phone, needs no install, and Google sends you new customers free.",
+        text: "Compare that with a professional website: a one-time build in the hundreds-to-thousands range, plus a small yearly cost for domain and hosting. It works on every phone, needs no install, and Google sends you new customers free.",
       },
       {
         kind: "callout",
@@ -4332,7 +4332,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "A simpler custom app usually costs $20,000\u2013$80,000 to build, with 15\u201320% of that amount every year for maintenance, plus store fees. The average app project across all sizes is about $90,780 (Clutch). A professional website, by comparison, typically costs $500\u2013$3,000 once.",
+        text: "A simpler custom app usually costs $20,000\u2013$80,000 to build, with 15\u201320% of that amount every year for maintenance, plus store fees. The average app project across all sizes is about $90,780 (Clutch). A professional website, by comparison, typically costs far less, as a one-time build.",
       },
       {
         kind: "p",
@@ -5083,7 +5083,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "And that is exactly how CRAFTLOGIC (https://craftlogic.live/) works. You see the real design for your business first \u2014 a free homepage preview, built for your service and your town, before you pay anything. Only when you like the design do we agree on an exact, all-inclusive quote. No hidden costs, no surprises. CRAFTLOGIC projects start at $500.",
+        text: "And that is exactly how CRAFTLOGIC (https://craftlogic.live/) works. You see the real design for your business first \u2014 a free homepage preview, built for your service and your town, before you pay anything. Only when you like the design do we agree on an exact, all-inclusive quote. No hidden costs, no surprises. Tell us your budget and we will shape the right plan around it.",
       },
       {
         kind: "p",
@@ -5308,7 +5308,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "Most fixes are design and setup changes, not new tools: showing prices early, guest checkout, and fewer form fields cost little. A custom-built checkout from CRAFTLOGIC starts from a $500 minimum project size, with a Free Homepage Preview first.",
+        text: "Most fixes are design and setup changes, not new tools: showing prices early, guest checkout, and fewer form fields cost little. A custom-built checkout from CRAFTLOGIC begins with a Free Homepage Preview first. Tell us your budget and we will shape the right plan around it.",
       },
     ],
   },
@@ -5467,7 +5467,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "At CRAFTLOGIC, projects start from $500, and every project begins with a free homepage preview \u2014 so you see the new design before you commit to anything. You can view recent work at craftlogic.live/work (https://craftlogic.live/work) and the full service list at craftlogic.live/#services (https://craftlogic.live/#services).",
+        text: "At CRAFTLOGIC, every project begins with a free homepage preview \u2014 so you see the new design before you commit to anything. Tell us your budget and we will shape the right plan around it. You can view recent work at craftlogic.live/work (https://craftlogic.live/work) and the full service list at craftlogic.live/#services (https://craftlogic.live/#services).",
       },
       { kind: "h2", text: "The Bottom Line" },
       {
@@ -5497,7 +5497,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "A professional redesign for a small business usually costs $1,000 to $5,000, while a simple visual refresh costs a few hundred dollars. At CRAFTLOGIC, projects start from $500 and begin with a free homepage preview.",
+        text: "A professional redesign for a small business usually costs $1,000 to $5,000, while a simple visual refresh costs a few hundred dollars. At CRAFTLOGIC, projects begin with a free homepage preview. Tell us your budget and we will shape the right plan around it.",
       },
       {
         kind: "p",
@@ -5668,7 +5668,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "A professional small-business website typically costs between $500 and $3,000 in 2026, depending on pages and features like online booking. CRAFTLOGIC projects start at $500, and you see a free homepage preview before committing to anything.",
+        text: "A professional small-business website typically costs between a few hundred and a few thousand dollars in 2026, depending on pages and features like online booking. With CRAFTLOGIC you see a free homepage preview before committing to anything. Tell us your budget and we will shape the right plan around it.",
       },
       {
         kind: "p",
@@ -5832,7 +5832,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "Want to see what direct bookings could look like for your hotel? CRAFTLOGIC builds hotel websites with live availability, easy booking, and a reason for guests to book direct \u2014 see our work at craftlogic.live/work (https://craftlogic.live/work) and our services at craftlogic.live/#services (https://craftlogic.live/#services). Claim a Free Homepage Preview at https://craftlogic.live or write to info@craftlogic.live before you pay anything. Every project starts with a clear, fixed price \u2014 our minimum project size is $500.",
+        text: "Want to see what direct bookings could look like for your hotel? CRAFTLOGIC builds hotel websites with live availability, easy booking, and a reason for guests to book direct \u2014 see our work at craftlogic.live/work (https://craftlogic.live/work) and our services at craftlogic.live/#services (https://craftlogic.live/#services). Claim a Free Homepage Preview at https://craftlogic.live or write to info@craftlogic.live before you pay anything. Tell us your budget and we will shape the right plan around it.",
       },
       { kind: "h2", text: "Frequently Asked Questions" },
       {
@@ -6026,7 +6026,7 @@ export const POSTS: Post[] = [
       { kind: "h2", text: "How Much Does a Gym Website Cost to Build Properly?" },
       {
         kind: "p",
-        text: "A focused gym website with booking, timetable, and follow-up automation is a one-time investment, not a monthly subscription to a template platform. At CRAFTLOGIC, projects start from $500, priced per project with no hidden costs.",
+        text: "A focused gym website with booking, timetable, and follow-up automation is a one-time investment, not a monthly subscription to a template platform. At CRAFTLOGIC there are no hidden costs. Tell us your budget and we will shape the right plan around it.",
       },
       {
         kind: "p",
@@ -6264,7 +6264,7 @@ export const POSTS: Post[] = [
       { kind: "h2", text: "How Much Does a Vet Clinic Website Cost to Build Properly?" },
       {
         kind: "p",
-        text: "A focused clinic website with online booking, service pages, and review display is a one-time investment, not a monthly template subscription. At CRAFTLOGIC, projects start from $500, priced per project with no hidden costs.",
+        text: "A focused clinic website with online booking, service pages, and review display is a one-time investment, not a monthly template subscription. At CRAFTLOGIC there are no hidden costs. Tell us your budget and we will shape the right plan around it.",
       },
       {
         kind: "p",
@@ -6493,7 +6493,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live \u2014 see your new homepage first, then decide. Projects start from $500, with the exact price agreed before work begins.",
+        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live \u2014 see your new homepage first, then decide. Tell us your budget and we will shape the right plan around it. The exact plan is agreed before work begins.",
       },
       {
         kind: "callout",
@@ -6506,7 +6506,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "A professional plumber website with service pages, area pages, reviews, and tap-to-call typically starts from $500 with CRAFTLOGIC. The exact price depends on pages and features, and it is agreed before work begins.",
+        text: "A professional plumber website with service pages, area pages, reviews, and tap-to-call is shaped around your budget with CRAFTLOGIC. The exact plan depends on pages and features, and it is agreed before work begins.",
       },
       {
         kind: "p",
@@ -6706,7 +6706,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live \u2014 see your new homepage first, then decide. Projects start from $500, with the exact price agreed before work begins.",
+        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live \u2014 see your new homepage first, then decide. Tell us your budget and we will shape the right plan around it. The exact plan is agreed before work begins.",
       },
       {
         kind: "callout",
@@ -6719,7 +6719,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "A professional electrician website with service pages, area pages, reviews, and tap-to-call typically starts from $500 with CRAFTLOGIC. The exact price depends on pages and features, and it is agreed before work begins.",
+        text: "A professional electrician website with service pages, area pages, reviews, and tap-to-call is shaped around your budget with CRAFTLOGIC. The exact plan depends on pages and features, and it is agreed before work begins.",
       },
       {
         kind: "p",
@@ -6900,7 +6900,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "At CRAFTLOGIC, we build custom websites for service businesses that need calls, not just visits. Claim a Free Homepage Preview at https://craftlogic.live or write to info@craftlogic.live \u2014 you see your new homepage design before paying anything. Projects start at $500, charged per project, with the exact all-inclusive quote agreed after you approve the design.",
+        text: "At CRAFTLOGIC, we build custom websites for service businesses that need calls, not just visits. Claim a Free Homepage Preview at https://craftlogic.live or write to info@craftlogic.live \u2014 you see your new homepage design before paying anything. Tell us your budget and we will shape the right plan around it. The exact all-inclusive plan is agreed after you approve the design.",
       },
       { kind: "h2", text: "Frequently Asked Questions" },
       {
@@ -7127,7 +7127,7 @@ export const POSTS: Post[] = [
       { kind: "h2", text: "Get a free homepage preview before you pay anything" },
       {
         kind: "p",
-        text: "If your HVAC website is not bringing in service calls, you do not need to guess what a better one would look like. Claim a Free Homepage Preview at https://craftlogic.live \u2014 see your new homepage design first, and only decide after you have seen it. Projects start at $500, charged per project, with the exact all-inclusive quote agreed after you approve the design.",
+        text: "If your HVAC website is not bringing in service calls, you do not need to guess what a better one would look like. Claim a Free Homepage Preview at https://craftlogic.live \u2014 see your new homepage design first, and only decide after you have seen it. Tell us your budget and we will shape the right plan around it. The exact all-inclusive plan is agreed after you approve the design.",
       },
       {
         kind: "p",
@@ -7140,7 +7140,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "It depends on how many service and town pages you need and whether you want online booking. With CRAFTLOGIC, projects start at $500, and the honest way to price it is design first: see a free homepage preview, approve the direction, then get one exact all-inclusive quote with no hidden costs.",
+        text: "It depends on how many service and town pages you need and whether you want online booking. With CRAFTLOGIC, the honest way is design first: see a free homepage preview, approve the direction, then get one exact all-inclusive quote with no hidden costs.",
       },
       {
         kind: "p",
@@ -7326,7 +7326,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "Claim a Free Homepage Preview at https://craftlogic.live or write to info@craftlogic.live before paying anything. You see your new homepage design first, approve it, and only then decide. Projects start at $500, charged per project, with an exact, all-inclusive price and no hidden costs.",
+        text: "Claim a Free Homepage Preview at https://craftlogic.live or write to info@craftlogic.live before paying anything. You see your new homepage design first, approve it, and only then decide. Tell us your budget and we will shape the right plan around it. No hidden costs.",
       },
       { kind: "h2", text: "Frequently Asked Questions" },
       {
@@ -7511,7 +7511,7 @@ export const POSTS: Post[] = [
       { kind: "h2", text: "How much does an auto repair website cost?" },
       {
         kind: "p",
-        text: "A focused workshop website with repair pages, booking and review proof is a small-business project, not an enterprise build. At CRAFTLOGIC, projects start from $500, priced per project with the full cost agreed before work begins \u2014 no hourly meter, no surprise extras.",
+        text: "A focused workshop website with repair pages, booking and review proof is a small-business project, not an enterprise build. At CRAFTLOGIC, the full plan is agreed before work begins \u2014 no hourly meter, no surprise extras. Tell us your budget and we will shape the right plan around it.",
       },
       {
         kind: "p",
@@ -7721,7 +7721,7 @@ export const POSTS: Post[] = [
       { kind: "h2", text: "How much does a chiropractor website cost?" },
       {
         kind: "p",
-        text: "A focused clinic website with condition pages, online booking and review proof is a small-business project, not an enterprise build. At CRAFTLOGIC, projects start from $500, priced per project with the full cost agreed before work begins \u2014 no hourly meter, no surprise extras.",
+        text: "A focused clinic website with condition pages, online booking and review proof is a small-business project, not an enterprise build. At CRAFTLOGIC, the full plan is agreed before work begins \u2014 no hourly meter, no surprise extras. Tell us your budget and we will shape the right plan around it.",
       },
       {
         kind: "p",
@@ -7953,7 +7953,7 @@ export const POSTS: Post[] = [
       { kind: "h2", text: "Get a free homepage preview before you pay anything" },
       {
         kind: "p",
-        text: "At CRAFTLOGIC we build custom websites for local service businesses, starting from $500 per project. You see a Free Homepage Preview first, approve the design, and only then get an exact all-inclusive quote.",
+        text: "At CRAFTLOGIC we build custom websites for local service businesses, shaped around your budget. You see a Free Homepage Preview first, approve the design, and only then agree the exact all-inclusive plan.",
       },
       {
         kind: "p",
@@ -8160,7 +8160,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "Projects start from $500, fixed per project, not hourly. You see a free homepage concept first, and the exact all-inclusive quote only after you approve the design \u2014 no hidden costs.",
+        text: "Tell us your budget and we will shape the right plan around it. You see a free homepage concept first, and the exact all-inclusive plan only after you approve the design \u2014 no hidden costs.",
       },
       { kind: "h2", text: "Ready to turn urgent searches into booked jobs?" },
       {
@@ -8355,7 +8355,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "Projects start from $500, fixed per project, not hourly. You see a free homepage concept first, and the exact all-inclusive quote only after you approve the design \u2014 no hidden costs.",
+        text: "Tell us your budget and we will shape the right plan around it. You see a free homepage concept first, and the exact all-inclusive plan only after you approve the design \u2014 no hidden costs.",
       },
       { kind: "h2", text: "Ready to turn moving searches into booked moves?" },
       {
@@ -8543,7 +8543,7 @@ export const POSTS: Post[] = [
       { kind: "h2", text: "See your new homepage before you pay anything" },
       {
         kind: "p",
-        text: "If your current website hides your price, your reviews or your phone number, you are losing emergency calls you already earned. CRAFTLOGIC builds fast, trust-first websites for local service businesses, starting from $500 per project.",
+        text: "If your current website hides your price, your reviews or your phone number, you are losing emergency calls you already earned. CRAFTLOGIC builds fast, trust-first websites for local service businesses, shaped around your budget. Tell us your budget and we will shape the right plan around it.",
       },
       {
         kind: "p",
@@ -8742,7 +8742,7 @@ export const POSTS: Post[] = [
       { kind: "h2", text: "See your new homepage before you pay anything" },
       {
         kind: "p",
-        text: "If your current website hides your prices, your insurance list or your booking button, you are losing patients who already found you. CRAFTLOGIC builds fast, trust-first websites for clinics and local service businesses, starting from $500 per project.",
+        text: "If your current website hides your prices, your insurance list or your booking button, you are losing patients who already found you. CRAFTLOGIC builds fast, trust-first websites for clinics and local service businesses, shaped around your budget. Tell us your budget and we will shape the right plan around it.",
       },
       {
         kind: "p",
@@ -8960,7 +8960,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live. Projects start from $500, with the design approved by you before the full build begins.",
+        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live. Tell us your budget and we will shape the right plan around it. The design is approved by you before the full build begins.",
       },
       { kind: "h2", text: "Frequently Asked Questions" },
       {
@@ -9164,7 +9164,7 @@ export const POSTS: Post[] = [
       },
       {
         kind: "p",
-        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live. Projects start from $500, with the design approved by you before the full build begins.",
+        text: "Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live. Tell us your budget and we will shape the right plan around it. The design is approved by you before the full build begins.",
       },
       { kind: "h2", text: "Frequently Asked Questions" },
       {
@@ -9358,7 +9358,7 @@ export const POSTS: Post[] = [
       { kind: "h2", text: "Your next step" },
       {
         kind: "p",
-        text: "Want to see what your coffee shop could look like online before you pay anything? Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live. Projects start from $500, and you approve the design before you commit.",
+        text: "Want to see what your coffee shop could look like online before you pay anything? Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live. Tell us your budget and we will shape the right plan around it. You approve the design before you commit.",
       },
       { kind: "h2", text: "Frequently Asked Questions" },
       {
