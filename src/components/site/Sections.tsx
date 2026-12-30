@@ -879,13 +879,21 @@ export function Footer() {
 
         <div className="mt-5 flex flex-col items-center justify-between gap-3 text-[11px] sm:text-xs text-neutral-500 sm:flex-row">
           <p>© {new Date().getFullYear()} CRAFTLOGIC. All rights reserved.</p>
-          <a
-            href="#home"
-            className="inline-flex items-center gap-1.5 font-medium text-neutral-700 hover:text-[#0AAA8C]"
-          >
-            <span>Back to top</span>
-            <ArrowUp className="h-3.5 w-3.5" />
-          </a>
+          <div className="flex items-center gap-5">
+            <a href="/privacy" className="font-medium text-neutral-700 hover:text-[#0AAA8C]">
+              Privacy Policy
+            </a>
+            <a href="/terms" className="font-medium text-neutral-700 hover:text-[#0AAA8C]">
+              Terms &amp; Conditions
+            </a>
+            <a
+              href="#home"
+              className="inline-flex items-center gap-1.5 font-medium text-neutral-700 hover:text-[#0AAA8C]"
+            >
+              <span>Back to top</span>
+              <ArrowUp className="h-3.5 w-3.5" />
+            </a>
+          </div>
         </div>
       </div>
     </footer>
