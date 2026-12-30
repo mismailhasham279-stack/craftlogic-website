@@ -82,31 +82,31 @@ export function QrLanding() {
   return (
     <div className="min-h-screen bg-[#FAFAFA] text-[#0A0A0A]">
       <Nav onOpenInquiry={() => setOpen(true)} />
-      <main className="pt-10 pb-16 sm:pt-16 sm:pb-24">
+      <main className="pt-6 pb-16 sm:pt-16 sm:pb-24">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-10">
           <span className="inline-flex items-center gap-2 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0AAA8C]">
             <QrCode className="h-4 w-4" /> QR ORDERING SYSTEM
           </span>
-          <h1 className="font-display mt-3 max-w-3xl text-3xl font-extrabold tracking-[-0.035em] sm:text-5xl lg:text-[54px] lg:leading-[1.08]">
+          <h1 className="font-display mt-2 max-w-3xl text-[26px] leading-[1.12] font-extrabold tracking-[-0.035em] sm:mt-3 sm:text-5xl lg:text-[54px] lg:leading-[1.08]">
             Scan. Order. The kitchen hears it.
           </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-neutral-600 sm:text-base">
+          <p className="mt-2 max-w-2xl text-[13px] leading-snug text-neutral-600 sm:mt-3 sm:text-base sm:leading-relaxed">
             Customers scan the table QR, order from their phone, and the order goes straight
             to the kitchen with the table number and a voice alert. Choose your business type
             to see the complete journey, step by step, with real screens.
           </p>
-          <div className="mt-10 grid gap-6 md:grid-cols-2">
+          <div className="mt-5 grid grid-cols-2 items-stretch gap-3 sm:mt-10 sm:gap-6">
             {cards.map(({ v, href, label }) => (
-              <a key={v} href={href} className="group overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-2xs transition-all duration-300 hover:-translate-y-1 hover:border-[#0AAA8C] hover:shadow-[0_24px_48px_-14px_rgba(10,170,140,0.22)]">
-                <div className="aspect-[16/10] overflow-hidden bg-neutral-100">
+              <a key={v} href={href} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-2xs transition-all duration-300 hover:-translate-y-1 hover:border-[#0AAA8C] hover:shadow-[0_24px_48px_-14px_rgba(10,170,140,0.22)] sm:rounded-3xl">
+                <div className="aspect-[4/3] overflow-hidden bg-neutral-100 sm:aspect-[16/10]">
                   <img src={COPY[v].menuImg} alt={COPY[v].menuAlt} className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]" />
                 </div>
-                <div className="p-5 sm:p-7">
-                  <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0AAA8C]">{label}</span>
-                  <h2 className="font-display mt-2 text-2xl font-extrabold group-hover:text-[#0AAA8C] sm:text-3xl">{COPY[v].title}</h2>
-                  <p className="mt-2 text-sm leading-relaxed text-neutral-600">{COPY[v].intro}</p>
-                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold">
-                    See full details <ArrowRight className="h-4 w-4" />
+                <div className="flex flex-1 flex-col p-3.5 sm:p-7">
+                  <span className="font-mono text-[9px] font-semibold uppercase tracking-[0.08em] text-[#0AAA8C] sm:text-[11px] sm:tracking-[0.14em]">{label}</span>
+                  <h2 className="font-display mt-1.5 text-[15px] leading-tight font-extrabold group-hover:text-[#0AAA8C] sm:mt-2 sm:text-3xl">{COPY[v].title}</h2>
+                  <p className="mt-1.5 line-clamp-4 flex-1 text-xs leading-snug text-neutral-600 sm:mt-2 sm:line-clamp-none sm:text-sm sm:leading-relaxed">{COPY[v].intro}</p>
+                  <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold sm:mt-4 sm:gap-1.5 sm:text-sm">
+                    See full details <ArrowRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
                   </span>
                 </div>
               </a>
