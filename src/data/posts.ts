@@ -9201,6 +9201,200 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-coffee-shop-website-gets-orders",
+    title: "How a Coffee Shop Website Gets Orders in 2026",
+    description: "See how a coffee shop website turns 'near me' searches into pickup orders with a clear menu, fast mobile pages, QR ordering and local SEO in 2026.",
+    date: "December 30, 2026",
+    published: "2026-12-30",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "\"coffee shop near me\" is searched about 9.14 million times a month in the US alone (Google Ads Keyword Planner data, pulled December 2026). Only restaurants get searched more.",
+      },
+      {
+        kind: "p",
+        text: "That searcher is usually standing on a street with a phone, deciding in under a minute. Your coffee shop website either answers them fast \u2014 open now, menu, prices, order ahead \u2014 or the cafe two streets away gets the order.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-coffee-shop-website-gets-orders.jpg",
+        alt: "Coffee shop website design with a navy and teal cafe interior, espresso machine, pastry counter, phone pickup order screen and QR code stand",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "The customer is not comparing your beans. They are comparing how fast you answer.",
+      },
+      { kind: "h2", text: "Why do customers pick one coffee shop over another?" },
+      {
+        kind: "p",
+        text: "Most people find a coffee shop on Google Maps first. Then they tap through to check three things: are you open, what do you serve, and can they order without queueing?",
+      },
+      {
+        kind: "p",
+        text: "If your website is slow, out of date, or just an Instagram link, they go back to the map. The next result is one tap away.",
+      },
+      {
+        kind: "p",
+        text: "That is why a coffee shop website is not a brochure. It is your order counter for people who have not walked in yet.",
+      },
+      { kind: "h2", text: "What should a coffee shop website show first?" },
+      {
+        kind: "p",
+        text: "Put the answers on the first phone screen, without scrolling:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Open now or closed, with today's hours and holiday changes",
+          "Address and a map link, plus where to park",
+          "Menu with prices, written as text \u2014 not a photo of a chalkboard",
+          "One clear \"Order ahead\" button, visible at the top",
+          "Real photos of your drinks, pastries and space",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "Menu as text, not a PDF. Google can read text, phones open it fast, and customers can search it.",
+      },
+      {
+        kind: "p",
+        text: "A photo menu looks nice on Instagram. On a phone in bright sunlight, it is unreadable \u2014 and Google cannot rank what it cannot read. Our guide on what to put on a restaurant website (https://craftlogic.live/blog/what-to-put-on-a-restaurant-website) covers the same menu rules for food businesses.",
+      },
+      { kind: "h2", text: "How does online ordering help a coffee shop?" },
+      {
+        kind: "p",
+        text: "The morning rush is where coffee shops lose money quietly. A long queue makes busy people walk past, even when they love your coffee.",
+      },
+      {
+        kind: "p",
+        text: "Order-ahead fixes that. A customer orders on the train, pays on their phone, and picks up at the counter. Your team makes drinks in order instead of taking orders one by one.",
+      },
+      { kind: "h2", text: "QR ordering at the table" },
+      {
+        kind: "p",
+        text: "For customers already seated, a QR code on the table opens your menu on their phone. They order and pay without waiting for a server, and the order goes straight to your counter screen.",
+      },
+      {
+        kind: "p",
+        text: "That means fewer wrong orders, shorter waits, and tables that order a second round because it takes ten seconds. We explain the full setup in our QR ordering guide for restaurants (https://craftlogic.live/blog/qr-ordering-website-for-restaurants) \u2014 cafes use the same flow.",
+      },
+      {
+        kind: "callout",
+        text: "Every minute a customer waits to order is a minute they can change their mind.",
+      },
+      { kind: "h2", text: "How do you show up for \"coffee shop near me\"?" },
+      {
+        kind: "p",
+        text: "Local search runs on three things: relevance, distance and popularity. You cannot move your shop, but you control the other two.",
+      },
+      {
+        kind: "list",
+        items: [
+          "Google Business Profile: correct category (Coffee Shop or Cafe), exact hours, real photos, menu link, ordering link",
+          "Reviews: ask happy regulars, reply to every review, keep them coming every week",
+          "Your website: your town and neighbourhood named naturally, fast mobile pages, menu in text",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Reviews decide a lot of these taps. Our post on how online reviews bring more customers (https://craftlogic.live/blog/how-online-reviews-bring-you-more-customers) shows how to ask without sounding pushy.",
+      },
+      {
+        kind: "p",
+        text: "And if your site takes more than a few seconds to load on a phone, most searchers never see it at all. Speed is covered in why your website must load in under 2 seconds (https://craftlogic.live/blog/why-your-website-must-load-in-under-2-seconds).",
+      },
+      { kind: "h2", text: "Instagram page vs. coffee shop website: which brings orders?" },
+      {
+        kind: "p",
+        text: "Instagram is great for showing today's pastry. It is weak at answering \"are you open, where are you, can I order?\"",
+      },
+      {
+        kind: "list",
+        items: [
+          "Found on Google Maps: Instagram only \u2014 only via profile link; website + ordering \u2014 directly, with menu and hours",
+          "Menu with prices: Instagram only \u2014 buried in old posts; website + ordering \u2014 one tap, always current",
+          "Order ahead / QR: Instagram only \u2014 DMs and waiting; website + ordering \u2014 paid order in under a minute",
+          "Reviews: Instagram only \u2014 likes, not searchable; website + ordering \u2014 Google stars next to your name",
+          "You own it: Instagram only \u2014 no, account can be restricted; website + ordering \u2014 yes, your domain, your data",
+        ],
+      },
+      {
+        kind: "p",
+        text: "Keep posting on Instagram. Just send that attention somewhere that can take an order.",
+      },
+      { kind: "h2", text: "What does a coffee shop website cost in 2026?" },
+      {
+        kind: "p",
+        text: "A simple site with menu, hours and an ordering link costs far less than a full custom ordering system. The right choice depends on your queue, not on fashion.",
+      },
+      {
+        kind: "p",
+        text: "What matters is payback: if order-ahead saves even a few lost morning customers a day, the site pays for itself fast. See how much a business website costs in 2026 (https://craftlogic.live/blog/how-much-does-a-business-website-cost-in-2026) for honest ranges, and our portfolio (https://craftlogic.live/work) and services (https://craftlogic.live/#services) for what we build.",
+      },
+      {
+        kind: "callout",
+        text: "Do not buy features. Buy back the customers your queue is losing.",
+      },
+      { kind: "h2", text: "Coffee shop website checklist: 7 steps" },
+      {
+        kind: "list",
+        items: [
+          "1. Claim and complete your Google Business Profile \u2014 category, hours, photos, menu and ordering links.",
+          "2. Put today's hours, address and an \"Order ahead\" button on the first phone screen.",
+          "3. Publish the full menu as text with prices, including milk options and allergen notes.",
+          "4. Add order-ahead pickup, then QR table ordering if you have seating.",
+          "5. Ask regulars for Google reviews every week, and reply to each one.",
+          "6. Compress photos and test load speed on a mid-range phone, not office Wi-Fi.",
+          "7. Update hours before every holiday \u2014 wrong hours lose more customers than no website.",
+        ],
+      },
+      { kind: "h2", text: "Your next step" },
+      {
+        kind: "p",
+        text: "Want to see what your coffee shop could look like online before you pay anything? Claim a Free Homepage Preview at https://craftlogic.live or email info@craftlogic.live. Projects start from $500, and you approve the design before you commit.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      {
+        kind: "p",
+        text: "Does a small coffee shop really need a website?",
+      },
+      {
+        kind: "p",
+        text: "Yes, if you want the \"near me\" searchers. Google Maps finds you, but your website answers open/menu/order questions and takes the payment. Instagram alone cannot do that job.",
+      },
+      {
+        kind: "p",
+        text: "Can customers order and pay from their phone?",
+      },
+      {
+        kind: "p",
+        text: "Yes. Order-ahead pickup and QR table ordering let customers order and pay in under a minute. Your team sees the order on a counter screen, in sequence.",
+      },
+      {
+        kind: "p",
+        text: "How do I get more Google reviews for my cafe?",
+      },
+      {
+        kind: "p",
+        text: "Ask at the happy moment \u2014 when you hand over a great drink \u2014 and put a small review QR at the counter. Reply to every review, good or bad, within a day or two.",
+      },
+      {
+        kind: "p",
+        text: "Will a website help on slow afternoons too?",
+      },
+      {
+        kind: "p",
+        text: "It can. A clear menu, wifi and workspace details, and afternoon offers on your site and Google profile give laptop workers and students a reason to pick you.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
