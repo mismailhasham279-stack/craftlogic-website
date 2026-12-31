@@ -863,21 +863,21 @@ const FOOTER_COMPANY = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-neutral-200 bg-[#FAFAFA] pt-9 pb-6 text-neutral-600 sm:pt-14 sm:pb-8">
+    <footer className="bg-[#04231F] pt-7 pb-4 text-neutral-300 sm:pt-10 sm:pb-6">
       <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">
-        <div className="grid gap-7 border-b border-neutral-200 pb-8 sm:gap-10 sm:pb-12 lg:grid-cols-12 lg:gap-8">
+        <div className="grid gap-5 border-b border-white/10 pb-5 sm:pb-8 lg:grid-cols-12 lg:gap-6">
           {/* Brand + contact */}
-          <div className="lg:col-span-5 lg:pr-10">
-            <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[#0AAA8C]">
+          <div className="lg:col-span-4 lg:pr-6">
+            <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[#2DD4BF]">
               CRAFTLOGIC — Software Development Company
             </p>
-            <h2 className="font-display mt-2.5 max-w-md text-2xl font-extrabold leading-[1.12] tracking-[-0.03em] text-[#0A0A0A] sm:text-4xl">
+            <h2 className="font-display mt-2 max-w-md text-[20px] font-extrabold leading-[1.15] tracking-[-0.03em] text-white sm:text-3xl">
               Websites and software, built to grow your business.
             </h2>
-            <div className="mt-4 space-y-1 text-[13px] text-neutral-600 sm:mt-5 sm:text-sm">
+            <div className="mt-2.5 flex flex-wrap gap-x-4 gap-y-0.5 text-[12.5px] text-neutral-300 sm:block sm:space-y-0.5 sm:text-[13px]">
               <p>Islamabad, Pakistan</p>
               <p>
-                <a href={`mailto:${OFFICIAL_EMAIL}`} className="transition-colors hover:text-[#0AAA8C]">
+                <a href={`mailto:${OFFICIAL_EMAIL}`} className="transition-colors hover:text-[#2DD4BF]">
                   {OFFICIAL_EMAIL}
                 </a>
               </p>
@@ -887,25 +887,25 @@ export function Footer() {
                   href={`https://wa.me/${OFFICIAL_WHATSAPP}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="transition-colors hover:text-[#0AAA8C]"
+                  className="transition-colors hover:text-[#2DD4BF]"
                 >
                   +92 334 4957382
                 </a>
               </p>
             </div>
-            <div className="mt-5">
-              <Logo variant="light" showTagline={true} />
+            <div className="mt-4 hidden sm:block">
+              <Logo variant="dark" showTagline={true} />
             </div>
           </div>
 
           {/* Link columns */}
-          <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:col-span-7 lg:gap-6">
+          <div className="grid grid-cols-2 gap-x-4 gap-y-5 sm:grid-cols-3 lg:col-span-8 lg:gap-6">
             <nav aria-label="Services">
-              <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-[#0A0A0A]">Services</h3>
-              <ul className="mt-3 space-y-2 text-[13px] sm:mt-4 sm:space-y-2.5 sm:text-sm">
+              <h3 className="text-[11px] font-bold uppercase tracking-[0.14em] text-white">Services</h3>
+              <ul className="mt-2 space-y-1 text-[12.5px] leading-snug sm:mt-2.5 sm:space-y-1.5 sm:text-[13px]">
                 {SERVICES.map((service) => (
                   <li key={service.slug}>
-                    <a href={`/services/${service.slug}`} className="text-neutral-600 transition-colors hover:text-[#0AAA8C]">
+                    <a href={`/services/${service.slug}`} className="text-neutral-300 transition-colors hover:text-[#2DD4BF]">
                       {service.title}
                     </a>
                   </li>
@@ -914,11 +914,11 @@ export function Footer() {
             </nav>
 
             <nav aria-label="Company">
-              <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-[#0A0A0A]">Company</h3>
-              <ul className="mt-3 space-y-2 text-[13px] sm:mt-4 sm:space-y-2.5 sm:text-sm">
+              <h3 className="text-[11px] font-bold uppercase tracking-[0.14em] text-white">Company</h3>
+              <ul className="mt-2 space-y-1 text-[12.5px] leading-snug sm:mt-2.5 sm:space-y-1.5 sm:text-[13px]">
                 {FOOTER_COMPANY.map((item) => (
                   <li key={item.label}>
-                    <a href={item.href} className="text-neutral-600 transition-colors hover:text-[#0AAA8C]">
+                    <a href={item.href} className="text-neutral-300 transition-colors hover:text-[#2DD4BF]">
                       {item.label}
                     </a>
                   </li>
@@ -927,8 +927,8 @@ export function Footer() {
             </nav>
 
             <div className="col-span-2 sm:col-span-1">
-              <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-[#0A0A0A]">Follow CRAFTLOGIC</h3>
-              <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 text-[13px] sm:mt-4 sm:gap-y-2.5 sm:text-sm sm:grid-cols-1">
+              <h3 className="text-[11px] font-bold uppercase tracking-[0.14em] text-white">Follow CRAFTLOGIC</h3>
+              <ul className="mt-2 grid grid-cols-4 gap-x-2 gap-y-2 text-[11px] sm:mt-2.5 sm:grid-cols-1 sm:gap-y-1.5 sm:text-[13px]">
                 {SOCIAL_LINKS.map((social) => (
                   <li key={social.name}>
                     <a
@@ -936,11 +936,11 @@ export function Footer() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`CRAFTLOGIC on ${social.name}`}
-                      className="inline-flex items-center gap-2 text-neutral-600 transition-colors hover:text-[#0AAA8C]"
+                      className="inline-flex items-center gap-1.5 text-neutral-300 sm:gap-2 transition-colors hover:text-[#2DD4BF]"
                     >
                       <social.Icon />
                       <span>{social.name}</span>
-                      <ArrowUpRight className="h-3 w-3 opacity-60" />
+                      <ArrowUpRight className="hidden h-3 w-3 opacity-60 sm:block" />
                     </a>
                   </li>
                 ))}
@@ -949,12 +949,12 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col items-start justify-between gap-3 pt-5 text-xs text-neutral-500 sm:flex-row sm:items-center">
+        <div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-2 pt-4 text-[11px] text-neutral-400">
           <p>© {new Date().getFullYear()} CRAFTLOGIC. All rights reserved.</p>
           <div className="flex items-center gap-5">
-            <a href="/privacy" className="transition-colors hover:text-[#0AAA8C]">Privacy Policy</a>
-            <a href="/terms" className="transition-colors hover:text-[#0AAA8C]">Terms &amp; Conditions</a>
-            <a href="#home" className="inline-flex items-center gap-1.5 transition-colors hover:text-[#0AAA8C]">
+            <a href="/privacy" className="transition-colors hover:text-[#2DD4BF]">Privacy Policy</a>
+            <a href="/terms" className="transition-colors hover:text-[#2DD4BF]">Terms &amp; Conditions</a>
+            <a href="#home" className="inline-flex items-center gap-1.5 transition-colors hover:text-[#2DD4BF]">
               <span>Back to top</span>
               <ArrowUp className="h-3.5 w-3.5" />
             </a>
