@@ -29,7 +29,7 @@ function SafeBrowserPreview({
   return (
     <div className="overflow-hidden rounded-xl border border-neutral-200/90 bg-neutral-100 transition-colors duration-300 group-hover:border-[#0AAA8C]/40">
       {/* Sleek Browser Chrome Bar */}
-      <div className="flex items-center justify-between border-b border-neutral-200/80 bg-white px-3 py-2">
+      <div className="flex items-center justify-between border-b border-neutral-200/80 bg-white px-2.5 py-1.5 sm:px-3 sm:py-2">
         <div className="flex items-center gap-1.5">
           <span className="h-2 w-2 rounded-full bg-neutral-300 transition-colors group-hover:bg-rose-400" />
           <span className="h-2 w-2 rounded-full bg-neutral-300 transition-colors group-hover:bg-amber-400" />
@@ -42,7 +42,7 @@ function SafeBrowserPreview({
       </div>
 
       {/* Real Screenshot Viewport with Smooth Hover Zoom */}
-      <div className="relative aspect-[16/10] w-full overflow-hidden bg-neutral-100">
+      <div className="relative aspect-[16/9] sm:aspect-[16/10] w-full overflow-hidden bg-neutral-100">
         {!allFailed ? (
           <img
             src={currentSrc}
@@ -95,7 +95,7 @@ export function Work() {
     <section
       id="work"
       aria-label="Selected Production Work"
-      className="border-t border-neutral-200/80 bg-[#FAFAFA] py-12 sm:py-20 lg:py-24"
+      className="border-t border-neutral-200/80 bg-[#FAFAFA] py-9 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-10">
         {/* Section Header */}
@@ -119,7 +119,7 @@ export function Work() {
         <div
           ref={scrollContainerRef}
           onScroll={handleMobileScroll}
-          className="mt-7 sm:mt-12 -mx-4 px-4 sm:mx-0 sm:px-0 flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-4 md:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          className="mt-5 sm:mt-12 -mx-4 px-4 sm:mx-0 sm:px-0 flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-4 md:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           {PROJECTS.map((project: ProjectCaseStudy, idx: number) => (
             <motion.article
@@ -132,7 +132,7 @@ export function Work() {
                 delay: shouldReduceMotion ? 0 : (idx % 2) * 0.08,
                 ease: "easeOut",
               }}
-              className="group w-[86vw] max-w-[360px] md:w-auto md:max-w-none shrink-0 snap-start flex flex-col justify-between rounded-2xl sm:rounded-3xl border border-neutral-200/90 bg-white p-4 sm:p-5 lg:p-5 shadow-[0_2px_12px_rgba(0,0,0,0.03)] transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-[#0AAA8C] hover:shadow-[0_24px_48px_-14px_rgba(10,170,140,0.22)] active:scale-[0.985] active:border-[#0AAA8C] active:shadow-[0_16px_36px_-10px_rgba(10,170,140,0.25)]"
+              className="group w-[76vw] max-w-[296px] md:w-auto md:max-w-none shrink-0 snap-start flex flex-col justify-between rounded-2xl sm:rounded-3xl border border-neutral-200/90 bg-white p-3 sm:p-5 lg:p-5 shadow-[0_2px_12px_rgba(0,0,0,0.03)] transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-[#0AAA8C] hover:shadow-[0_24px_48px_-14px_rgba(10,170,140,0.22)] active:scale-[0.985] active:border-[#0AAA8C] active:shadow-[0_16px_36px_-10px_rgba(10,170,140,0.25)]"
             >
               <div>
                 <a
@@ -147,8 +147,8 @@ export function Work() {
                   />
                 </a>
 
-                <div className="mt-4 sm:mt-5 flex items-center justify-between gap-2">
-                  <span className="inline-flex items-center gap-1.5 rounded-full border border-neutral-200 bg-neutral-50 px-2.5 py-0.5 sm:px-3 sm:py-1 font-mono text-[10px] sm:text-[11px] font-medium text-neutral-600 transition-colors group-hover:border-[#0AAA8C]/40 group-hover:bg-[#0AAA8C]/5">
+                <div className="mt-3 sm:mt-5 flex items-center justify-between gap-2">
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-neutral-200 bg-neutral-50 px-2 py-0.5 sm:px-3 sm:py-1 font-mono text-[9.5px] sm:text-[11px] font-medium text-neutral-600 transition-colors group-hover:border-[#0AAA8C]/40 group-hover:bg-[#0AAA8C]/5">
                     <span className="h-1.5 w-1.5 rounded-full bg-[#0AAA8C]" />
                     {project.category}
                   </span>
@@ -157,21 +157,21 @@ export function Work() {
                   </span>
                 </div>
 
-                <a href={`/work/${project.slug}`} className="mt-2.5 block">
-                  <h3 className="font-display text-lg sm:text-2xl font-extrabold tracking-[-0.025em] text-[#0A0A0A] group-hover:text-[#0AAA8C] transition-colors">
+                <a href={`/work/${project.slug}`} className="mt-2 sm:mt-2.5 block">
+                  <h3 className="font-display text-base sm:text-2xl font-extrabold tracking-[-0.025em] text-[#0A0A0A] group-hover:text-[#0AAA8C] transition-colors">
                     {project.name}
                   </h3>
                 </a>
 
-                <p className="mt-1.5 text-xs sm:text-sm leading-relaxed text-neutral-600 line-clamp-2 sm:line-clamp-3">
+                <p className="mt-1 text-[11px] sm:text-sm leading-snug sm:leading-relaxed text-neutral-600 line-clamp-2 sm:line-clamp-3">
                   {project.description}
                 </p>
 
-                <div className="mt-3.5 flex flex-wrap gap-1.5">
+                <div className="mt-2.5 sm:mt-3.5 flex flex-wrap gap-1 sm:gap-1.5">
                   {project.stack.map((tech) => (
                     <span
                       key={tech}
-                      className="rounded-md bg-neutral-100 px-2 py-0.5 font-mono text-[9.5px] sm:text-[10px] font-medium text-neutral-600"
+                      className="rounded-md bg-neutral-100 px-1.5 py-0.5 sm:px-2 font-mono text-[9.5px] sm:text-[10px] font-medium text-neutral-600"
                     >
                       {tech}
                     </span>
@@ -179,7 +179,7 @@ export function Work() {
                 </div>
               </div>
 
-              <div className="mt-5 border-t border-neutral-100 pt-4 flex items-center justify-between gap-2.5">
+              <div className="mt-3.5 sm:mt-5 border-t border-neutral-100 pt-3 sm:pt-4 flex items-center justify-between gap-2.5">
                 <a
                   href={`/work/${project.slug}`}
                   className="inline-flex items-center gap-1 text-xs sm:text-sm font-semibold text-[#0A0A0A] hover:text-[#0AAA8C] transition-colors"
@@ -192,7 +192,7 @@ export function Work() {
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-full bg-[#0A0A0A] px-3.5 py-1.5 sm:px-4 sm:py-2 text-[11px] sm:text-xs font-semibold text-white transition-colors hover:bg-[#0AAA8C]"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-[#0A0A0A] px-3 py-1.5 sm:px-4 sm:py-2 text-[10.5px] sm:text-xs font-semibold text-white transition-colors hover:bg-[#0AAA8C]"
                 >
                   <span>Visit Live</span>
                   <ExternalLink className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
