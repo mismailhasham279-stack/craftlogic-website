@@ -849,102 +849,111 @@ export function Contact() {
 }
 
 /* ============================================================================
-10. FOOTER (WITH info@craftlogic.live, /work, /blog & ALL 7 SOCIAL MEDIA LINKS)
+10. FOOTER — professional dark columns (Ismail 2026-12-31)
    ============================================================================ */
+const FOOTER_COMPANY = [
+  { label: "Home", href: "/" },
+  { label: "Our Work", href: "/work" },
+  { label: "Blog", href: "/blog" },
+  { label: "Start a Project", href: "/#contact" },
+  { label: "Privacy Policy", href: "/privacy" },
+  { label: "Terms & Conditions", href: "/terms" },
+];
+
 export function Footer() {
   return (
-    <footer className="bg-[#FAFAFA] pt-10 pb-8 sm:pt-14 sm:pb-10 text-neutral-600">
-      <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-10">
-        <div className="flex flex-col justify-between gap-7 border-b border-neutral-200 pb-8 sm:pb-10 lg:flex-row lg:items-start">
-          <div>
-            <Logo variant="light" showTagline={true} />
-            <p className="mt-2.5 max-w-md text-xs sm:text-sm text-neutral-500">
-              CraftLogic builds fast websites, mobile apps, online stores, and SaaS
-              platforms that help businesses grow online.
+    <footer className="bg-[#071426] pt-12 pb-7 text-neutral-300 sm:pt-16 sm:pb-8">
+      <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">
+        <div className="grid gap-10 border-b border-white/10 pb-10 sm:pb-12 lg:grid-cols-12 lg:gap-8">
+          {/* Brand + contact */}
+          <div className="lg:col-span-5 lg:pr-10">
+            <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[#0AAA8C]">
+              CRAFTLOGIC — Software Development Company
             </p>
-            <div className="mt-3 flex flex-wrap items-center gap-3 text-xs font-medium text-neutral-700">
-              <a
-                href={`mailto:${OFFICIAL_EMAIL}`}
-                className="inline-flex items-center gap-1.5 text-[#0A0A0A] hover:text-[#0AAA8C]"
-              >
-                <Mail className="h-3.5 w-3.5 text-[#0AAA8C]" />
-                <span>{OFFICIAL_EMAIL}</span>
-              </a>
-              <span className="text-neutral-300">|</span>
-              <a
-                href={`https://wa.me/${OFFICIAL_WHATSAPP}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-[#0AAA8C]"
-              >
-                +92 334 4957382
-              </a>
+            <h2 className="font-display mt-3 max-w-md text-3xl font-extrabold leading-[1.12] tracking-[-0.03em] text-white sm:text-4xl">
+              Websites and software, built to grow your business.
+            </h2>
+            <div className="mt-5 space-y-1.5 text-sm text-neutral-400">
+              <p>Islamabad, Pakistan</p>
+              <p>
+                <a href={`mailto:${OFFICIAL_EMAIL}`} className="transition-colors hover:text-[#0AAA8C]">
+                  {OFFICIAL_EMAIL}
+                </a>
+              </p>
+              <p>
+                WhatsApp{" "}
+                <a
+                  href={`https://wa.me/${OFFICIAL_WHATSAPP}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors hover:text-[#0AAA8C]"
+                >
+                  +92 334 4957382
+                </a>
+              </p>
+            </div>
+            <div className="mt-6">
+              <Logo variant="dark" showTagline={true} />
             </div>
           </div>
 
-          <div className="flex flex-col gap-4 lg:items-end">
-            {/* Navigation Links */}
-            <div className="flex flex-wrap gap-x-5 gap-y-2 text-xs sm:text-sm font-medium text-neutral-700">
-              <a href="/" className="hover:text-[#0AAA8C]">
-                Home
-              </a>
-              <a href="/#services" className="hover:text-[#0AAA8C]">
-                Services
-              </a>
-              <a href="/work" className="hover:text-[#0AAA8C]">
-                Work
-              </a>
-              <a href="/blog" className="hover:text-[#0AAA8C]">
-                Blog
-              </a>
-              <a href="/#process" className="hover:text-[#0AAA8C]">
-                Process
-              </a>
-              <a href="/#free-preview" className="hover:text-[#0AAA8C]">
-                Free Preview
-              </a>
-              <a href="/#faq" className="hover:text-[#0AAA8C]">
-                FAQ
-              </a>
-            </div>
-
-            {/* Official Social Media Channels */}
-            <div className="lg:text-right">
-              <p className="mb-2 text-xs font-semibold tracking-wide text-[#0A0A0A]">
-                Follow CRAFTLOGIC
-              </p>
-              <div className="flex flex-wrap gap-2 lg:justify-end">
-                {SOCIAL_LINKS.map((social) => (
-                  <a
-                    key={social.name}
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`CRAFTLOGIC on ${social.name}`}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-neutral-200 bg-white px-3 py-1.5 text-[11px] font-medium text-neutral-700 transition-colors hover:border-[#0AAA8C] hover:bg-[#0AAA8C] hover:text-white"
-                  >
-                    <social.Icon />
-                    <span>{social.name}</span>
-                  </a>
+          {/* Link columns */}
+          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7 lg:gap-6">
+            <nav aria-label="Services">
+              <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-white">Services</h3>
+              <ul className="mt-4 space-y-2.5 text-sm">
+                {SERVICES.map((service) => (
+                  <li key={service.slug}>
+                    <a href={`/services/${service.slug}`} className="text-neutral-400 transition-colors hover:text-[#0AAA8C]">
+                      {service.title}
+                    </a>
+                  </li>
                 ))}
-              </div>
+              </ul>
+            </nav>
+
+            <nav aria-label="Company">
+              <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-white">Company</h3>
+              <ul className="mt-4 space-y-2.5 text-sm">
+                {FOOTER_COMPANY.map((item) => (
+                  <li key={item.label}>
+                    <a href={item.href} className="text-neutral-400 transition-colors hover:text-[#0AAA8C]">
+                      {item.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+
+            <div className="col-span-2 sm:col-span-1">
+              <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-white">Follow CRAFTLOGIC</h3>
+              <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm sm:grid-cols-1">
+                {SOCIAL_LINKS.map((social) => (
+                  <li key={social.name}>
+                    <a
+                      href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`CRAFTLOGIC on ${social.name}`}
+                      className="inline-flex items-center gap-2 text-neutral-400 transition-colors hover:text-[#0AAA8C]"
+                    >
+                      <social.Icon />
+                      <span>{social.name}</span>
+                      <ArrowUpRight className="h-3 w-3 opacity-60" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>
 
-        <div className="mt-5 flex flex-col items-center justify-between gap-3 text-[11px] sm:text-xs text-neutral-500 sm:flex-row">
+        <div className="flex flex-col items-start justify-between gap-3 pt-6 text-xs text-neutral-500 sm:flex-row sm:items-center">
           <p>© {new Date().getFullYear()} CRAFTLOGIC. All rights reserved.</p>
           <div className="flex items-center gap-5">
-            <a href="/privacy" className="font-medium text-neutral-700 hover:text-[#0AAA8C]">
-              Privacy Policy
-            </a>
-            <a href="/terms" className="font-medium text-neutral-700 hover:text-[#0AAA8C]">
-              Terms &amp; Conditions
-            </a>
-            <a
-              href="#home"
-              className="inline-flex items-center gap-1.5 font-medium text-neutral-700 hover:text-[#0AAA8C]"
-            >
+            <a href="/privacy" className="transition-colors hover:text-[#0AAA8C]">Privacy Policy</a>
+            <a href="/terms" className="transition-colors hover:text-[#0AAA8C]">Terms &amp; Conditions</a>
+            <a href="#home" className="inline-flex items-center gap-1.5 transition-colors hover:text-[#0AAA8C]">
               <span>Back to top</span>
               <ArrowUp className="h-3.5 w-3.5" />
             </a>
