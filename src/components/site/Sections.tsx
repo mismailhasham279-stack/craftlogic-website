@@ -911,7 +911,7 @@ export function Footer() {
             {/* Official Social Media Channels */}
             <div className="lg:text-right">
               <p className="mb-2 text-xs font-semibold tracking-wide text-[#0A0A0A]">
-                Check my social
+                Follow CRAFTLOGIC
               </p>
               <div className="flex flex-wrap gap-2 lg:justify-end">
                 {SOCIAL_LINKS.map((social) => (
