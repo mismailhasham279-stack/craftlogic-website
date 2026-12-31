@@ -45,10 +45,12 @@ const JSON_LD = {
         jobTitle: "Founder & Lead Solutions Architect",
       },
       sameAs: [
-        "https://www.tiktok.com/@craftlogics?_r=1&_t=ZP-9AibnwtdjRf",
+        "https://www.instagram.com/craftlogic01/",
+        "https://www.threads.com/@craft.logics",
+        "https://www.tiktok.com/@craftlogic01",
+        "https://www.youtube.com/@Craft_logics",
+        "https://www.linkedin.com/in/craft-logic-712857409",
         "https://x.com/craftlogics",
-        "https://www.linkedin.com/in/craft-logic-712857409?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        "https://youtube.com/@craft_logics?si=ugoevhrErI-Z7zwq",
       ],
     },
     {
