@@ -22,20 +22,32 @@ const OFFICIAL_WHATSAPP = "923344957382";
 
 const SOCIAL_LINKS = [
   {
-    name: "LinkedIn",
-    href: "https://www.linkedin.com/in/craft-logic-712857409?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    name: "Instagram",
+    href: "https://www.instagram.com/craftlogic01/",
   },
   {
-    name: "YouTube",
-    href: "https://youtube.com/@craft_logics?si=ugoevhrErI-Z7zwq",
+    name: "Threads",
+    href: "https://www.threads.com/@craft.logics",
   },
   {
     name: "TikTok",
-    href: "https://www.tiktok.com/@craftlogics?_r=1&_t=ZP-9AibnwtdjRf",
+    href: "https://www.tiktok.com/@craftlogic01",
+  },
+  {
+    name: "YouTube",
+    href: "https://www.youtube.com/@Craft_logics",
+  },
+  {
+    name: "LinkedIn",
+    href: "https://www.linkedin.com/in/craft-logic-712857409",
   },
   {
     name: "X",
     href: "https://x.com/craftlogics",
+  },
+  {
+    name: "WhatsApp",
+    href: "https://wa.me/923344957382",
   },
 ];
 
@@ -867,6 +879,7 @@ export function Footer() {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label={`CRAFTLOGIC on ${social.name}`}
                   className="inline-flex items-center gap-1 rounded-full border border-neutral-200 bg-white px-3 py-1 text-[11px] font-medium text-neutral-700 transition-colors hover:border-[#0AAA8C] hover:bg-[#0AAA8C] hover:text-white"
                 >
                   <span>{social.name}</span>
