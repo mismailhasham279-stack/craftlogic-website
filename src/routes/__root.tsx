@@ -49,6 +49,7 @@ const JSON_LD = {
         "https://www.threads.com/@craft.logics",
         "https://www.tiktok.com/@craftlogic01",
         "https://www.youtube.com/@Craft_logics",
+        "https://www.facebook.com/profile.php?id=61596705851912",
         "https://www.linkedin.com/in/craft-logic-712857409",
         "https://x.com/craftlogics",
       ],
