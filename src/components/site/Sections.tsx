@@ -852,29 +852,38 @@ export function Contact() {
 10. FOOTER — professional dark columns (Ismail 2026-12-31)
    ============================================================================ */
 const FOOTER_COMPANY = [
-  { label: "Home", href: "/" },
-  { label: "Our Work", href: "/work" },
-  { label: "QR Ordering System", href: "/work/qr-ordering-system" },
-  { label: "Blog", href: "/blog" },
-  { label: "Start a Project", href: "/#contact" },
-  { label: "Privacy Policy", href: "/privacy" },
-  { label: "Terms & Conditions", href: "/terms" },
+  { label: "Home", short: "Home", href: "/" },
+  { label: "Our Work", short: "Work", href: "/work" },
+  { label: "QR Ordering System", short: "QR System", href: "/work/qr-ordering-system" },
+  { label: "Blog", short: "Blog", href: "/blog" },
+  { label: "Start a Project", short: "Start Project", href: "/#contact" },
+  { label: "Privacy Policy", short: "Privacy", href: "/privacy" },
+  { label: "Terms & Conditions", short: "Terms", href: "/terms" },
 ];
+
+const FOOTER_SERVICE_SHORT: Record<string, string> = {
+  "website-development": "Website",
+  "mobile-app-development": "Mobile Apps",
+  "ecommerce-online-stores": "E-Commerce",
+  "saas-platforms-web-apps": "SaaS",
+  "seo-performance-optimization": "SEO",
+  "ai-chatbots-whatsapp-automation": "AI Chatbots",
+};
 
 export function Footer() {
   return (
-    <footer className="bg-[#04231F] pt-7 pb-4 text-neutral-300 sm:pt-10 sm:pb-6">
-      <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">
-        <div className="grid gap-5 border-b border-white/10 pb-5 sm:pb-8 lg:grid-cols-12 lg:gap-6">
+    <footer className="bg-[#04231F] pt-6 pb-3.5 text-neutral-300 sm:pt-10 sm:pb-6">
+      <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
+        <div className="grid gap-4 border-b border-white/10 pb-4 sm:gap-5 sm:pb-8 lg:grid-cols-12 lg:gap-6">
           {/* Brand + contact */}
           <div className="lg:col-span-4 lg:pr-6">
-            <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[#2DD4BF]">
+            <p className="font-mono text-[9px] font-semibold uppercase tracking-[0.16em] text-[#2DD4BF] sm:text-[10px] sm:tracking-[0.18em]">
               CRAFTLOGIC — Software Development Company
             </p>
-            <h2 className="font-display mt-2 max-w-md text-[20px] font-extrabold leading-[1.15] tracking-[-0.03em] text-white sm:text-3xl">
+            <h2 className="font-display mt-1.5 max-w-md text-[17px] font-extrabold leading-[1.18] tracking-[-0.03em] text-white sm:mt-2 sm:text-3xl sm:leading-[1.15]">
               Websites and software, built to grow your business.
             </h2>
-            <div className="mt-2.5 flex flex-wrap gap-x-4 gap-y-0.5 text-[12.5px] text-neutral-300 sm:block sm:space-y-0.5 sm:text-[13px]">
+            <div className="mt-2 flex flex-wrap gap-x-3 gap-y-0.5 text-[11.5px] leading-tight text-neutral-300 sm:mt-2.5 sm:block sm:space-y-0.5 sm:text-[13px] sm:leading-normal">
               <p>Islamabad, Pakistan</p>
               <p>
                 <a href={`mailto:${OFFICIAL_EMAIL}`} className="transition-colors hover:text-[#2DD4BF]">
@@ -898,39 +907,44 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Link columns */}
-          <div className="grid grid-cols-2 gap-x-4 gap-y-5 sm:grid-cols-3 lg:col-span-8 lg:gap-6">
-            <nav aria-label="Services">
-              <h3 className="text-[11px] font-bold uppercase tracking-[0.14em] text-white">Services</h3>
-              <ul className="mt-2 space-y-1 text-[12.5px] leading-snug sm:mt-2.5 sm:space-y-1.5 sm:text-[13px]">
+          {/* Link columns — 3 aligned columns on mobile too */}
+          <div className="grid grid-cols-3 items-start gap-x-3 sm:gap-x-4 lg:col-span-8 lg:gap-6">
+            <nav aria-label="Services" className="min-w-0">
+              <h3 className="text-[10px] font-bold uppercase tracking-[0.12em] text-white sm:text-[11px] sm:tracking-[0.14em]">Services</h3>
+              <ul className="mt-2 space-y-[5px] text-[11px] leading-tight sm:mt-2.5 sm:space-y-1.5 sm:text-[13px] sm:leading-snug">
                 {SERVICES.map((service) => (
-                  <li key={service.slug}>
+                  <li key={service.slug} className="whitespace-nowrap">
                     <a href={`/services/${service.slug}`} className="text-neutral-300 transition-colors hover:text-[#2DD4BF]">
-                      {service.title}
+                      <span className="sm:hidden">{FOOTER_SERVICE_SHORT[service.slug] ?? service.title}</span>
+                      <span className="hidden sm:inline">{service.title}</span>
                     </a>
                   </li>
                 ))}
               </ul>
             </nav>
 
-            <nav aria-label="Company">
-              <h3 className="text-[11px] font-bold uppercase tracking-[0.14em] text-white">Company</h3>
-              <ul className="mt-2 space-y-1 text-[12.5px] leading-snug sm:mt-2.5 sm:space-y-1.5 sm:text-[13px]">
+            <nav aria-label="Company" className="min-w-0">
+              <h3 className="text-[10px] font-bold uppercase tracking-[0.12em] text-white sm:text-[11px] sm:tracking-[0.14em]">Company</h3>
+              <ul className="mt-2 space-y-[5px] text-[11px] leading-tight sm:mt-2.5 sm:space-y-1.5 sm:text-[13px] sm:leading-snug">
                 {FOOTER_COMPANY.map((item) => (
-                  <li key={item.label}>
+                  <li key={item.label} className="whitespace-nowrap">
                     <a href={item.href} className="text-neutral-300 transition-colors hover:text-[#2DD4BF]">
-                      {item.label}
+                      <span className="sm:hidden">{item.short}</span>
+                      <span className="hidden sm:inline">{item.label}</span>
                     </a>
                   </li>
                 ))}
               </ul>
             </nav>
 
-            <div className="col-span-2 sm:col-span-1">
-              <h3 className="text-[11px] font-bold uppercase tracking-[0.14em] text-white">Follow CRAFTLOGIC</h3>
-              <ul className="mt-2 grid grid-cols-4 gap-x-2 gap-y-2 text-[11px] sm:mt-2.5 sm:grid-cols-1 sm:gap-y-1.5 sm:text-[13px]">
+            <div className="min-w-0">
+              <h3 className="whitespace-nowrap text-[10px] font-bold uppercase tracking-[0.12em] text-white sm:text-[11px] sm:tracking-[0.14em]">
+                <span className="sm:hidden">Follow</span>
+                <span className="hidden sm:inline">Follow CRAFTLOGIC</span>
+              </h3>
+              <ul className="mt-2 space-y-[5px] text-[11px] leading-tight sm:mt-2.5 sm:space-y-1.5 sm:text-[13px] sm:leading-snug">
                 {SOCIAL_LINKS.map((social) => (
-                  <li key={social.name}>
+                  <li key={social.name} className="whitespace-nowrap">
                     <a
                       href={social.href}
                       target="_blank"
@@ -949,9 +963,9 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-2 pt-4 text-[11px] text-neutral-400">
-          <p>© {new Date().getFullYear()} CRAFTLOGIC. All rights reserved.</p>
-          <div className="flex items-center gap-5">
+        <div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-2 pt-3 text-[11px] text-neutral-400 sm:pt-4">
+          <p className="whitespace-nowrap">© {new Date().getFullYear()} CRAFTLOGIC. All rights reserved.</p>
+          <div className="hidden items-center gap-5 sm:flex">
             <a href="/privacy" className="transition-colors hover:text-[#2DD4BF]">Privacy Policy</a>
             <a href="/terms" className="transition-colors hover:text-[#2DD4BF]">Terms &amp; Conditions</a>
             <a href="#home" className="inline-flex items-center gap-1.5 transition-colors hover:text-[#2DD4BF]">
