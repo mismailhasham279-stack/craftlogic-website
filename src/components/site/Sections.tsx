@@ -14,7 +14,6 @@ import {
   Linkedin,
   Facebook,
 } from "lucide-react";
-import { Logo } from "./Logo";
 import { SERVICES } from "@/data/services";
 
 interface SectionActionProps {
@@ -880,38 +879,24 @@ export function Footer() {
             <p className="font-mono text-[9px] font-semibold uppercase tracking-[0.16em] text-[#2DD4BF] sm:text-[10px] sm:tracking-[0.18em]">
               CRAFTLOGIC — Software Development Company
             </p>
-            <h2 className="font-display mt-1.5 max-w-md text-[17px] font-extrabold leading-[1.18] tracking-[-0.03em] text-white sm:mt-2 sm:text-3xl sm:leading-[1.15]">
+            <h2 className="font-display mt-1.5 max-w-md text-[15px] font-bold leading-[1.3] tracking-[-0.01em] text-white sm:mt-2 sm:text-2xl sm:leading-[1.25]">
               Websites and software, built to grow your business.
             </h2>
-            <div className="mt-2 flex flex-wrap gap-x-3 gap-y-0.5 text-[11.5px] leading-tight text-neutral-300 sm:mt-2.5 sm:block sm:space-y-0.5 sm:text-[13px] sm:leading-normal">
+            <div className="mt-2 space-y-0.5 text-[11.5px] leading-snug text-neutral-300 sm:mt-2.5 sm:text-[13px]">
               <p>Islamabad, Pakistan</p>
               <p>
                 <a href={`mailto:${OFFICIAL_EMAIL}`} className="transition-colors hover:text-[#2DD4BF]">
                   {OFFICIAL_EMAIL}
                 </a>
               </p>
-              <p>
-                WhatsApp{" "}
-                <a
-                  href={`https://wa.me/${OFFICIAL_WHATSAPP}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition-colors hover:text-[#2DD4BF]"
-                >
-                  +92 334 4957382
-                </a>
-              </p>
-            </div>
-            <div className="mt-4 hidden sm:block">
-              <Logo variant="dark" showTagline={true} />
             </div>
           </div>
 
           {/* Link columns — 3 aligned columns on mobile too */}
-          <div className="grid grid-cols-3 items-start gap-x-3 sm:gap-x-4 lg:col-span-8 lg:gap-6">
+          <div className="grid grid-cols-[0.95fr_0.9fr_1.15fr] items-start gap-x-2.5 sm:gap-x-4 lg:col-span-8 lg:gap-6">
             <nav aria-label="Services" className="min-w-0">
-              <h3 className="text-[10px] font-bold uppercase tracking-[0.12em] text-white sm:text-[11px] sm:tracking-[0.14em]">Services</h3>
-              <ul className="mt-2 space-y-[5px] text-[11px] leading-tight sm:mt-2.5 sm:space-y-1.5 sm:text-[13px] sm:leading-snug">
+              <h3 className="whitespace-nowrap text-[9px] font-bold uppercase tracking-[0.06em] text-white sm:text-[11px] sm:tracking-[0.14em]">Services</h3>
+              <ul className="mt-2 space-y-[6px] text-[11px] leading-[1.35] sm:mt-2.5 sm:space-y-1.5 sm:text-[13px] sm:leading-snug">
                 {SERVICES.map((service) => (
                   <li key={service.slug} className="whitespace-nowrap">
                     <a href={`/services/${service.slug}`} className="text-neutral-300 transition-colors hover:text-[#2DD4BF]">
@@ -924,8 +909,8 @@ export function Footer() {
             </nav>
 
             <nav aria-label="Company" className="min-w-0">
-              <h3 className="text-[10px] font-bold uppercase tracking-[0.12em] text-white sm:text-[11px] sm:tracking-[0.14em]">Company</h3>
-              <ul className="mt-2 space-y-[5px] text-[11px] leading-tight sm:mt-2.5 sm:space-y-1.5 sm:text-[13px] sm:leading-snug">
+              <h3 className="whitespace-nowrap text-[9px] font-bold uppercase tracking-[0.06em] text-white sm:text-[11px] sm:tracking-[0.14em]">Company</h3>
+              <ul className="mt-2 space-y-[6px] text-[11px] leading-[1.35] sm:mt-2.5 sm:space-y-1.5 sm:text-[13px] sm:leading-snug">
                 {FOOTER_COMPANY.map((item) => (
                   <li key={item.label} className="whitespace-nowrap">
                     <a href={item.href} className="text-neutral-300 transition-colors hover:text-[#2DD4BF]">
@@ -938,11 +923,10 @@ export function Footer() {
             </nav>
 
             <div className="min-w-0">
-              <h3 className="whitespace-nowrap text-[10px] font-bold uppercase tracking-[0.12em] text-white sm:text-[11px] sm:tracking-[0.14em]">
-                <span className="sm:hidden">Follow</span>
-                <span className="hidden sm:inline">Follow CRAFTLOGIC</span>
+              <h3 className="whitespace-nowrap text-[9px] font-bold uppercase tracking-[0.06em] text-white sm:text-[11px] sm:tracking-[0.14em]">
+                Follow CRAFTLOGIC
               </h3>
-              <ul className="mt-2 space-y-[5px] text-[11px] leading-tight sm:mt-2.5 sm:space-y-1.5 sm:text-[13px] sm:leading-snug">
+              <ul className="mt-2 space-y-[6px] text-[11px] leading-[1.35] sm:mt-2.5 sm:space-y-1.5 sm:text-[13px] sm:leading-snug">
                 {SOCIAL_LINKS.map((social) => (
                   <li key={social.name} className="whitespace-nowrap">
                     <a
@@ -950,7 +934,7 @@ export function Footer() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`CRAFTLOGIC on ${social.name}`}
-                      className="inline-flex items-center gap-1.5 text-neutral-300 sm:gap-2 transition-colors hover:text-[#2DD4BF]"
+                      className="inline-flex items-center gap-1.5 text-neutral-300 transition-colors hover:text-[#2DD4BF] sm:gap-2 [&>svg]:shrink-0"
                     >
                       <social.Icon />
                       <span>{social.name}</span>
