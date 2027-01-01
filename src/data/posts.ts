@@ -9801,6 +9801,202 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-bakery-website-gets-more-orders",
+    title: "How a Bakery Website Gets More Orders in 2027",
+    description: "See how a bakery website turns 'bakery near me' searches into cake orders and walk-ins with clear menus, pre-orders, reviews and local SEO in 2027.",
+    date: "January 1, 2027",
+    published: "2027-01-01",
+    readTime: "6 min read",
+    author: "Muhammad Ismail",
+    blocks: [
+      {
+        kind: "p",
+        text: "\"bakery near me\" is searched about 3.35 million times a month in the US alone (Google Ads Keyword Planner data, pulled December 2026). That puts bakeries among the most-searched local businesses in the country.",
+      },
+      {
+        kind: "p",
+        text: "Those searchers are not browsing for fun. They want fresh bread this morning, a birthday cake this weekend, or croissants on the way to work. Your bakery website either answers fast, or the bakery down the street gets that order.",
+      },
+      {
+        kind: "image",
+        src: "/blog-images/how-bakery-website-gets-more-orders.jpg",
+        alt: "Bakery website design with navy and teal bakery interior, glass counter with croissants cakes and cupcakes, bread shelves, phone cake pre-order screen and five gold stars",
+      },
+      {
+        kind: "p",
+        text: "By Muhammad Ismail, founder of CRAFTLOGIC.",
+      },
+      {
+        kind: "callout",
+        text: "A bakery customer checks three things first \u2014 what is fresh today, what a cake costs, and how to order ahead. Answer all three fast and the order is yours.",
+      },
+      { kind: "h2", text: "Why do customers pick one bakery over another?" },
+      {
+        kind: "p",
+        text: "The search usually starts on Google Maps. A few bakeries show up with stars, distance, opening hours, and photos. The customer taps the one that looks fresh, close, and open now.",
+      },
+      {
+        kind: "p",
+        text: "BrightLocal's 2026 research shows how fast this happens: 75% of consumers decide within 30 minutes, and 72% look at three or fewer businesses. Your bakery does not get a long interview. It gets one quick comparison.",
+      },
+      { kind: "h2", text: "What should a bakery website show first?" },
+      {
+        kind: "p",
+        text: "Put the buying answers on the first phone screen, without scrolling:",
+      },
+      {
+        kind: "list",
+        items: [
+          "Order ahead button, visible at the top, not buried in a menu",
+          "Today's menu in plain words \u2014 breads, pastries, cakes, sandwiches, drinks",
+          "Starting prices for cakes and popular items, so there are no surprises",
+          "Address, parking, and today's hours, with a map link",
+          "Real photos of your counter, your bread, and your recent cakes",
+        ],
+      },
+      {
+        kind: "callout",
+        text: "If a customer has to call to learn the price of a birthday cake, most will not call. They will order where the price is already shown.",
+      },
+      { kind: "h2", text: "How does a clear menu sell more every day?" },
+      {
+        kind: "p",
+        text: "A bakery menu changes with the day and the season. Your website should make that easy to follow, not hard. Group items the way customers think: fresh bread, morning pastries, cakes to order, and drinks.",
+      },
+      {
+        kind: "p",
+        text: "Name what makes each item special in one short line. \"Sourdough, baked at 6am\" sells better than a plain product name. A small \"baked today\" note builds trust that the food is fresh.",
+      },
+      {
+        kind: "p",
+        text: "Mark the items people search for by name. Searches like \"gluten free bakery near me\" run about 74,000 a month in the US, and \"custom cakes near me\" about 40,500 a month (Google Ads data, December 2026). If you bake those items, say so clearly on the page.",
+      },
+      { kind: "h2", text: "Show allergen and dietary answers clearly" },
+      {
+        kind: "p",
+        text: "Gluten-free, vegan, and nut-free questions stop orders when they go unanswered. A short, honest note under each group \u2014 what you can make, and what may share equipment with \u2014 helps customers order with confidence.",
+      },
+      { kind: "h2", text: "How do custom cake photos win bigger orders?" },
+      {
+        kind: "p",
+        text: "A custom cake is a considered purchase. The customer is trusting you with a birthday, a wedding, or a family celebration. Photos of your real work carry that trust.",
+      },
+      {
+        kind: "p",
+        text: "Group your gallery by occasion, not by date: birthday cakes, wedding cakes, cupcakes, and celebration cakes. A customer who finds a cake close to what she imagined stops shopping around and starts asking about dates.",
+      },
+      {
+        kind: "callout",
+        text: "Every cake photo should answer three things \u2014 how big, how many servings, and from what price.",
+      },
+      { kind: "h2", text: "How does online pre-ordering help a bakery?" },
+      {
+        kind: "p",
+        text: "The morning rush is when phone orders break. The counter queue is long, the ovens need attention, and the phone rings unanswered. That caller orders from the next bakery.",
+      },
+      {
+        kind: "p",
+        text: "Online pre-ordering fixes that gap. A customer orders bread and pastries the night before, picks a pickup time, and pays or reserves in a few taps. She skips the queue, and you bake with a clearer picture of the day.",
+      },
+      {
+        kind: "p",
+        text: "For custom cakes, a simple order form does the same work: date, size, flavour, message on the cake, and a photo reference. You reply with a quote when the rush is over, with every detail already in front of you. We explain the wider time savings in our guide on how a booking system saves hours every week (https://www.craftlogic.live/blog/how-a-booking-system-saves-hours-every-week).",
+      },
+      { kind: "h2", text: "How do reviews and Google Maps bring bakery customers?" },
+      {
+        kind: "p",
+        text: "Reviews decide close calls. BrightLocal's 2026 survey found 97% of consumers read reviews for local businesses. A bakery with fresh, answered reviews looks loved. A bakery with three old reviews looks risky.",
+      },
+      {
+        kind: "p",
+        text: "Ask at the right moment: when a customer collects a cake and smiles, or when a regular praises the bread. A short text link sent that same day works far better than a sign by the till.",
+      },
+      {
+        kind: "p",
+        text: "Your Google Business Profile needs the same care: correct hours, fresh counter photos, your menu, and an order link. See getting more calls from your Google Business Profile (https://www.craftlogic.live/blog/google-business-profile-more-calls) and how online reviews bring you more customers (https://www.craftlogic.live/blog/how-online-reviews-bring-you-more-customers).",
+      },
+      {
+        kind: "callout",
+        text: "Ask for the review on the day the cake is collected. Fresh reviews are the ones new customers trust.",
+      },
+      { kind: "h2", text: "Website vs Instagram: where do bakery orders close?" },
+      {
+        kind: "p",
+        text: "Instagram is where customers fall in love with your cakes. It is rarely where they finish an order. Prices hide in old captions, hours sit in a bio, and the order link competes with every other post.",
+      },
+      {
+        kind: "p",
+        text: "Your website is where the decision closes. One page shows the menu, the cake gallery, the reviews, and the order button together. That is the page Google can rank. We compare both in website vs Instagram: where should customers find you (https://www.craftlogic.live/blog/website-vs-instagram-where-should-customers-find-you).",
+      },
+      { kind: "h2", text: "Generic template vs a website built for bakery orders" },
+      {
+        kind: "list",
+        items: [
+          "Price of a birthday cake: Generic template site \u2014 \"Call for pricing\"; Website built for bakery orders \u2014 Starting price by size and servings",
+          "What is fresh today: Generic template site \u2014 Old menu PDF; Website built for bakery orders \u2014 Today's menu, updated in minutes",
+          "Ordering ahead: Generic template site \u2014 Phone number only; Website built for bakery orders \u2014 Online pre-order with pickup time",
+          "Trust: Generic template site \u2014 No reviews shown; Website built for bakery orders \u2014 Fresh Google reviews on the page",
+          "Finding you: Generic template site \u2014 Slow, hard on phones; Website built for bakery orders \u2014 Fast on phones, clear local SEO",
+        ],
+      },
+      {
+        kind: "p",
+        text: "The right column is not decoration. Each row removes one reason a ready customer leaves without ordering.",
+      },
+      { kind: "h2", text: "A 7-step checklist for your bakery website" },
+      {
+        kind: "list",
+        items: [
+          "Show starting prices for cakes by size, plus your popular daily items.",
+          "Add online pre-ordering with pickup times for bread, pastries, and cakes.",
+          "Build a cake gallery grouped by occasion, with servings and prices.",
+          "Put hours, address, and parking on the first screen with a map link.",
+          "Show fresh reviews and ask every happy customer the same day.",
+          "Make it fast on phones \u2014 most customers search and order from a phone.",
+          "Match your Google profile to the website: same hours, menu, and prices.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "A slow page loses the customer before your cake gallery loads. See why your website must load in under 2 seconds (https://www.craftlogic.live/blog/why-your-website-must-load-in-under-2-seconds), our coffee shop website guide (https://www.craftlogic.live/blog/how-coffee-shop-website-gets-orders), and what to put on a restaurant website (https://www.craftlogic.live/blog/what-to-put-on-a-restaurant-website).",
+      },
+      { kind: "h2", text: "What is the next step for your bakery?" },
+      {
+        kind: "p",
+        text: "You do not need a bigger website. You need a faster answer to menu, price, and ordering \u2014 on the phone screen where 73% of local searches now start (BrightLocal, 2026).",
+      },
+      {
+        kind: "p",
+        text: "At CRAFTLOGIC, we build business websites around orders, not brochures. See real examples in our work (https://www.craftlogic.live/work), or explore our services (https://www.craftlogic.live/#services) to see what fits your bakery.",
+      },
+      {
+        kind: "p",
+        text: "Claim a Free Homepage Preview at www.craftlogic.live and see your bakery's new homepage before paying anything. Tell us your budget and your goals, and we will shape the plan around them \u2014 or reach us at info@craftlogic.live.",
+      },
+      { kind: "h2", text: "Frequently Asked Questions" },
+      { kind: "h2", text: "Do bakeries really need a website if they have Instagram?" },
+      {
+        kind: "p",
+        text: "Yes. Instagram shows your cakes, but Google search and Maps are where new customers decide and order. A website holds your menu, prices, reviews, and pre-ordering in one place Google can rank.",
+      },
+      { kind: "h2", text: "Should a bakery show cake prices on its website?" },
+      {
+        kind: "p",
+        text: "Yes, at least starting prices by size and servings. Customers compare bakeries quickly, and a hidden price usually means a lost order, not a phone call.",
+      },
+      { kind: "h2", text: "How can a bakery reduce waste and missed orders?" },
+      {
+        kind: "p",
+        text: "Online pre-ordering helps most, because you bake against real demand instead of guessing. A small deposit for large custom cakes confirms the order before you buy ingredients.",
+      },
+      { kind: "h2", text: "How do customers find a bakery on Google?" },
+      {
+        kind: "p",
+        text: "They search \"bakery near me\" and compare the map results by stars, distance, hours, and photos. A complete Google Business Profile plus a fast website with a clear menu wins that comparison.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
